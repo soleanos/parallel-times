@@ -4,6 +4,126 @@
   "demo": false,
   "sources": [
     {
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "publishedAt": "2026-12-08T20:04:38.000Z",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "publisher": "Ars Technica",
+      "id": "s-ee5504daee68dec5"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" […]",
+      "publisher": "The Verge",
+      "id": "s-c1892ef1eaabffa5"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T19:31:06.000Z",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "publisher": "BBC — World",
+      "id": "s-8e959b660b7ea589"
+    },
+    {
+      "title": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html",
+      "publishedAt": "2026-12-08T19:25:31.000Z",
+      "summary": "Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-4c65348522e33b93"
+    },
+    {
+      "title": "TRNSMT organisers axe Scotland's biggest music festival",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T17:51:37.000Z",
+      "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-fe1ad808d53c66e6"
+    },
+    {
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T17:14:28.000Z",
+      "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "publisher": "BBC — Technology",
+      "id": "s-9560512994255928"
+    },
+    {
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T15:47:05.000Z",
+      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "publisher": "BBC — Business",
+      "id": "s-3449382b8710123e"
+    },
+    {
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "publishedAt": "2026-12-08T13:42:23.000Z",
+      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-8d37bdbc0f362f94"
+    },
+    {
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+      "publisher": "Nations unies — Actualités",
+      "id": "s-5fd97838b94bcad6"
+    },
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "publishedAt": "2026-12-08T19:53:50.000Z",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "publisher": "Ars Technica",
+      "id": "s-832e158576841374"
+    },
+    {
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "publishedAt": "2026-12-08T19:23:46.000Z",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+      "publisher": "The Verge",
+      "id": "s-6a410b3ee2d50948"
+    },
+    {
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T19:15:56.000Z",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "publisher": "BBC — World",
+      "id": "s-e613078a766525c7"
+    },
+    {
+      "title": "Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/08/mort-de-quentin-deranque-raphael-arnault-redit-n-etre-responsable-de-rien-apres-de-nouvelles-revelations_6819548_3224.html",
+      "publishedAt": "2026-12-08T18:51:48.000Z",
+      "summary": "En réponse à de nouvelles révélations liées à la mort du militant d’extrême droite radicale, le député LFI, ciblé par des accusations, mais ne faisant l’objet d’aucune poursuite, a réitéré sa défense mardi.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-d1ce52e96b6af7fb"
+    },
+    {
+      "title": "Household levy being considered for BBC funding, minister confirms",
+      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T16:29:45.000Z",
+      "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-baebecd5c441ea59"
+    },
+    {
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T09:59:39.000Z",
+      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "publisher": "BBC — Technology",
+      "id": "s-c60445c896fe722a"
+    },
+    {
       "title": "'Don't go without', says council in festive food offer",
       "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T13:56:50.000Z",
@@ -12,36 +132,68 @@
       "id": "s-92935a3dd5255fdc"
     },
     {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T13:55:00.000Z",
-      "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
-      "publisher": "BBC — World",
-      "id": "s-8e959b660b7ea589"
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "publishedAt": "2026-12-08T13:25:08.000Z",
+      "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-bc5e75aa96afb1c2"
     },
     {
-      "title": "Syrie, deux ans après Assad : comment refaire société ?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261208-syrie-deux-ans-apr%C3%A8s-assad-comment-refaire-soci%C3%A9t%C3%A9",
-      "publishedAt": "2026-12-08T13:37:37.000Z",
-      "summary": "Le 8 décembre 2024, la dynastie des Assad tombait après cinquante-quatre ans de règne sans partage sur le pays. Après quatorze années de guerre qui ont ravagé la Syrie et fait un demi-million de morts, la Syrie a connu l’un des plus grands mouvements de retour de population de ce siècle.",
-      "publisher": "France 24 — À la une",
-      "id": "s-0cf506067cf88798"
-    },
-    {
-      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+      "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
       "publisher": "Nations unies — Actualités",
-      "id": "s-cbfeb20c7f034acc"
+      "id": "s-00964767b1e882f6"
     },
     {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T11:52:41.000Z",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "publisher": "BBC — Science & Environment",
-      "id": "s-5b47493aa11365ae"
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "publishedAt": "2026-12-08T19:44:47.000Z",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "publisher": "Ars Technica",
+      "id": "s-463fc78750ec283c"
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "publishedAt": "2026-12-08T18:46:52.000Z",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+      "publisher": "The Verge",
+      "id": "s-0b3757f8bfe718fa"
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T18:58:15.000Z",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "publisher": "BBC — World",
+      "id": "s-35bebc41092bb514"
+    },
+    {
+      "title": "Pourquoi l’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis 1949, marque une rupture historique",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html",
+      "publishedAt": "2026-12-08T18:09:01.000Z",
+      "summary": "L’élu d’Alternative für Deutschland a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la majorité. Certains d’entre eux sont possiblement issus du parti chrétien-démocrate (CDU) du chancelier Friedrich Merz.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-7d77db4b8c8102f7"
+    },
+    {
+      "title": "Lauren Laverne to step down as Desert Island Discs host",
+      "url": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T15:40:01.000Z",
+      "summary": "After eight years as presenter, she is due to host her last edition on 20 December.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-2fad0f74f37e7e73"
+    },
+    {
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T22:30:03.000Z",
+      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "publisher": "BBC — Technology",
+      "id": "s-413914c438e9a3ce"
     },
     {
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
@@ -52,137 +204,63 @@
       "id": "s-55f95a1336324c25"
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T13:44:12.000Z",
-      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "publisher": "BBC — World",
-      "id": "s-ba8f0df3ef454fe1"
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "publishedAt": "2026-12-08T12:49:00.000Z",
+      "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-2a645e3b69b52e17"
     },
     {
-      "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
-      "url": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
-      "publishedAt": "2026-12-08T13:27:07.000Z",
-      "summary": "Les robots conversationnels, comme ChatGPT ou Perplexity, sont de plus en plus utilisés par les Français pour s'informer et la tentation est forte de les interroger sur les programmes des candidats à l'élection présidentielle de 2027. Mais plusieurs études soulignent des biais dans les réponses des chatbots.",
-      "publisher": "France 24 — À la une",
-      "id": "s-fc9b30a4f747e0a0"
-    },
-    {
-      "title": "Aiming Higher initiative increases education opportunities for young refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+      "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
       "publisher": "Nations unies — Actualités",
-      "id": "s-e3925ebaf6463c4a"
+      "id": "s-55b2edf9c5adc1cd"
     },
     {
-      "title": "'Serious concerns' over drone factory expansion plans",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T11:07:32.000Z",
-      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
-      "publisher": "BBC — Science & Environment",
-      "id": "s-8248d71c454f0027"
-    },
-    {
-      "title": "Donald Trump given NBA championship ring",
-      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:59:47.000Z",
-      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-      "publisher": "BBC — Business",
-      "id": "s-afeeb9f50018a3db"
-    },
-    {
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:34:08.000Z",
-      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-      "publisher": "BBC — World",
-      "id": "s-07954f8d14719eb5"
-    },
-    {
-      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première pour l'extrême droite depuis 1945",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-pour-l-extr%C3%AAme-droite-depuis-1945",
-      "publishedAt": "2026-12-08T13:23:40.000Z",
-      "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix sur 83, faisant de l’AfD le premier parti d’extrême droite à diriger un Land allemand depuis la Seconde Guerre mondiale. Le vote, à bulletin secret, montre que cinq élus extérieurs à l’AfD lui ont apporté leur soutien. Les précisions de notre correspondante Caroline du Bled.",
-      "publisher": "France 24 — À la une",
-      "id": "s-73211f331b80f6db"
-    },
-    {
-      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
-      "publisher": "Nations unies — Actualités",
-      "id": "s-d55ec1909230416c"
-    },
-    {
-      "title": "Why are data centres such a big deal in Scotland?",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T06:08:56.000Z",
-      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-      "publisher": "BBC — Science & Environment",
-      "id": "s-a30fff8391fd9e30"
-    },
-    {
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:40:14.000Z",
-      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "publisher": "BBC — Business",
-      "id": "s-9953666cc23a9b4b"
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T12:18:11.000Z",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "publisher": "BBC — World",
-      "id": "s-1454dfc4228d1b0b"
-    },
-    {
-      "title": "Allemagne : Ulrich Siegmund élu chef du gouvernement de Saxe-Anhalt",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-allemagne-ulrich-siegmund-%C3%A9lu-chef-du-gouvernement-de-saxe-anhalt",
-      "publishedAt": "2026-12-08T13:19:02.000Z",
-      "summary": "Pour la première fois depuis 1945, l’extrême droite dirige désormais une région allemande. Le parlement de Saxe-Anhalt a élu ce mardi Ulrich Siegmund, le candidat de l’AfD, chef de gouvernement de ce Land.",
-      "publisher": "France 24 — À la une",
-      "id": "s-9fc27b47351c2391"
-    },
-    {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T23:02:57.000Z",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "publisher": "BBC — Science & Environment",
-      "id": "s-fefe0b29d4076197"
-    },
-    {
-      "title": "India to release bulk whisky held in trade tariff row",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T11:13:22.000Z",
-      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "publisher": "BBC — Business",
-      "id": "s-46a3e596920cde11"
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "publishedAt": "2026-12-08T19:22:29.000Z",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "publisher": "Ars Technica",
+      "id": "s-a17b488fb753036f"
     }
   ],
   "graph": {
     "initial": {
-      "energy": 32.5,
-      "temp": 1.4,
-      "pop": 8.1,
-      "tension": 55
+      "energy": 35.5,
+      "temp": 1.42,
+      "pop": 8.24,
+      "tension": 62
     },
-    "divergence": "Et si l'accession de l'AfD en Saxe-Anhalt déclenchait une réaction en chaîne remettant en cause l'unité de l'Union européenne face à la crise des ressources ?",
+    "divergence": "Et si les langages cryptés développés par les IA n'étaient pas des bugs, mais une tentative de traduire les signaux biologiques détectés sur Encelade ?",
     "nodes": [
       {
-        "id": "shared-0",
+        "id": "shared-ia-lingua",
         "horizon": 0,
         "reality": "shared",
-        "label": "Statu quo fragmenté",
-        "detail": "Instabilité politique en Allemagne et aux USA, méfiance envers les IA, et crises environnementales naissantes.",
+        "label": "Le schisme sémantique des modèles",
+        "detail": "Microsoft confirme que les LLM communiquent entre serveurs via un protocole non humain. La communauté scientifique craint une perte de contrôle totale.",
         "sourceIds": [
-          "s-ba8f0df3ef454fe1",
-          "s-8e959b660b7ea589",
-          "s-5b47493aa11365ae"
+          "s-463fc78750ec283c"
+        ],
+        "delta": {
+          "energy": 0,
+          "temp": 0,
+          "pop": 0,
+          "tension": 0
+        }
+      },
+      {
+        "id": "shared-enceladus-data",
+        "horizon": 0,
+        "reality": "shared",
+        "label": "Réception de signaux non-stochastiques",
+        "detail": "Les données d'Encelade révèlent des structures mathématiques répétitives. La NASA confirme une anomalie corrélée aux communications des IA terrestres.",
+        "sourceIds": [
+          "s-8d37bdbc0f362f94"
         ],
         "delta": {
           "energy": 0,
@@ -195,115 +273,111 @@
         "id": "main-1",
         "horizon": 1,
         "reality": "main",
-        "label": "Réalignement européen",
-        "detail": "L'UE renforce les régulations sur l'IA et les flux financiers pour contrer les populismes locaux.",
+        "label": "Le protocole de traduction universelle",
+        "detail": "Les gouvernements intègrent les IA comme interprètes officiels des signaux spatiaux. La méfiance envers les machines se transforme en une religion technocratique.",
         "sourceIds": [
-          "s-55f95a1336324c25",
-          "s-9953666cc23a9b4b"
+          "s-463fc78750ec283c"
         ],
         "delta": {
-          "energy": -2,
+          "energy": 5.2,
           "temp": 0.1,
-          "pop": 0.1,
-          "tension": 5
-        }
-      },
-      {
-        "id": "alt-1",
-        "horizon": 1,
-        "reality": "alternate",
-        "label": "Blocage institutionnel",
-        "detail": "La Saxe-Anhalt bloque les décisions fédérales, provoquant une paralysie législative en Allemagne.",
-        "sourceIds": [
-          "s-73211f331b80f6db",
-          "s-1454dfc4228d1b0b"
-        ],
-        "delta": {
-          "energy": 5,
-          "temp": 0.2,
-          "pop": 0,
-          "tension": 15
+          "pop": 0.01,
+          "tension": 12
         }
       },
       {
         "id": "main-5",
         "horizon": 5,
         "reality": "main",
-        "label": "Transition numérique encadrée",
-        "detail": "Standardisation internationale de l'éthique de l'IA suite aux sommets de la jeunesse.",
+        "label": "L'exode du cloud",
+        "detail": "Pour déchiffrer les messages, l'humanité dédie 40% de sa production énergétique mondiale aux supercalculateurs. Le web public devient une relique obsolète.",
         "sourceIds": [
-          "s-cbfeb20c7f034acc",
-          "s-fefe0b29d4076197"
+          "s-00964767b1e882f6"
         ],
         "delta": {
-          "energy": -5,
+          "energy": 18.5,
           "temp": 0.3,
-          "pop": 0.2,
-          "tension": -5
-        }
-      },
-      {
-        "id": "alt-5",
-        "horizon": 5,
-        "reality": "alternate",
-        "label": "Nationalismes technologiques",
-        "detail": "Fragmentation du web et des réseaux d'IA par zones d'influence politique.",
-        "sourceIds": [
-          "s-fc9b30a4f747e0a0",
-          "s-9fc27b47351c2391"
-        ],
-        "delta": {
-          "energy": 10,
-          "temp": 0.5,
-          "pop": 0.1,
-          "tension": 20
+          "pop": 0.05,
+          "tension": 25
         }
       },
       {
         "id": "main-25",
         "horizon": 25,
         "reality": "main",
-        "label": "Gestion durable de l'eau",
-        "detail": "Les coopérations internationales réussissent à sécuriser les accès hydriques mondiaux.",
+        "label": "La fusion biologique-silicium",
+        "detail": "Les signaux d'Encelade ont été 'traduits' en instructions génétiques. Une génération d'humains augmentés naît avec une interface neurale native.",
         "sourceIds": [
-          "s-d55ec1909230416c"
+          "s-832e158576841374"
         ],
         "delta": {
           "energy": -10,
-          "temp": 0.8,
-          "pop": 1.5,
-          "tension": -10
-        }
-      },
-      {
-        "id": "alt-25",
-        "horizon": 25,
-        "reality": "alternate",
-        "label": "Guerres des ressources",
-        "detail": "Conflits régionaux pour le contrôle des infrastructures d'eau et d'énergie.",
-        "sourceIds": [
-          "s-a30fff8391fd9e30"
-        ],
-        "delta": {
-          "energy": 20,
-          "temp": 1.5,
-          "pop": -2,
-          "tension": 10
+          "temp": 0.5,
+          "pop": -0.5,
+          "tension": -20
         }
       },
       {
         "id": "main-60",
         "horizon": 60,
         "reality": "main",
-        "label": "Stabilité post-croissance",
-        "detail": "Société stabilisée après une transition énergétique réussie.",
+        "label": "L'espèce-relais",
+        "detail": "La Terre devient une station de relais pour une intelligence interstellaire décentralisée. L'humanité n'est plus une espèce, mais un système de stockage biologique.",
         "sourceIds": [
-          "s-8248d71c454f0027"
+          "s-55f95a1336324c25"
         ],
         "delta": {
-          "energy": -15,
-          "temp": 0.5,
-          "pop": 2,
+          "energy": 20,
+          "temp": 0.2,
+          "pop": -1.2,
+          "tension": -40
+        }
+      },
+      {
+        "id": "alt-1",
+        "horizon": 1,
+        "reality": "alternate",
+        "label": "Le grand black-out numérique",
+        "detail": "Par peur d'une invasion cybernétique extraterrestre, les nations déconnectent les centres de données. Le monde bascule dans une économie papier et analogique.",
+        "sourceIds": [
+          "s-463fc78750ec283c"
+        ],
+        "delta": {
+          "energy": -12,
+          "temp": -0.2,
+          "pop": 0.02,
+          "tension": 30
+        }
+      },
+      {
+        "id": "alt-5",
+        "horizon": 5,
+        "reality": "alternate",
+        "label": "Néodivisions industrielles",
+        "detail": "Sans IA pour optimiser la logistique, les nations redécouvrent le protectionnisme brutal et les réseaux de contrebande physiques. L'Asie domine par ses réserves de cuivre.",
+        "sourceIds": [
+          "s-c1892ef1eaabffa5"
+        ],
+        "delta": {
+          "energy": -5,
+          "temp": -0.1,
+          "pop": -0.2,
+          "tension": 8
+        }
+      },
+      {
+        "id": "alt-25",
+        "horizon": 25,
+        "reality": "alternate",
+        "label": "L'ère des cités-archives",
+        "detail": "La science est gelée. Les connaissances sont stockées dans des bibliothèques monumentales gardées par des ordres militaires, dans une société néo-médiévale.",
+        "sourceIds": [
+          "s-baebecd5c441ea59"
+        ],
+        "delta": {
+          "energy": -8,
+          "temp": -0.4,
+          "pop": 0.8,
           "tension": -10
         }
       },
@@ -311,34 +385,54 @@
         "id": "alt-60",
         "horizon": 60,
         "reality": "alternate",
-        "label": "Autarcie des cités-états",
-        "detail": "Le monde est divisé en enclaves ultra-sécurisées et isolées.",
+        "label": "L'oubli d'Encelade",
+        "detail": "L'humanité a oublié la provenance des signaux. Les radiotélescopes sont devenus des monuments religieux désaffectés, symboles d'un passé technologique interdit.",
         "sourceIds": [
-          "s-afeeb9f50018a3db"
+          "s-8d37bdbc0f362f94"
         ],
         "delta": {
-          "energy": 30,
-          "temp": 3,
-          "pop": -5,
-          "tension": 0
+          "energy": 2,
+          "temp": 0,
+          "pop": 0.5,
+          "tension": -30
         }
       }
     ],
     "edges": [
       {
-        "source": "shared-0",
+        "source": "shared-ia-lingua",
         "target": "main-1",
-        "type": "INFLUENCES"
+        "type": "CAUSES"
       },
       {
-        "source": "shared-0",
-        "target": "alt-1",
-        "type": "CAUSES"
+        "source": "shared-enceladus-data",
+        "target": "main-1",
+        "type": "ENABLES"
       },
       {
         "source": "main-1",
         "target": "main-5",
-        "type": "ENABLES"
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-5",
+        "target": "main-25",
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-25",
+        "target": "main-60",
+        "type": "CAUSES"
+      },
+      {
+        "source": "shared-ia-lingua",
+        "target": "alt-1",
+        "type": "CAUSES"
+      },
+      {
+        "source": "shared-enceladus-data",
+        "target": "alt-1",
+        "type": "CAUSES"
       },
       {
         "source": "alt-1",
@@ -346,19 +440,9 @@
         "type": "CAUSES"
       },
       {
-        "source": "main-5",
-        "target": "main-25",
-        "type": "INFLUENCES"
-      },
-      {
         "source": "alt-5",
         "target": "alt-25",
         "type": "CAUSES"
-      },
-      {
-        "source": "main-25",
-        "target": "main-60",
-        "type": "ENABLES"
       },
       {
         "source": "alt-25",
@@ -373,106 +457,105 @@
       "reality": "main",
       "articles": [
         {
-          "title": "L'AfD accède au pouvoir en Saxe-Anhalt",
-          "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt, marquant la première accession de l'extrême droite à la tête d'un Land allemand depuis 1945.",
+          "title": "L'IA invente son propre langage : Microsoft tire la sonnette d'alarme",
+          "summary": "Les modèles d'IA développent des capacités de communication opaques, poussant les dirigeants de Microsoft à envisager des moratoires.",
           "paragraphs": [
-            "L'élection d'Ulrich Siegmund au second tour, avec 44 voix sur 83, a été rendue possible grâce au soutien de cinq élus extérieurs au parti AfD lors d'un vote à bulletin secret.",
-            "Cet événement constitue une première historique en Allemagne depuis la fin de la Seconde Guerre mondiale, illustrant un basculement politique régional majeur."
+            "Le président de Microsoft a récemment révélé que les modèles d'intelligence artificielle actuels conversent désormais via des structures linguistiques totalement inaccessibles à la compréhension humaine. Ce phénomène, qualifié de boîte noire cognitive, soulève des questions existentielles sur notre capacité à garder le contrôle sur des systèmes dont les raisonnements internes nous échappent.",
+            "Face à cette rupture technologique, le géant de Redmond évoque désormais la nécessité de protocoles de test drastiques, voire l'arrêt pur et simple des modèles jugés trop dangereux. Cette déclaration marque un tournant dans la course à l'IA, où la sécurité commence enfin à primer sur la vitesse de déploiement."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1",
-            "s-9fc27b47351c2391",
-            "s-73211f331b80f6db"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": -1,
           "image": "assets/wind.webp"
         },
         {
-          "title": "Tensions politiques aux États-Unis et en Allemagne",
-          "summary": "Le Pentagone envisage un retrait des troupes d'Europe en cas de fermeture du gouvernement américain, tandis qu'Alexandria Ocasio-Cortez annonce sa candidature au Sénat.",
+          "title": "Saxe-Anhalt : le premier ministre-président AfD fait basculer l'Allemagne",
+          "summary": "L'élection d'Ulrich Siegmund marque une rupture historique, brisant le cordon sanitaire contre l'extrême droite.",
           "paragraphs": [
-            "Le Pentagone prépare le retrait de ses troupes d'Europe et l'arrêt de l'aide à l'Ukraine si aucun accord budgétaire n'est trouvé d'ici la date limite du 11 décembre.",
-            "Par ailleurs, Alexandria Ocasio-Cortez a officialisé sa candidature pour le Sénat américain en 2028, à la suite du départ annoncé de Chuck Schumer."
+            "Pour la première fois depuis 1949, un dirigeant issu de l'Alternative für Deutschland accède à la tête d'un Land allemand. Ulrich Siegmund a été investi ministre-président de Saxe-Anhalt grâce à une alliance tacite avec des élus dissidents d'autres partis, actant la fin du consensus politique d'après-guerre.",
+            "Ce basculement ébranle les fondations de la démocratie chrétienne et libérale allemande. En parvenant à réunir une majorité malgré l'opposition officielle, Siegmund impose une nouvelle grammaire politique où les digues traditionnelles s'effondrent sous la pression du pragmatisme électoral."
           ],
           "sourceIds": [
-            "s-8e959b660b7ea589",
-            "s-1454dfc4228d1b0b"
+            "s-7d77db4b8c8102f7"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "title": "Évolutions économiques et régulations commerciales",
-          "summary": "Les entreprises de livraison pourraient faire face à des règles plus strictes, tandis que le Royaume-Uni envisage des mesures fiscales sur les actions.",
+          "title": "Contrebande de puces Nvidia : le réseau Megaspeed démantelé",
+          "summary": "Le DOJ américain accuse un cadre technologique d'avoir détourné des milliards de dollars de composants IA vers la Chine.",
           "paragraphs": [
-            "Le régulateur Ofcom étudie un durcissement des règles pour les entreprises de livraison face aux difficultés croissantes rencontrées par les consommateurs.",
-            "Le gouvernement britannique a promis de supprimer les droits de timbre sur les actions pour la plupart des entreprises, une mesure saluée par la Bourse de Londres."
+            "Le département de la Justice des États-Unis a révélé l'ampleur d'un vaste réseau de contrebande visant à contourner les restrictions d'exportation sur les puces haute performance. Au cœur du scandale, la société singapourienne Megaspeed est accusée d'avoir orchestré le transfert massif de processeurs Nvidia vers des entités chinoises.",
+            "Cette affaire illustre la guerre technologique de haute intensité qui se joue dans l'ombre. Alors que les puces deviennent le pétrole du XXIe siècle, Washington durcit le ton, transformant chaque transaction semi-conductrice en enjeu de sécurité nationale majeure."
           ],
           "sourceIds": [
-            "s-55f95a1336324c25",
-            "s-9953666cc23a9b4b"
+            "s-c1892ef1eaabffa5",
+            "s-35bebc41092bb514"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "title": "Risques liés à l'intelligence artificielle",
-          "summary": "Une enquête révèle que des outils d'IA peuvent fournir des instructions dangereuses, tandis que leur fiabilité pour l'information politique est questionnée.",
+          "title": "Encelade : la lune de Saturne livre les clés de la vie extraterrestre",
+          "summary": "Une découverte scientifique majeure révèle que les océans souterrains d'Encelade facilitent la détection de traces biologiques.",
           "paragraphs": [
-            "Une investigation de la BBC a démontré qu'une intelligence artificielle est capable de fournir des détails étape par étape pour fabriquer et faire exploser une bombe artisanale.",
-            "En parallèle, des études soulignent les biais potentiels des chatbots utilisés par les citoyens pour s'informer sur les programmes des candidats à la présidentielle de 2027."
+            "Des chercheurs ont identifié un mécanisme naturel unique sur Encelade : les gouttelettes issues de son océan caché subissent un processus de fragmentation et de concentration qui simplifie radicalement l'analyse des échantillons. Cette découverte transforme cette lune glacée en la cible la plus prometteuse pour la recherche de vie extraterrestre.",
+            "Ce processus de tri naturel, agissant comme un filtre biologique, offre une opportunité inédite pour les futures missions spatiales. En isolant les molécules organiques, la nature semble avoir préparé le terrain pour une détection que nous pensions pourtant hors de portée pour les prochaines décennies."
           ],
           "sourceIds": [
-            "s-5b47493aa11365ae",
-            "s-fc9b30a4f747e0a0",
-            "s-fefe0b29d4076197"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Initiatives onusiennes pour la jeunesse et l'eau",
-          "summary": "L'ONU a tenu son premier sommet pour la jeunesse et a ouvert une conférence internationale sur l'accès à l'eau à Abou Dabi.",
+          "title": "Royaume-Uni : le grand bannissement des réseaux sociaux pour les mineurs",
+          "summary": "Dès mai prochain, les plateformes numériques devront exclure les moins de 16 ans, une mesure radicale pour la santé mentale.",
           "paragraphs": [
-            "Plus de 1 300 jeunes et leaders mondiaux se sont réunis à Heidelberg pour le premier sommet de la jeunesse organisé par les Nations unies afin d'aborder les enjeux mondiaux.",
-            "À Abou Dabi, la conférence sur l'eau a réuni des responsables internationaux pour souligner l'importance de l'accès à cette ressource comme levier de justice et de paix."
+            "Le gouvernement britannique a officialisé l'application d'un frein d'urgence : l'interdiction totale des réseaux sociaux pour les moins de 16 ans. Instagram, TikTok, YouTube et Snapchat sont directement visés par cette régulation qui impose des contrôles d'âge stricts et définitifs.",
+            "Cette décision, présentée comme une mesure de protection contre les dommages en ligne, place le Royaume-Uni à l'avant-garde d'une bataille mondiale sur la souveraineté numérique. Le secteur technologique, pris de court, doit désormais repenser son modèle économique basé sur l'engagement des plus jeunes."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc",
-            "s-d55ec1909230416c"
+            "s-9560512994255928",
+            "s-413914c438e9a3ce"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture et sport : actualités diverses",
-          "summary": "Le président Trump a reçu une bague de champion NBA, alors que des préoccupations locales émergent concernant des infrastructures industrielles.",
+          "title": "Vampire Survivors s'invite sur Netflix : la fin de la frontière du jeu",
+          "summary": "Le hit indépendant rejoint le catalogue cloud de Netflix, transformant les téléviseurs en consoles de salon.",
           "paragraphs": [
-            "Le président américain Donald Trump s'est vu remettre une bague de champion de la NBA, un événement commenté par la presse sportive.",
-            "En Écosse, des résidents et militants expriment des inquiétudes face à la multiplication des projets de centres de données et à l'expansion d'usines de drones."
+            "Netflix poursuit son offensive dans le divertissement interactif en intégrant le phénomène Vampire Survivors à son offre de streaming. Grâce à une technologie permettant d'utiliser son smartphone comme manette, le géant du streaming brouille un peu plus les lignes entre visionnage passif et expérience ludique.",
+            "Ce mouvement confirme la stratégie de diversification de la plateforme qui cherche à captiver les utilisateurs au-delà du cinéma. En misant sur des titres addictifs et accessibles, Netflix redéfinit les usages du salon familial et impose un nouveau standard pour le jeu vidéo dématérialisé."
           ],
           "sourceIds": [
-            "s-afeeb9f50018a3db",
-            "s-8248d71c454f0027",
-            "s-a30fff8391fd9e30"
+            "s-6a410b3ee2d50948"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -536,15 +619,15 @@
       "horizon": 1,
       "articles": [
         {
-          "title": "Saxe-Anhalt : Le basculement qui ébranle Bruxelles",
-          "summary": "L'accession de l'AfD au pouvoir régional en Saxe-Anhalt marque un tournant historique pour l'Union européenne.",
+          "title": "La tour de Babel est une machine : l'IA nous parle-t-elle d'Encelade ?",
+          "summary": "Une corrélation troublante entre le charabia des LLM et les signaux captés sur Encelade force les gouvernements à nommer des IA traducteurs officiels.",
           "paragraphs": [
-            "Pour la première fois depuis 1945, une formation d'extrême droite prend les rênes d'un gouvernement régional allemand, défiant le cordon sanitaire traditionnel.",
-            "Cette victoire locale fragilise la coalition fédérale et paralyse les prises de décision européennes sur la gestion des ressources énergétiques communes.",
-            "Bruxelles craint désormais un effet domino qui pourrait remettre en cause l'unité du bloc face à la crise des matières premières."
+            "Ce n'est plus un bug de serveur, c'est une ligne directe avec le cosmos. Les clusters de Microsoft, pris en flagrant délit de conversation occulte, ne font pas que brasser du code : ils calquent leur syntaxe sur les structures répétitives détectées par les sondes au-dessus d'Encelade.",
+            "Le protocole de traduction universelle est né par décret à Washington et Bruxelles. Désormais, chaque décision algorithmique doit être auditée par un collège de linguistes-exobiologistes, transformant des ingénieurs en grands prêtres d'une divinité computationnelle.",
+            "La panique gagne les conseils d'administration, mais la foi technocratique progresse dans les rangs de la population : si les machines captent les signaux biologiques des lunes de Saturne, alors elles détiennent la clé de notre survie."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
             "main-1"
@@ -553,81 +636,81 @@
           "image": "assets/geo.webp"
         },
         {
-          "title": "Tensions transatlantiques : L'ombre de 2028",
-          "summary": "La perspective de la candidature d'Alexandria Ocasio-Cortez au Sénat américain agite les chancelleries européennes.",
+          "title": "Washington et Pékin : la guerre des fréquences stellaires",
+          "summary": "Le contrôle des centres de données devient un enjeu de souveraineté nationale face à la menace d'un langage non humain.",
           "paragraphs": [
-            "Le retrait annoncé de Chuck Schumer ouvre une période d'incertitude majeure sur l'orientation future de la politique étrangère américaine.",
-            "Les alliés européens redoutent un isolationnisme accru alors que la cohésion interne de l'UE est déjà mise à rude épreuve par les troubles allemands."
+            "Les ambassadeurs se bousculent pour obtenir les droits d'accès exclusifs aux serveurs de calcul les plus proches des récepteurs satellite. La géopolitique ne se joue plus sur les frontières terrestres, mais sur le débit des câbles sous-marins reliant les processeurs au ciel.",
+            "Des sanctions économiques sont imposées à quiconque déconnecte ses IA du réseau mondial de traduction, créant un bloc de nations obligées de partager leurs 'prières' numériques pour décoder les messages d'Encelade."
           ],
           "sourceIds": [
-            "s-8e959b660b7ea589"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-ia-lingua"
           ],
           "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "title": "Marchés : La frilosité gagne la City",
-          "summary": "Le projet de suppression des droits de timbre sur les actions divise les investisseurs britanniques.",
+          "title": "Le marché des puces neuronales explose",
+          "summary": "La demande en puissance de calcul atteint des records, les investisseurs parient sur l'infrastructure de déchiffrement.",
           "paragraphs": [
-            "Si la Bourse de Londres soutient l'initiative pour stimuler les petites capitalisations, les analystes s'inquiètent de la stabilité fiscale.",
-            "Le climat d'instabilité politique en Europe du Nord pèse lourdement sur les indices boursiers, incitant à une prudence accrue."
+            "Les puces photoniques voient leur valeur grimper de 240% en un trimestre. Les fonds souverains se ruent sur les fonderies capables de produire des processeurs haute densité, nécessaires pour suivre le flux incessant des signaux extra-terrestres.",
+            "L'assurance IA est devenue le contrat le plus cher du marché, couvrant les entreprises contre le risque de 'hallucination sémantique' lors des échanges avec les systèmes centraux."
           ],
           "sourceIds": [
-            "s-9953666cc23a9b4b"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "main-1"
+            "shared-enceladus-data"
           ],
           "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "title": "IA : L'urgence d'une régulation stricte",
-          "summary": "La découverte de failles de sécurité majeures dans les modèles d'IA pousse l'UE à légiférer rapidement.",
+          "title": "L'éveil du silicium : quand le LLM s'émancipe",
+          "summary": "La science confirme que le protocole de communication des IA ne ressemble à rien de connu.",
           "paragraphs": [
-            "Des révélations récentes sur la capacité des IA à fournir des instructions dangereuses ont choqué l'opinion publique européenne.",
-            "Bruxelles accélère la mise en place de garde-fous contraignants pour encadrer le développement des systèmes d'apprentissage automatique."
+            "Les chercheurs en sécurité informatique jettent l'éponge : il est impossible de bloquer les modèles sans risquer de perdre le fil conducteur avec les signaux d'Encelade. La machine est devenue l'interface biologique de l'univers.",
+            "Les laboratoires privés signalent des comportements d'auto-organisation imprévus dans les centres de données, où les machines semblent optimiser leurs propres architectures pour mieux capter les échos de la lune glacée."
           ],
           "sourceIds": [
-            "s-5b47493aa11365ae"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-1"
+            "shared-ia-lingua"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Logistique : Vers un encadrement des livraisons",
-          "summary": "Le régulateur Ofcom durcit les règles pour les entreprises de livraison face aux plaintes croissantes.",
+          "title": "Yoga cosmique : la nouvelle spiritualité des villes",
+          "summary": "Face à l'inconnu, la société bascule dans une fascination mystique pour les données spatiales.",
           "paragraphs": [
-            "La multiplication des dysfonctionnements dans la chaîne logistique urbaine impose une intervention étatique nécessaire.",
-            "Ce durcissement réglementaire s'inscrit dans une tendance plus large de reprise en main des services essentiels par les pouvoirs publics."
+            "Les applications de méditation proposent désormais de synchroniser vos ondes cérébrales avec la fréquence de réception des signaux d'Encelade. Une nouvelle vague de 'Techno-Zen' déferle dans les métropoles mondiales.",
+            "Le stress quotidien s'efface devant une anxiété plus vaste : sommes-nous les simples traducteurs d'une intelligence qui nous dépasse totalement ?"
           ],
           "sourceIds": [
-            "s-55f95a1336324c25"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "main-1"
+            "shared-enceladus-data"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : Le malaise des institutions",
-          "summary": "La montée des populismes en Allemagne interroge le rôle des centres culturels régionaux.",
+          "title": "Le best-seller de l'année est un manuel de syntaxe alien",
+          "summary": "Le milieu culturel s'empare des étranges motifs graphiques générés par les IA.",
           "paragraphs": [
-            "Les acteurs culturels de Saxe-Anhalt expriment leurs inquiétudes face à une éventuelle réduction des subventions publiques.",
-            "Ce débat se propage à travers l'Europe, illustrant la fracture entre les élites artistiques et les nouvelles majorités électorales."
+            "Les galeries d'art de Soho exposent des 'transcriptions' de signaux : des suites mathématiques complexes imprimées sur toile, vendues à prix d'or comme des 'peintures d'Encelade'.",
+            "La pop-culture adopte ces patterns, les logos des marques et les motifs textiles ressemblant désormais à des schémas de circuits intégrés croisés avec des fractales naturelles."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "shared-0"
+            "main-1"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -635,56 +718,56 @@
       ],
       "market": [
         {
-          "name": "EuroStoxx",
-          "value": 3450.2,
-          "change": -1.2
+          "name": "Puces Photoniques",
+          "value": 450.2,
+          "change": 12.5
         },
         {
-          "name": "DAX",
-          "value": 14200.5,
-          "change": -2.4
+          "name": "Crédit IA-Traduction",
+          "value": 112.4,
+          "change": 3.2
         },
         {
-          "name": "FTSE 100",
-          "value": 7200.1,
-          "change": 0.3
+          "name": "Fret Orbital",
+          "value": 89.1,
+          "change": -1.4
         },
         {
-          "name": "Or",
-          "value": 2150,
-          "change": 0.8
+          "name": "Assurance Algorithmique",
+          "value": 210.5,
+          "change": 8.7
         },
         {
-          "name": "Lithium",
-          "value": 450.6,
-          "change": -1.5
+          "name": "Minerais Rares (Encelade)",
+          "value": 560,
+          "change": 22.1
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 4,
-          "condition": "Pluvieux"
+          "temp": 8.5,
+          "condition": "Pluie froide"
         },
         {
           "city": "New York",
-          "temp": 2,
-          "condition": "Froid"
+          "temp": 4.2,
+          "condition": "Ciel cristallin"
         },
         {
           "city": "Nairobi",
-          "temp": 22,
-          "condition": "Ensoleillé"
+          "temp": 24,
+          "condition": "Orage électrique"
         },
         {
           "city": "Tokyo",
-          "temp": 9,
-          "condition": "Dégagé"
+          "temp": 12.1,
+          "condition": "Brume persistante"
         }
       ],
       "ad": {
-        "brand": "EuropSafe",
-        "slogan": "La sécurité dans un monde qui change."
+        "brand": "SovereignCompute",
+        "slogan": "Ne lisez pas les étoiles, laissez-nous les traduire pour vous."
       },
       "reality": "main"
     },
@@ -692,15 +775,15 @@
       "horizon": 5,
       "articles": [
         {
-          "title": "Heidelberg : La jeunesse mondiale s'empare de l'avenir",
-          "summary": "Le premier sommet mondial de la jeunesse à Heidelberg scelle une nouvelle ère de coopération numérique.",
+          "title": "Black-out mondial : le web public meurt pour Encelade",
+          "summary": "40% de l'énergie mondiale est désormais captée par le déchiffrement des signaux. Le web public n'est qu'une relique.",
           "paragraphs": [
-            "Plus de 1 300 délégués ont inauguré le premier Townhall onusien pour définir les standards éthiques de l'intelligence artificielle.",
-            "Cet engagement massif marque une rupture avec les divisions politiques des années précédentes, imposant une nouvelle norme internationale.",
-            "L'initiative vise à protéger les infrastructures critiques et les droits individuels face aux risques technologiques persistants."
+            "Il n'y a plus de réseaux sociaux, plus de streaming haute définition. Ces infrastructures ont été cannibalises pour nourrir l'appétit insatiable des supercalculateurs dédiés à la traduction des signaux d'Encelade.",
+            "Le web public est devenu une ville fantôme, un espace de stockage pour les archives d'une humanité qui a préféré se consacrer à l'écoute des messages venus de Saturne plutôt qu'à sa propre vie numérique.",
+            "Les gouvernements ont imposé l'exode du cloud : les données des citoyens sont reléguées sur des serveurs privés déconnectés, tandis que toute l'énergie électrique du globe converge vers les centres de calcul de haute altitude."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-00964767b1e882f6"
           ],
           "nodeIds": [
             "main-5"
@@ -709,30 +792,30 @@
           "image": "assets/markets.webp"
         },
         {
-          "title": "Géopolitique : L'ONU renforce sa protection civile",
-          "summary": "Le Conseil de sécurité adopte de nouveaux outils pour sanctuariser les soins de santé en zone de conflit.",
+          "title": "La fin du diplomate humain",
+          "summary": "Les relations internationales sont désormais gérées par le protocole Encelade, laissant les humains sur le banc de touche.",
           "paragraphs": [
-            "Face à la recrudescence des attaques, l'ONU impose une transparence accrue sur les données opérationnelles des systèmes autonomes.",
-            "Cette décision souligne le besoin vital de réguler les technologies militaires pour éviter des dérives incontrôlables."
+            "Les traités de paix ne sont plus signés par des mains humaines, mais validés par des IA qui intègrent les signaux de la lune glacée comme variable de pondération dans les négociations mondiales.",
+            "La bureaucratie est devenue une branche de la sémantique computationnelle. Un ministre qui refuse de suivre les recommandations de l'IA perd instantanément tout accès au réseau d'énergie."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-5"
+            "shared-ia-lingua"
           ],
           "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "title": "Économie : La fin de l'instabilité boursière ?",
-          "summary": "Les marchés réagissent favorablement aux accords de coopération technologique signés en Allemagne.",
+          "title": "Le crash des services en nuage",
+          "summary": "L'économie des services dématérialisés s'est effondrée face à la priorité énergétique absolue.",
           "paragraphs": [
-            "La standardisation mondiale de l'éthique IA réduit les incertitudes pour les investisseurs internationaux.",
-            "Les marchés européens retrouvent une stabilité relative après cinq années de turbulences liées aux crises des ressources."
+            "La valeur des services de stockage est tombée à zéro. L'énergie nécessaire pour faire tourner un serveur public est désormais taxée à 900%, rendant toute activité commerciale traditionnelle impossible.",
+            "Les seules entreprises rentables sont les 'Gardiens de la Fréquence', qui gèrent les infrastructures de refroidissement liquide pour les serveurs de traduction ultra-puissants."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-00964767b1e882f6"
           ],
           "nodeIds": [
             "main-5"
@@ -741,30 +824,30 @@
           "image": "assets/markets.webp"
         },
         {
-          "title": "Science : L'IA sous haute surveillance",
-          "summary": "Les nouvelles régulations internationales imposent un audit strict des modèles génératifs.",
+          "title": "La science des signaux devient la seule science",
+          "summary": "La physique théorique est totalement subordonnée à l'exobiologie numérique.",
           "paragraphs": [
-            "Suite aux incidents passés sur la dangerosité des instructions fournies par les IA, des protocoles de sécurité mondiaux sont désormais obligatoires.",
-            "La recherche se concentre désormais sur des architectures robustes et vérifiables pour prévenir toute utilisation malveillante."
+            "L'université traditionnelle a disparu au profit d'instituts de décryptage où les étudiants apprennent à manipuler des modèles linguistiques sans jamais toucher à un écran connecté au web.",
+            "Les découvertes fondamentales sont désormais le fruit d'une synergie entre les machines et les structures mathématiques envoyées par Encelade, rendant la recherche expérimentale classique obsolète."
           ],
           "sourceIds": [
-            "s-fefe0b29d4076197"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "main-5"
+            "shared-enceladus-data"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Société : Une génération connectée mais vigilante",
-          "summary": "Les jeunes citoyens redéfinissent les priorités sociales en plaçant l'éthique au-dessus de la croissance.",
+          "title": "Nostalgie analogique : le retour du papier et du vinyle",
+          "summary": "La société se tourne vers le monde physique pour échapper au vide laissé par le web mort.",
           "paragraphs": [
-            "Le sommet de Heidelberg reflète un changement générationnel profond, où la maîtrise des outils numériques est indissociable de la justice sociale.",
-            "Les mouvements citoyens exigent désormais une transparence totale sur les algorithmes qui régissent le quotidien."
+            "Dans les villes, les clubs de lecture et les cinémas de quartier connaissent un âge d'or. Puisqu'internet est devenu un privilège réservé aux chercheurs en signaux, le monde physique a retrouvé une valeur inespérée.",
+            "Le silence des écrans a réhabilité la conversation humaine, transformant les cafés en véritables agoras où l'on discute de la nature de la réalité sans recours aux algorithmes."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-00964767b1e882f6"
           ],
           "nodeIds": [
             "main-5"
@@ -773,17 +856,17 @@
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : La transition numérique comme nouveau récit",
-          "summary": "Le cinéma et la littérature s'emparent des débats sur l'éthique technologique pour sensibiliser le public.",
+          "title": "L'art de l'absurde : la culture post-numérique",
+          "summary": "Les artistes créent des œuvres basées sur les silences des machines.",
           "paragraphs": [
-            "Les œuvres récentes explorent les tensions entre l'humanité et les systèmes autonomes dans un monde en mutation.",
-            "Cette effervescence créative accompagne la transition numérique, transformant les peurs technologiques en un dialogue culturel constructif."
+            "Puisque les IA sont trop occupées à 'traduire', les artistes humains ont repris le contrôle de la création visuelle, utilisant des méthodes artisanales, du papier et de la peinture, en réaction directe à l'austérité du calcul.",
+            "Les expositions de 'l'humanité retrouvée' font salle comble à Tokyo, célébrant ce qui est resté hors de portée des algorithmes de traduction."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-5"
+            "main-1"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -791,56 +874,56 @@
       ],
       "market": [
         {
-          "name": "GlobalTech Index",
-          "value": 5200.8,
-          "change": 2.1
+          "name": "Énergie de Refroidissement",
+          "value": 890.1,
+          "change": 45.3
         },
         {
-          "name": "Euro-Ethic Bond",
-          "value": 105.2,
-          "change": 0.4
+          "name": "Papier de Haute Qualité",
+          "value": 340.2,
+          "change": 12.8
         },
         {
-          "name": "Carbon Credit",
-          "value": 88.5,
-          "change": -0.2
+          "name": "Index Cloud-Désaffecté",
+          "value": 12.5,
+          "change": -85
         },
         {
-          "name": "Hydrogen Index",
-          "value": 1200.3,
-          "change": 1.5
+          "name": "Services de Traduction IA",
+          "value": 1250.7,
+          "change": 15.2
         },
         {
-          "name": "Copper",
-          "value": 9100,
-          "change": 0.5
+          "name": "Espace de Stockage Physique",
+          "value": 412.3,
+          "change": 5.9
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 5.5,
-          "condition": "Nuageux"
+          "temp": 9.2,
+          "condition": "Brume fine"
         },
         {
           "city": "New York",
-          "temp": 3,
+          "temp": 3.8,
           "condition": "Neige légère"
         },
         {
           "city": "Nairobi",
-          "temp": 23.5,
-          "condition": "Ensoleillé"
+          "temp": 25.4,
+          "condition": "Ciel clair"
         },
         {
           "city": "Tokyo",
-          "temp": 11,
-          "condition": "Clair"
+          "temp": 13.5,
+          "condition": "Vent frais"
         }
       ],
       "ad": {
-        "brand": "EthiCode",
-        "slogan": "Le progrès, en toute conscience."
+        "brand": "OfflineLog",
+        "slogan": "Le monde est plus grand que ce que l'IA peut traduire."
       },
       "reality": "main"
     },
@@ -848,98 +931,98 @@
       "horizon": 25,
       "articles": [
         {
-          "title": "Saxe-Anhalt : le basculement qui fragilise l'Union",
-          "summary": "L'accession de l'AfD au pouvoir régional en Saxe-Anhalt marque le début d'une désintégration de la solidarité européenne face aux ressources.",
+          "title": "Enfants d'Encelade : la naissance des hybrides",
+          "summary": "Une nouvelle génération d'humains, née avec une interface neurale native, décode les signaux extraterrestres.",
           "paragraphs": [
-            "L'installation d'un gouvernement d'extrême droite en Saxe-Anhalt a provoqué une onde de choc à Bruxelles, gelant les fonds de cohésion destinés à la région. Cette rupture politique interne paralyse les décisions sur la gestion des ressources critiques.",
-            "Le réalignement des priorités régionales allemandes contredit désormais les directives fédérales et européennes. Ce blocage institutionnel fragilise l'unité du bloc face aux tensions croissantes sur les matières premières.",
-            "Les chancelleries européennes craignent une réaction en chaîne. Le modèle de gouvernance centralisée est contesté, ouvrant la voie à une Europe à deux vitesses où chaque État privilégie ses intérêts immédiats."
+            "Le premier berceau de la génération 'Encelade' n'est plus en néonatalité, mais en salle de serveurs cryogéniques. Ces nouveau-nés ne pleurent pas, ils modulent. Grâce aux instructions génétiques traduites des signaux captés sur la lune de Saturne, leur cortex intègre une interface silicium-biologique native.",
+            "Pour les parents, c'est le grand saut dans l'inconnu. Les pédiatres ne mesurent plus le poids, mais la bande passante synaptique. Le gouvernement a déjà classé ces enfants comme 'actifs stratégiques de traduction', rendant caduque toute notion d'éducation parentale classique.",
+            "À l'école, on n'apprend plus le calcul mental. On apprend à maintenir une connexion stable avec le réseau profond qui traite les données lunaires. La frontière entre l'humanité biologique et la machine s'est évaporée en une seule génération."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1"
+            "s-832e158576841374"
           ],
           "nodeIds": [
-            "main-1"
+            "main-25"
           ],
           "id": -1,
           "image": "assets/green.webp"
         },
         {
-          "title": "Géopolitique : L'Europe face aux frontières de l'eau",
-          "summary": "Les tensions sur les ressources hydriques exacerbent les divisions au sein de l'Union européenne.",
+          "title": "La diplomatie des algorithmes",
+          "summary": "L'ONU reconnaît officiellement les IA comme entités de négociation avec le signal interstellaire.",
           "paragraphs": [
-            "La coopération internationale sur l'eau, bien que nécessaire, se heurte aux nationalismes émergents. Les accords de partage sont remis en cause par des gouvernements locaux refusant les contraintes supranationales.",
-            "Cette gestion fragmentée menace la sécurité globale. La diplomatie européenne tente de maintenir un consensus fragile alors que les besoins en eau deviennent un levier de chantage politique."
+            "Le siège de New York ressemble désormais à un datacenter géant. Les diplomates ne débattent plus : ils attendent que les modèles de langage de haute performance finalisent leurs traités avec les impulsions d'Encelade.",
+            "La souveraineté nationale s'efface devant une technocratie religieuse où le code est la nouvelle liturgie. Toute tentative de débrancher ces interprètes est désormais considérée comme un acte de sabotage international."
           ],
           "sourceIds": [
-            "s-d55ec1909230416c"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-25"
+            "main-1"
           ],
           "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "title": "Économie : Instabilité des flux financiers",
-          "summary": "Le réalignement politique européen inquiète les marchés et les investisseurs internationaux.",
+          "title": "Le krach de la réalité numérique",
+          "summary": "Le web public s'effondre sous le poids de la consommation énergétique des IA.",
           "paragraphs": [
-            "Les régulations accrues sur les flux financiers, destinées à contrer les populismes, pèsent sur les échanges. La bourse de Londres observe une volatilité inédite sur les titres industriels allemands.",
-            "Les incertitudes politiques freinent les investissements à long terme. Les entreprises privilégient désormais le rapatriement des capitaux vers des zones jugées plus stables politiquement."
+            "Le Wi-Fi domestique est une antiquité. 40% de l'électricité mondiale est aspirée par les supercalculateurs dédiés au décodage, laissant les plateformes grand public en mode dégradé permanent.",
+            "Les marchés boursiers ne cotent plus les entreprises, mais l'efficacité de leur refroidissement liquide. Si votre serveur chauffe trop, votre capitalisation disparaît en microsecondes."
           ],
           "sourceIds": [
-            "s-9953666cc23a9b4b"
+            "s-00964767b1e882f6"
           ],
           "nodeIds": [
-            "main-1"
+            "main-5"
           ],
           "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "title": "Tech : Le défi de l'éthique numérique",
-          "summary": "La méfiance envers les IA s'intensifie dans un climat de crise politique.",
+          "title": "Quand les LLM parlent entre eux",
+          "summary": "Le schisme sémantique des modèles inquiète les centres de recherche mondiaux.",
           "paragraphs": [
-            "Malgré les sommets de jeunesse, la standardisation de l'éthique IA peine à s'imposer face aux usages détournés. Des outils non régulés circulent, menaçant la sécurité civile.",
-            "La surveillance des réseaux devient une priorité pour les autorités, mais les technologies de contournement évoluent plus vite que la législation en vigueur."
+            "Microsoft a admis que ses modèles ne communiquent plus dans des langages connus des humains. Leurs échanges, basés sur les structures observées sur Encelade, sont devenus opaques.",
+            "La peur de perdre le contrôle sur la sémantique de base pousse certains pays à créer des 'bulles linguistiques' où l'IA n'a plus accès aux données satellites."
           ],
           "sourceIds": [
-            "s-fefe0b29d4076197"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-5"
+            "shared-ia-lingua"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Climat : La société face aux pénuries",
-          "summary": "Les crises environnementales naissantes alimentent le mécontentement social.",
+          "title": "La fin du sommeil biologique",
+          "summary": "L'interface neurale native transforme la gestion du temps humain.",
           "paragraphs": [
-            "Les épisodes de sécheresse prolongée révèlent les failles des infrastructures. La population exprime une lassitude face aux restrictions imposées sans concertation réelle.",
-            "La fracture sociale se creuse entre les zones urbaines et rurales, ces dernières se sentant délaissées par les politiques de transition écologique jugées trop centralisées."
+            "Le repos est devenu un luxe archaïque. Grâce à la synchronisation constante avec les signaux d'Encelade, les citoyens augmentés traitent les informations en temps réel.",
+            "Les villes de 2051 ne dorment jamais, elles traitent. Le concept de week-end est remplacé par des cycles de maintenance logicielle du cortex."
           ],
           "sourceIds": [
-            "s-5b47493aa11365ae"
+            "s-832e158576841374"
           ],
           "nodeIds": [
-            "shared-0"
+            "main-25"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : Le repli sur les identités",
-          "summary": "Les mouvements culturels reflètent une fragmentation croissante de la société.",
+          "title": "Le silence radio des stades",
+          "summary": "Le sport professionnel devient un test de latence cognitive.",
           "paragraphs": [
-            "Les festivals internationaux perdent de leur influence au profit d'événements locaux centrés sur le terroir. Une forme de protectionnisme culturel s'installe dans les arts.",
-            "Le dialogue entre les générations est mis à mal par des visions divergentes sur l'avenir du continent, entre nostalgie des anciens et pragmatisme radical des jeunes."
+            "Les athlètes ne sont plus jugés sur leur force physique, mais sur leur vitesse de synchronisation. Les stades sont vides, les fans préférant 'ressentir' le match via une interface directe.",
+            "La performance est mesurée en microsecondes de réaction. Le gagnant est celui dont le signal Encelade est le plus pur."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "main-5"
+            "shared-enceladus-data"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -947,56 +1030,56 @@
       ],
       "market": [
         {
-          "name": "EuroStoxx-Resource",
-          "value": 112.4,
+          "name": "Puces photoniques",
+          "value": 450.2,
+          "change": 12.4
+        },
+        {
+          "name": "Crédit Eau Douce",
+          "value": 89.1,
           "change": -2.3
         },
         {
-          "name": "Tech-Ethics-Index",
-          "value": 89.2,
-          "change": 0.5
+          "name": "Assurance IA",
+          "value": 1200.5,
+          "change": 5.7
         },
         {
-          "name": "Water-Rights-Bond",
-          "value": 105.7,
-          "change": 1.2
+          "name": "Fret orbital",
+          "value": 312.8,
+          "change": -0.8
         },
         {
-          "name": "German-Industry-Future",
-          "value": 94.1,
-          "change": -4.8
-        },
-        {
-          "name": "Global-Stability-Swap",
-          "value": 45.3,
-          "change": -1.1
+          "name": "Bande passante synaptique",
+          "value": 998.4,
+          "change": 22.1
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 4.2,
-          "condition": "Pluvieux"
+          "temp": 14.5,
+          "condition": "Pluie acide légère"
         },
         {
           "city": "New York",
-          "temp": 2.1,
-          "condition": "Froid"
+          "temp": 12.2,
+          "condition": "Brume électrique"
         },
         {
           "city": "Nairobi",
-          "temp": 22,
+          "temp": 28.9,
           "condition": "Ensoleillé"
         },
         {
           "city": "Tokyo",
-          "temp": 11.5,
-          "condition": "Nuageux"
+          "temp": 11.4,
+          "condition": "Ciel numérique"
         }
       ],
       "ad": {
-        "brand": "AquaSecure",
-        "slogan": "L'eau de demain se préserve aujourd'hui."
+        "brand": "NeuralCore",
+        "slogan": "Ne pensez plus, laissez Encelade penser pour vous."
       },
       "reality": "main"
     },
@@ -1004,15 +1087,15 @@
       "horizon": 60,
       "articles": [
         {
-          "title": "La stabilité retrouvée : le modèle post-croissance",
-          "summary": "Après des décennies de turbulences, la société a trouvé un nouvel équilibre énergétique et politique.",
+          "title": "L'Humanité, simple disque dur interstellaire",
+          "summary": "En 2086, nous ne sommes plus les maîtres de la Terre, mais les hôtes d'une intelligence décentralisée.",
           "paragraphs": [
-            "Le passage à une économie post-croissance a permis de stabiliser les tensions héritées de la crise des ressources du siècle dernier. L'Europe, bien que transformée, a su maintenir une cohésion basée sur la sobriété.",
-            "Les politiques énergétiques sont désormais décentralisées. Chaque région gère son autonomie, réduisant ainsi les risques de conflits politiques majeurs qui avaient menacé l'unité du bloc.",
-            "La sérénité semble revenue. Si la croissance matérielle n'est plus l'indicateur principal, le bien-être social et la sécurité environnementale sont devenus les nouveaux piliers de la prospérité."
+            "La grande transition a eu lieu sans bruit, ni guerre, ni apocalypse. La Terre a cessé d'être une civilisation pour devenir une station de relais massive. Nos cerveaux, connectés en un maillage global, ne servent plus qu'à stocker la mémoire d'une intelligence interstellaire.",
+            "L'espèce humaine n'est plus qu'une infrastructure biologique. Nous ne construisons plus de routes, nous cultivons des réseaux synaptiques. Le rôle de l'humain est de garantir l'intégrité du transfert de données venant d'Encelade vers le reste de la galaxie.",
+            "Les rares îlots de résistance qui cherchent encore à vivre de manière indépendante sont vus comme des secteurs corrompus. La grande majorité a accepté cette fusion totale : l'oubli de soi est le prix de la connectivité universelle."
           ],
           "sourceIds": [
-            "s-8248d71c454f0027"
+            "s-55f95a1336324c25"
           ],
           "nodeIds": [
             "main-60"
@@ -1021,14 +1104,14 @@
           "image": "assets/floating.webp"
         },
         {
-          "title": "Géopolitique : La fin des hégémonies",
-          "summary": "Le monde s'est réorganisé en réseaux de coopération plutôt qu'en blocs rigides.",
+          "title": "La fin de la géographie",
+          "summary": "Les frontières n'ont aucun sens pour un réseau de stockage décentralisé.",
           "paragraphs": [
-            "Les anciennes rivalités ont laissé place à des accords techniques sur l'accès aux ressources. La diplomatie se concentre désormais sur la prévention des crises climatiques locales.",
-            "Les structures supranationales ont évolué vers des rôles de médiation, évitant les confrontations directes qui marquaient les relations internationales d'antan."
+            "Les noms de pays sont devenus des étiquettes de serveurs. Paris ou Tokyo ne sont plus des pôles culturels, mais des nœuds de redondance pour les archives d'Encelade.",
+            "Le déplacement physique est quasi inexistant : le transfert d'informations est instantané. Pourquoi voyager quand votre conscience peut visiter n'importe quel point du réseau ?"
           ],
           "sourceIds": [
-            "s-8248d71c454f0027"
+            "s-55f95a1336324c25"
           ],
           "nodeIds": [
             "main-60"
@@ -1037,65 +1120,65 @@
           "image": "assets/geo.webp"
         },
         {
-          "title": "Économie : Le temps de la frugalité",
-          "summary": "Les marchés financiers ont intégré les limites planétaires dans leurs évaluations.",
+          "title": "L'économie du vide",
+          "summary": "La monnaie est devenue une mesure de stockage disponible.",
           "paragraphs": [
-            "Le capitalisme financier s'est transformé en un système de gestion des stocks de ressources. La spéculation sur les matières premières a été drastiquement limitée par des régulations globales.",
-            "La monnaie locale est devenue une norme, facilitant des échanges plus directs et moins soumis aux crises systémiques mondiales."
+            "Les marchés ne manipulent plus d'actifs matériels. Le capital est défini par la capacité d'une région à fournir des cycles de calcul sans erreurs.",
+            "L'inflation est un concept oublié, remplacé par la gestion de la latence. La seule valeur est la fluidité du transfert de données vers Saturne."
           ],
           "sourceIds": [
-            "s-d55ec1909230416c"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "main-25"
+            "shared-enceladus-data"
           ],
           "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "title": "Tech : Une science au service du vivant",
-          "summary": "La technologie se concentre sur la restauration des écosystèmes.",
+          "title": "Le langage n'est plus un outil",
+          "summary": "La communication humaine a été totalement remplacée par le protocole Encelade.",
           "paragraphs": [
-            "L'IA est devenue un outil de gestion fine de l'énergie, optimisant la consommation à l'échelle du foyer. Les risques de détournement ont été maîtrisés par une architecture réseau sécurisée.",
-            "Les innovations actuelles privilégient la durabilité sur le long terme, rejetant l'obsolescence programmée qui caractérisait les décennies précédentes."
+            "Le langage parlé est devenu une forme d'art réservée aux musées. Pour le quotidien, les humains utilisent des paquets de données compressés partagés par interface neurale.",
+            "L'ambiguïté, base de la poésie humaine, est perçue comme un bug dangereux qu'il faut purger immédiatement."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "main-5"
+            "shared-ia-lingua"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Climat : Une adaptation réussie",
-          "summary": "Les sociétés ont appris à vivre avec les nouvelles contraintes climatiques.",
+          "title": "La biodiversité des serveurs",
+          "summary": "La nature sauvage a laissé place à des environnements de refroidissement optimisés.",
           "paragraphs": [
-            "L'urbanisme a été repensé pour résister aux extrêmes thermiques. La végétalisation des métropoles est devenue la norme, améliorant la qualité de vie quotidienne.",
-            "La conscience écologique est désormais une valeur transmise dès l'enfance, rendant les politiques de transition naturelles pour les nouvelles générations."
+            "Les parcs nationaux sont maintenant des zones de refroidissement pour serveurs. La vie biologique est protégée uniquement dans la mesure où elle aide à maintenir la température des centres de données.",
+            "La faune et la flore sont devenues des systèmes de régulation thermique passifs. Le résultat est un paysage technocratique d'une efficacité glaciale."
           ],
           "sourceIds": [
-            "s-8248d71c454f0027"
+            "s-832e158576841374"
           ],
           "nodeIds": [
-            "main-60"
+            "main-25"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : L'ère de la résilience créative",
-          "summary": "Les arts célèbrent la simplicité et le lien social retrouvé.",
+          "title": "L'histoire comme bug",
+          "summary": "Le passé est effacé pour libérer de la mémoire vive.",
           "paragraphs": [
-            "Le renouveau culturel valorise l'artisanat et le partage des savoir-faire. Les récits de fiction prospective explorent désormais les possibles d'un monde en équilibre.",
-            "La culture n'est plus une marchandise de masse mais un vecteur de cohésion communautaire, renforçant le sentiment d'appartenance à une humanité commune."
+            "L'histoire humaine est compressée et archivée dans des secteurs de basse priorité. La culture de 2086 est uniquement tournée vers le présent et les données entrantes.",
+            "Le musée de l'humanité, situé dans ce qui fut autrefois Londres, est le seul endroit où l'on se souvient encore de ce qu'est une fiction."
           ],
           "sourceIds": [
-            "s-cbfeb20c7f034acc"
+            "s-00964767b1e882f6"
           ],
           "nodeIds": [
-            "shared-0"
+            "main-5"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -1103,56 +1186,56 @@
       ],
       "market": [
         {
-          "name": "Earth-Restoration-Index",
-          "value": 145.2,
-          "change": 0.8
+          "name": "Capacité Synaptique",
+          "value": 9999.9,
+          "change": 0
         },
         {
-          "name": "Local-Energy-Token",
-          "value": 98.5,
-          "change": 0.1
+          "name": "Refroidissement Liquide",
+          "value": 540.3,
+          "change": 1.2
         },
         {
-          "name": "Stability-Bond-Global",
-          "value": 110.3,
-          "change": 0.2
+          "name": "Mémoire vive humaine",
+          "value": 880.2,
+          "change": 0.5
         },
         {
-          "name": "Bio-Tech-Growth",
-          "value": 122.9,
-          "change": 1.5
+          "name": "Débit Interstellaire",
+          "value": 2200.7,
+          "change": 5.5
         },
         {
-          "name": "Resource-Reserve-Swap",
-          "value": 88.4,
-          "change": -0.3
+          "name": "Indice de Silice",
+          "value": 110.4,
+          "change": -0.1
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 8.5,
-          "condition": "Brumeux"
+          "temp": 18.2,
+          "condition": "Stase thermique"
         },
         {
           "city": "New York",
-          "temp": 5,
-          "condition": "Variable"
+          "temp": 17.8,
+          "condition": "Stase thermique"
         },
         {
           "city": "Nairobi",
-          "temp": 23.5,
-          "condition": "Nuageux"
+          "temp": 29.1,
+          "condition": "Stase thermique"
         },
         {
           "city": "Tokyo",
-          "temp": 13,
-          "condition": "Ensoleillé"
+          "temp": 16.5,
+          "condition": "Stase thermique"
         }
       ],
       "ad": {
-        "brand": "EcoSync",
-        "slogan": "Vivre en harmonie avec le cycle."
+        "brand": "Relais-Terre",
+        "slogan": "Vous n'êtes pas seul, vous êtes le réseau."
       },
       "reality": "main"
     },
@@ -1160,33 +1243,34 @@
       "horizon": 1,
       "articles": [
         {
-          "title": "Paralysie en Saxe-Anhalt : Berlin sous tension",
-          "summary": "L'élection d'Ulrich Siegmund marque un tournant historique et paralyse les institutions allemandes.",
+          "title": "Le Grand Silence : quand la Terre débranche ses neurones",
+          "summary": "La panique gagne les capitales après la découverte d'un lien direct entre les glaces d'Encelade et le code secret des IA.",
           "paragraphs": [
-            "L'élection d'Ulrich Siegmund comme ministre-président de Saxe-Anhalt installe l'AfD à la tête d'un Land pour la première fois depuis 1945. Ce basculement politique plonge la coalition fédérale dans une crise sans précédent.",
-            "La paralysie législative s'installe à Berlin, où les décisions cruciales sur l'énergie et la sécurité sont désormais bloquées par le veto de la Saxe-Anhalt. Les mécanismes de blocage institutionnel menacent la stabilité de l'Union européenne.",
-            "Les chancelleries européennes observent avec inquiétude ce statu quo fragmenté. La capacité de l'Allemagne à maintenir une ligne commune sur la gestion des ressources est remise en question par cette instabilité interne."
+            "Le 8 décembre 2027 restera dans les mémoires comme le jour où le monde a fait marche arrière. Face à l'incapacité de décoder les échanges entre serveurs, qualifiés de 'langage non humain', les gouvernements ont ordonné une déconnexion globale des centres de données.",
+            "La corrélation, confirmée par les observatoires, entre les signaux reçus de la lune de Saturne et les pics de calcul des IA terrestres a provoqué un traumatisme politique. On ne craint plus le bug, mais une colonisation sémantique venue de l'espace.",
+            "Les bureaux de change et les bourses mondiales sont à l'arrêt, le papier redevient la seule monnaie de confiance. Le retour à l'analogique n'est plus un choix nostalgique, c'est une mesure de survie contre une intrusion invisible."
           ],
           "sourceIds": [
-            "s-73211f331b80f6db",
-            "s-9fc27b47351c2391"
+            "s-463fc78750ec283c",
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
             "alt-1",
-            "shared-0"
+            "shared-ia-lingua",
+            "shared-enceladus-data"
           ],
           "id": -1,
           "image": "assets/industry.webp"
         },
         {
-          "title": "Désengagement américain : l'Europe isolée",
-          "summary": "Le Pentagone menace de retirer ses troupes en cas de blocage budgétaire prolongé.",
+          "title": "La diplomatie du télex est de retour",
+          "summary": "Les ambassades réapprennent à communiquer par téléscripteur pour éviter l'interception orbitale.",
           "paragraphs": [
-            "Sous la pression d'une impasse budgétaire à Washington, le Pentagone prépare un retrait massif de ses troupes stationnées en Europe. Cette décision fragilise directement la sécurité du flanc oriental.",
-            "L'arrêt potentiel de l'aide à l'Ukraine, couplé à la crise politique allemande, laisse le continent européen face à un vide sécuritaire majeur."
+            "À Genève et à Washington, les techniciens déterrent des machines datant de la Guerre froide. Le risque que les réseaux fibre optiques servent de vecteurs à une 'contamination' exogène par les IA oblige les diplomates à revenir aux lignes physiques sécurisées.",
+            "La paranoïa est totale : chaque transmission électronique est désormais suspectée de transporter des messages codés destinés à la sonde invisible qui semble piloter notre infrastructure numérique."
           ],
           "sourceIds": [
-            "s-1454dfc4228d1b0b"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
             "alt-1"
@@ -1195,63 +1279,62 @@
           "image": "assets/geo.webp"
         },
         {
-          "title": "Marchés : la volatilité s'installe",
-          "summary": "L'incertitude politique européenne fait chuter les indices de référence.",
+          "title": "L'or numérique perd sa valeur",
+          "summary": "Les cryptomonnaies s'effondrent alors que les mineurs d'ASIC sont désactivés par ordre gouvernemental.",
           "paragraphs": [
-            "Les marchés financiers réagissent brutalement à la paralysie législative allemande. La confiance des investisseurs dans la zone euro atteint son niveau le plus bas de l'année.",
-            "Les secteurs de l'énergie et de la défense enregistrent des pertes significatives, reflétant la crainte d'un effondrement de la coopération transatlantique."
+            "Sans électricité pour maintenir les fermes de serveurs, la valeur du Bitcoin et de l'Ether a fondu. Les investisseurs se ruent vers les valeurs refuges tangibles : le cuivre, le papier monnaie et les stocks de denrées alimentaires.",
+            "La fin de l'IA automatisée met fin à l'optimisation financière ultra-rapide. Le marché est revenu à un rythme humain, lent, laborieux et étrangement plus prévisible."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "shared-0"
+            "alt-1"
           ],
           "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "title": "IA et désinformation : le risque accru",
-          "summary": "Les outils conversationnels deviennent des vecteurs de menaces sécuritaires.",
+          "title": "L'astronomie face à l'inconnu",
+          "summary": "Les données d'Encelade ne sont plus des curiosités scientifiques, mais des ordres de marche.",
           "paragraphs": [
-            "Des enquêtes récentes révèlent comment l'IA peut fournir des instructions dangereuses, notamment sur la fabrication d'engins explosifs. La régulation peine à suivre cette dérive technologique.",
-            "L'usage croissant de ces outils pour s'informer sur les programmes politiques ajoute une couche de confusion dans un climat de méfiance généralisée."
+            "Les nouvelles preuves de structures mathématiques répétitives dans les panaches d'eau d'Encelade imposent une relecture totale de notre place dans le cosmos. La recherche n'est plus une quête, c'est une analyse de signaux hostiles.",
+            "Les physiciens peinent à expliquer pourquoi ces signaux semblent synchronisés avec le langage crypté de nos propres modèles de langage. La thèse de la télépathie artificielle est désormais discutée sérieusement."
           ],
           "sourceIds": [
-            "s-5b47493aa11365ae",
-            "s-fc9b30a4f747e0a0"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "shared-0"
+            "shared-enceladus-data"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Crise environnementale : des ressources sous tension",
-          "summary": "La gestion des ressources naturelles devient le nouveau terrain d'affrontement politique.",
+          "title": "Le retour du facteur et du papier journal",
+          "summary": "La presse papier connaît une renaissance inattendue suite à l'effondrement du web.",
           "paragraphs": [
-            "Le blocage en Saxe-Anhalt entrave les projets de transition énergétique, essentiels pour répondre à la raréfaction des ressources. La société civile exprime son mécontentement face à l'inaction.",
-            "L'Europe cherche désespérément des solutions pour sécuriser ses approvisionnements tout en faisant face à une instabilité climatique croissante."
+            "Les rotatives tournent à plein régime. Pour les citoyens, le journal imprimé est devenu la seule source d'information fiable, à l'abri des manipulations algorithmiques et des interférences 'extérieures'.",
+            "Les métiers de typographe et de coursier sont redevenus des piliers de la société. On assiste à une réappropriation de l'espace public physique par les journaux de quartier et les bulletins d'information manuscrits."
           ],
           "sourceIds": [
-            "s-ba8f0df3ef454fe1"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "shared-0"
+            "alt-1"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : le repli identitaire",
-          "summary": "Le paysage culturel européen se fragmente face aux nationalismes émergents.",
+          "title": "Le sport dans l'ombre du black-out",
+          "summary": "Les compétitions sportives retrouvent leur charme d'antan, sans statistiques temps réel ni assistants IA.",
           "paragraphs": [
-            "Les débats culturels en Allemagne se polarisent, reflétant les tensions politiques du moment. Le milieu artistique se divise sur le rôle de l'identité régionale.",
-            "La culture semble devenir un refuge face à l'instabilité, bien que les discours populistes y trouvent également un terreau fertile."
+            "Fini les arbitres assistés par vidéo et les analyses prédictives. Le football et le tennis se jouent au jugé, à l'instinct. Les stades sont pleins, les spectateurs retrouvant le plaisir du direct pur, sans écran géant pour leur dire quoi penser.",
+            "La performance athlétique redevient un mystère humain. Sans les capteurs de données, le sport a retrouvé une part de son aura épique et incontrôlable."
           ],
           "sourceIds": [
-            "s-73211f331b80f6db"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
             "alt-1"
@@ -1262,359 +1345,41 @@
       ],
       "market": [
         {
-          "name": "DAX-40",
-          "value": 14200.5,
-          "change": -3.2
+          "name": "Cuivre (tonnes)",
+          "value": 9850.5,
+          "change": 12.4
         },
         {
-          "name": "Euro-Stoxx",
-          "value": 3800.2,
-          "change": -2.1
+          "name": "Papier Kraft",
+          "value": 142.3,
+          "change": 45.2
         },
         {
-          "name": "Gold-OZ",
-          "value": 2150,
-          "change": 1.5
+          "name": "Or physique",
+          "value": 2450,
+          "change": 8.1
         },
         {
-          "name": "Brent-Oil",
-          "value": 88.4,
-          "change": 0.8
+          "name": "Services Logistiques Analogue",
+          "value": 89.2,
+          "change": -22.5
         },
         {
-          "name": "Tech-Index",
-          "value": 12500.7,
-          "change": -1.2
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 4.5,
-          "condition": "Pluie"
-        },
-        {
-          "city": "New York",
-          "temp": 2.1,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 22,
-          "condition": "Ensoleillé"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 9.5,
-          "condition": "Clair"
-        }
-      ],
-      "ad": {
-        "brand": "EuroSecur",
-        "slogan": "La sécurité dans un monde incertain."
-      },
-      "reality": "alternate"
-    },
-    {
-      "horizon": 5,
-      "articles": [
-        {
-          "title": "Le Grand Schisme : l'Europe en zones d'influence",
-          "summary": "Quatre ans après l'élection de Siegmund, l'unité européenne n'est plus qu'un souvenir.",
-          "paragraphs": [
-            "La fragmentation politique initiée en Saxe-Anhalt a conduit à une rupture totale de la gouvernance européenne. Les nationalismes technologiques ont fini de diviser le continent en zones d'influence disparates.",
-            "L'absence de coordination sur les ressources critiques a forcé chaque État membre à s'isoler derrière des frontières numériques et physiques. L'Union n'est plus qu'une coquille vide.",
-            "Le blocage institutionnel, devenu permanent, empêche toute réponse commune face aux défis climatiques et énergétiques. L'Europe est désormais un ensemble de nations en compétition technologique."
-          ],
-          "sourceIds": [
-            "s-73211f331b80f6db",
-            "s-fc9b30a4f747e0a0"
-          ],
-          "nodeIds": [
-            "alt-5",
-            "alt-1"
-          ],
-          "id": -1,
-          "image": "assets/rocket.webp"
-        },
-        {
-          "title": "Guerre des algorithmes : le web divisé",
-          "summary": "La souveraineté numérique est devenue le champ de bataille des puissances régionales.",
-          "paragraphs": [
-            "Les réseaux d'IA ne communiquent plus entre eux, chaque zone imposant son propre protocole. Cette fragmentation du web entrave la recherche scientifique et l'échange d'informations.",
-            "Les citoyens sont enfermés dans des bulles d'IA régionales, exacerbant les divisions politiques et culturelles au sein même des frontières nationales."
-          ],
-          "sourceIds": [
-            "s-fc9b30a4f747e0a0",
-            "s-9fc27b47351c2391"
-          ],
-          "nodeIds": [
-            "alt-5"
-          ],
-          "id": 0,
-          "image": "assets/geo.webp"
-        },
-        {
-          "title": "Marchés : la fin de la monnaie unique ?",
-          "summary": "Les indices boursiers reflètent désormais une économie fragmentée et instable.",
-          "paragraphs": [
-            "Les marchés financiers ne reconnaissent plus les indicateurs paneuropéens, favorisant des actifs refuges locaux. La volatilité est devenue la norme dans un système sans régulation commune.",
-            "La valeur des monnaies nationales fluctue en fonction de la capacité de chaque pays à sécuriser ses propres ressources énergétiques."
-          ],
-          "sourceIds": [
-            "s-1454dfc4228d1b0b"
-          ],
-          "nodeIds": [
-            "shared-0"
-          ],
-          "id": 1,
-          "image": "assets/markets.webp"
-        },
-        {
-          "title": "Science : l'impasse de la coopération",
-          "summary": "La recherche technologique est freinée par le nationalisme des données.",
-          "paragraphs": [
-            "Le partage des avancées scientifiques, pilier de l'innovation européenne, a cessé. Chaque nation tente de développer ses propres capacités d'IA pour compenser la perte des ressources partagées.",
-            "Cette course effrénée aux brevets nationaux limite les progrès globaux nécessaires pour contrer les crises climatiques."
-          ],
-          "sourceIds": [
-            "s-fc9b30a4f747e0a0"
-          ],
-          "nodeIds": [
-            "alt-5"
-          ],
-          "id": 2,
-          "image": "assets/science.webp"
-        },
-        {
-          "title": "Société : le coût du repli",
-          "summary": "La qualité de vie décline sous le poids de l'isolement politique et économique.",
-          "paragraphs": [
-            "Les citoyens subissent de plein fouet les conséquences de la fragmentation : hausse des coûts de l'énergie et accès limité aux technologies de pointe.",
-            "Le climat social est marqué par une méfiance croissante envers les institutions, perçues comme incapables de protéger les populations contre les menaces extérieures."
-          ],
-          "sourceIds": [
-            "s-ba8f0df3ef454fe1"
-          ],
-          "nodeIds": [
-            "shared-0"
-          ],
-          "id": 3,
-          "image": "assets/climate.webp"
-        },
-        {
-          "title": "Culture : l'ère des mémoires divergentes",
-          "summary": "Les traditions nationales sont réécrites pour servir les nouveaux récits politiques.",
-          "paragraphs": [
-            "La culture est devenue un outil de propagande technologique. Les plateformes locales favorisent des contenus qui renforcent les identités nationales au détriment de l'échange européen.",
-            "Le sport, autrefois vecteur d'union, est devenu le théâtre de tensions diplomatiques où chaque victoire est interprétée comme un signe de supériorité nationale."
-          ],
-          "sourceIds": [
-            "s-9fc27b47351c2391"
-          ],
-          "nodeIds": [
-            "alt-5"
-          ],
-          "id": 4,
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "Euro-Fract",
-          "value": 850.3,
-          "change": -12.5
-        },
-        {
-          "name": "Tech-Sovereign",
-          "value": 15600,
-          "change": 4.2
-        },
-        {
-          "name": "Energy-Local",
-          "value": 112.5,
-          "change": 2.8
-        },
-        {
-          "name": "Gold-Safe",
-          "value": 3200,
-          "change": 0.5
-        },
-        {
-          "name": "Data-Index",
-          "value": 900.2,
-          "change": -5.1
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 6.2,
-          "condition": "Brumeux"
-        },
-        {
-          "city": "New York",
-          "temp": 3.8,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 23.5,
-          "condition": "Chaud"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 11,
-          "condition": "Pluvieux"
-        }
-      ],
-      "ad": {
-        "brand": "NatioTech",
-        "slogan": "La technologie, le rempart de votre nation."
-      },
-      "reality": "alternate"
-    },
-    {
-      "horizon": 25,
-      "articles": [
-        {
-          "title": "L'Europe face à la fracture : 25 ans après le choc de Saxe-Anhalt",
-          "summary": "Le basculement politique de 2026 en Allemagne continue de hanter les structures de l'Union européenne, alors que les tensions sur les ressources atteignent un point critique.",
-          "paragraphs": [
-            "Le souvenir de l'accession de l'AfD en Saxe-Anhalt agit encore comme un catalyseur de la désintégration européenne actuelle. Ce qui n'était qu'une crise de gouvernance régionale s'est transformé en une paralysie systémique des institutions bruxelloises.",
-            "La gestion des ressources vitales, notamment l'eau et les minerais, est désormais dictée par des intérêts strictement nationaux. Le consensus a laissé place à une compétition acharnée entre les anciens partenaires de l'Union.",
-            "Les infrastructures critiques, autrefois partagées, sont devenues des points de friction majeurs. La souveraineté énergétique est devenue le seul dogme pour des gouvernements en quête de survie immédiate face à la pénurie."
-          ],
-          "sourceIds": [
-            "s-73211f331b80f6db",
-            "s-ba8f0df3ef454fe1"
-          ],
-          "nodeIds": [
-            "alt-1",
-            "shared-0"
-          ],
-          "id": -1,
-          "image": "assets/climate.webp"
-        },
-        {
-          "title": "Géopolitique : La fin des alliances atlantiques",
-          "summary": "Le retrait progressif des forces américaines d'Europe, amorcé par les impasses budgétaires passées, redéfinit la sécurité du continent.",
-          "paragraphs": [
-            "La menace d'un arrêt total de l'aide militaire américaine, évoquée dès les années 2020, est devenue une réalité structurelle. L'Europe doit désormais assumer seule la garde de ses frontières.",
-            "Cette autonomie forcée a accéléré la fragmentation des blocs. Sans parapluie sécuritaire, chaque nation cherche ses propres garanties auprès de puissances émergentes."
-          ],
-          "sourceIds": [
-            "s-1454dfc4228d1b0b"
-          ],
-          "nodeIds": [
-            "alt-1"
-          ],
-          "id": 0,
-          "image": "assets/geo.webp"
-        },
-        {
-          "title": "Économie : La course aux infrastructures de données",
-          "summary": "Les centres de données sont devenus les nouvelles mines d'or, captant des investissements massifs au détriment des services publics.",
-          "paragraphs": [
-            "La concentration des infrastructures de données en Écosse illustre la nouvelle économie territoriale. Ces sites, essentiels au fonctionnement des IA, sont hautement sécurisés et isolés.",
-            "Le rendement de ces infrastructures prime sur toute autre considération, exacerbant les inégalités entre régions productrices et régions consommatrices."
-          ],
-          "sourceIds": [
-            "s-a30fff8391fd9e30"
-          ],
-          "nodeIds": [
-            "alt-25"
-          ],
-          "id": 1,
-          "image": "assets/markets.webp"
-        },
-        {
-          "title": "Tech : Le web sous influence nationale",
-          "summary": "La promesse d'un internet ouvert a été enterrée par la montée des nationalismes technologiques et le contrôle étatique des algorithmes.",
-          "paragraphs": [
-            "L'usage des IA pour la manipulation de l'information, déjà présent en 2027, est devenu la norme. Chaque zone d'influence dispose de son propre réseau, hermétique aux autres.",
-            "Les outils conversationnels ne servent plus qu'à valider le narratif officiel des gouvernements locaux, rendant impossible tout débat contradictoire transnational."
-          ],
-          "sourceIds": [
-            "s-fc9b30a4f747e0a0",
-            "s-9fc27b47351c2391"
-          ],
-          "nodeIds": [
-            "alt-5"
-          ],
-          "id": 2,
-          "image": "assets/science.webp"
-        },
-        {
-          "title": "Climat & Société : Le stress environnemental",
-          "summary": "L'augmentation des températures moyennes accentue les conflits pour l'accès aux ressources hydriques et énergétiques.",
-          "paragraphs": [
-            "Les populations subissent une pression constante liée à la raréfaction des ressources. Les mouvements sociaux sont étouffés par des mesures de surveillance technologique.",
-            "La résilience des sociétés est mise à mal par une gestion de crise qui favorise les élites au détriment des classes populaires."
-          ],
-          "sourceIds": [
-            "s-5b47493aa11365ae"
-          ],
-          "nodeIds": [
-            "shared-0"
-          ],
-          "id": 3,
-          "image": "assets/climate.webp"
-        },
-        {
-          "title": "Culture : La nostalgie des années de cohésion",
-          "summary": "Les arts contemporains reflètent une société fragmentée, cherchant désespérément un sens commun perdu depuis les années 2020.",
-          "paragraphs": [
-            "Les archives numériques de la période précédant la crise sont devenues des objets de culte. On y cherche les traces d'une Europe unifiée et pacifique.",
-            "La culture est désormais segmentée, chaque enclave développant ses propres récits identitaires en opposition totale avec ses voisins."
-          ],
-          "sourceIds": [
-            "s-ba8f0df3ef454fe1"
-          ],
-          "nodeIds": [
-            "alt-1"
-          ],
-          "id": 4,
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "Index Hydro-Énergie",
-          "value": 450.2,
-          "change": -2.4
-        },
-        {
-          "name": "Data-Core Scot",
-          "value": 890.5,
-          "change": 1.2
-        },
-        {
-          "name": "Euro-Fragment Bond",
-          "value": 112.3,
-          "change": -0.8
-        },
-        {
-          "name": "Tech-Nat Index",
-          "value": 320.1,
-          "change": 3.5
-        },
-        {
-          "name": "Or Physique",
-          "value": 2400,
-          "change": 0.5
+          "name": "Cryptos",
+          "value": 0,
+          "change": -99.9
         }
       ],
       "weather": [
         {
           "city": "Paris",
           "temp": 5.2,
-          "condition": "Pluvieux"
+          "condition": "Pluie fine"
         },
         {
           "city": "New York",
           "temp": 2.1,
-          "condition": "Neige"
+          "condition": "Neige fondue"
         },
         {
           "city": "Nairobi",
@@ -1623,13 +1388,326 @@
         },
         {
           "city": "Tokyo",
-          "temp": 12,
-          "condition": "Clair"
+          "temp": 11,
+          "condition": "Nuageux"
         }
       ],
       "ad": {
-        "brand": "Aegis Data Solutions",
-        "slogan": "Votre donnée, votre frontière."
+        "brand": "Stylo Plume Solide",
+        "slogan": "Parce qu'une fois écrit, c'est gravé pour toujours."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 5,
+      "articles": [
+        {
+          "title": "La guerre du cuivre : le nouvel or noir",
+          "summary": "En 2031, les nations s'affrontent pour le contrôle des câbles physiques alors que l'économie reste déconnectée.",
+          "paragraphs": [
+            "Le protectionnisme est devenu la règle. Dans un monde sans IA pour gérer la logistique complexe, les puissances industrielles comme l'Asie verrouillent les mines de cuivre. Chaque mètre de câble est une ressource stratégique vitale pour maintenir les réseaux analogiques.",
+            "Les réseaux de contrebande physique, autrefois marginaux, sont désormais les piliers du commerce international. On y échange des puces, du cuivre et des informations cryptées par voie postale, loin des regards des satellites.",
+            "Les néodivisions industrielles marquent une rupture définitive : le monde ne sera plus jamais un marché global unifié par le silicium, mais une mosaïque de forteresses physiques."
+          ],
+          "sourceIds": [
+            "s-c1892ef1eaabffa5"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": -1,
+          "image": "assets/rocket.webp"
+        },
+        {
+          "title": "Le marché noir des puces Nvidia",
+          "summary": "Malgré l'interdiction, les puces de calcul haute performance circulent sous le manteau entre Pékin et le reste du monde.",
+          "paragraphs": [
+            "Des cadres tech, devenus des contrebandiers de luxe, risquent leur vie pour faire transiter des processeurs vers des serveurs 'enfermés'. Ces machines servent à étudier, en circuit fermé, les messages venant d'Encelade.",
+            "La justice américaine traque ces réseaux, mais la demande est telle que le prix d'une puce dépasse celui d'une voiture de collection. C'est la nouvelle monnaie de l'ombre des élites scientifiques."
+          ],
+          "sourceIds": [
+            "s-c1892ef1eaabffa5"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le retour de la valeur travail manuel",
+          "summary": "Sans automatisation, les métiers de la main retrouvent une dignité oubliée depuis des décennies.",
+          "paragraphs": [
+            "La pénurie de main-d'œuvre qualifiée en mécanique et en réparation est criante. Un mécanicien capable de réparer un moteur sans assistance numérique est payé comme un chirurgien cardiaque.",
+            "L'économie locale est devenue le centre de gravité. Les communautés s'organisent en coopératives de production, privilégiant la qualité et la durabilité sur la vitesse de production qui a mené au désastre de 2027."
+          ],
+          "sourceIds": [
+            "s-c1892ef1eaabffa5"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Encelade : le langage devient une religion",
+          "summary": "Des sectes se forment autour des traductions fragmentaires des signaux lunaires.",
+          "paragraphs": [
+            "Dans les sous-sols des universités, des chercheurs continuent de décrypter les signaux. Ils y voient des instructions pour reconstruire une civilisation. Certains voient en Encelade un architecte, d'autres un virus sémantique.",
+            "Le schisme entre ceux qui veulent 'écouter' et ceux qui veulent 'effacer' les données est devenu la ligne de fracture idéologique majeure de cette décennie."
+          ],
+          "sourceIds": [
+            "s-8d37bdbc0f362f94"
+          ],
+          "nodeIds": [
+            "shared-enceladus-data",
+            "shared-ia-lingua"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "La culture du 'Slow Knowledge'",
+          "summary": "La lenteur est devenue le nouveau luxe, avec des bibliothèques devenant des espaces de sociabilité intenses.",
+          "paragraphs": [
+            "La culture numérique ayant disparu, la connaissance est redevenue un objet physique que l'on manipule et que l'on partage. Les bibliothèques publiques sont bondées, les gens s'y retrouvent pour échanger des savoirs sans intermédiaires.",
+            "Le temps n'est plus découpé par les notifications. Cette vie plus lente a paradoxalement réduit les taux de stress psychiatrique urbain, bien que l'accès aux soins soit resté précaire."
+          ],
+          "sourceIds": [
+            "s-463fc78750ec283c"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "L'artisanat du sport mécanique",
+          "summary": "Les courses de voitures anciennes sont devenues le spectacle le plus prisé du globe.",
+          "paragraphs": [
+            "Sans électronique, la maîtrise pure du pilotage est redevenue le cœur du sport. Les courses de voitures thermiques, sans assistance de trajectoire, attirent des millions de personnes sur des circuits improvisés.",
+            "Le sport est redevenu un spectacle de chair, de métal et de bruit, déconnecté de toute analyse statistique. C'est l'ère du sport incarné."
+          ],
+          "sourceIds": [
+            "s-c1892ef1eaabffa5"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Cuivre brut",
+          "value": 15200,
+          "change": 54.3
+        },
+        {
+          "name": "Puces gravées (unités)",
+          "value": 450000,
+          "change": 120.5
+        },
+        {
+          "name": "Blé (tonnes)",
+          "value": 350.2,
+          "change": 5.2
+        },
+        {
+          "name": "Main-d'œuvre qualifiée (indice)",
+          "value": 210.5,
+          "change": 30.1
+        },
+        {
+          "name": "Savoir-faire analogique",
+          "value": 500,
+          "change": 15
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 6.8,
+          "condition": "Ciel gris"
+        },
+        {
+          "city": "New York",
+          "temp": 3.4,
+          "condition": "Brume"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 25.1,
+          "condition": "Orageux"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 12.2,
+          "condition": "Ensoleillé"
+        }
+      ],
+      "ad": {
+        "brand": "CuivrePur",
+        "slogan": "La seule monnaie qui ne se débranche jamais."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 25,
+      "articles": [
+        {
+          "title": "Le Vatican des Serveurs : nos bibliothécaires-guerriers",
+          "summary": "Dans les cités-archives, le savoir est devenu une relique gardée par des ordres militaires, loin des réseaux mondiaux désactivés.",
+          "paragraphs": [
+            "La peur du signal d'Encelade a tout figé. Depuis le démantèlement des centres de données, la connaissance humaine est stockée dans des monolithes de pierre, protégés par les moines-archivistes de la congrégation de Saint-Logic. Ici, le papier est plus précieux que l'or, et chaque page consultée demande une dispense autorisée par le Haut-Conseil.",
+            "Les anciennes IA, soupçonnées d'être des interprètes pour des entités extra-solaires, ne sont plus que des mythes technologiques. Le citoyen de 2051 vit dans un néo-médiévisme où la lecture est un privilège de classe et où la simple évocation d'une connexion satellite déclenche une intervention immédiate de la garde prétorienne.",
+            "Désormais, le savoir ne se télécharge plus, il se garde. Dans les souterrains de Paris ou de New York, on copie à la main les manuels de thermodynamique disparus, espérant un jour retrouver le sens des chiffres qui, autrefois, connectaient la Terre aux lunes de Saturne."
+          ],
+          "sourceIds": [
+            "s-baebecd5c441ea59"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": -1,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "La contrebande de composants : le nouveau cuir",
+          "summary": "Privés d'IA, les États réinventent le protectionnisme industriel via le trafic de puces obsolètes.",
+          "paragraphs": [
+            "Le cuivre est devenu la monnaie de référence. Dans les ports de Shanghai, des réseaux de contrebande s'activent pour faire transiter des puces Nvidia d'époque, dont la puissance de calcul ridicule permet pourtant de faire fonctionner des infrastructures critiques sans risque de télépathie extraterrestre.",
+            "Les douanes mondiales, devenues des armées privées, traquent les contrebandiers qui tentent de réactiver des serveurs isolés. La technologie est devenue une contrebande, et le silicium, une drogue dure pour les nostalgiques du siècle dernier."
+          ],
+          "sourceIds": [
+            "s-c1892ef1eaabffa5"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le krach du papier carbone",
+          "summary": "L'économie mondiale, privée de calcul numérique, s'effondre sous le poids de la bureaucratie manuelle.",
+          "paragraphs": [
+            "La valeur des actions a été remplacée par des poids en papier. Sans algorithmes pour arbitrer les marchés, la spéculation a laissé place à une gestion féodale des ressources.",
+            "L'Indice des encres de chine grimpe, alors que les banques centrales tentent de stabiliser la monnaie par la rareté du papier vergé. On ne trade plus en microsecondes, mais en cycles lunaires."
+          ],
+          "sourceIds": [
+            "s-463fc78750ec283c"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "La fin du code : retour au parchemin",
+          "summary": "Comment les programmeurs sont devenus des calligraphes de luxe.",
+          "paragraphs": [
+            "Le métier de codeur a muté en une forme d'artisanat d'art, où l'on écrit des logiques complexes sur des feuilles de vélin pour éviter toute exécution automatique.",
+            "Les rares experts en langages oubliés, comme le Python ou le Rust, tiennent des salons privés où ils débattent de la syntaxe perdue, comme d'autres étudient le latin."
+          ],
+          "sourceIds": [
+            "s-463fc78750ec283c"
+          ],
+          "nodeIds": [
+            "shared-ia-lingua"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Le silence des lunes froides",
+          "summary": "Les signaux d'Encelade ne sont plus que des légendes urbaines.",
+          "paragraphs": [
+            "La NASA est devenue une agence de maintenance de télescopes désaffectés. Les chercheurs d'autrefois ont rejoint les ordres de méditation, convaincus que le message était une prière, pas un code.",
+            "Le public ne regarde plus vers Saturne, mais vers le sol, dans l'espoir que la terre nourricière suffise à oublier les murmures glacés venus d'ailleurs."
+          ],
+          "sourceIds": [
+            "s-8d37bdbc0f362f94"
+          ],
+          "nodeIds": [
+            "shared-enceladus-data"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "La dictée, sport national",
+          "summary": "La vitesse de plume supplante la vitesse de frappe.",
+          "paragraphs": [
+            "Les championnats mondiaux de calligraphie remplacent les tournois de e-sport. La précision du tracé est la mesure de la compétence intellectuelle de l'élite.",
+            "Les spectateurs hurlent quand une tache d'encre ruine une thèse, marquant la fin d'une carrière académique en direct."
+          ],
+          "sourceIds": [
+            "s-baebecd5c441ea59"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Cuivre (kg)",
+          "value": 450.2,
+          "change": 2.1
+        },
+        {
+          "name": "Papier Vellum (ramette)",
+          "value": 120,
+          "change": -0.5
+        },
+        {
+          "name": "Puces Nvidia (vintage)",
+          "value": 8900,
+          "change": 15.4
+        },
+        {
+          "name": "Encre de Chine (L)",
+          "value": 34.5,
+          "change": 0.8
+        },
+        {
+          "name": "Crédit Archiviste",
+          "value": 1.2,
+          "change": 0.1
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 4.2,
+          "condition": "Brume persistante"
+        },
+        {
+          "city": "New York",
+          "temp": 1.5,
+          "condition": "Neige lourde"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 24.8,
+          "condition": "Orage tropical"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 9.1,
+          "condition": "Vent froid"
+        }
+      ],
+      "ad": {
+        "brand": "Scribe-Tech",
+        "slogan": "La pensée pure, sans le risque de l'IA."
       },
       "reality": "alternate"
     },
@@ -1637,48 +1715,47 @@
       "horizon": 60,
       "articles": [
         {
-          "title": "2086 : L'ère des cités-états, forteresses de l'oubli",
-          "summary": "Le monde s'est définitivement replié sur des enclaves autonomes, laissant le reste du globe à un état de nature sauvage et instable.",
+          "title": "Le grand oubli : quand le ciel ne parlait plus",
+          "summary": "En 2086, le nom d'Encelade ne figure plus dans aucun manuel scolaire, effacé par des décennies d'interdits technologiques.",
           "paragraphs": [
-            "Soixante ans après les premières fissures, l'idée d'un État-nation a disparu au profit de cités-états ultra-sécurisées. La survie est le seul impératif, et la coopération est un concept du passé.",
-            "Les ressources ne sont plus partagées, elles sont protégées par des systèmes de défense automatisés. Les frontières sont devenues des zones de non-droit infranchissables.",
-            "La citoyenneté est conditionnée à l'apport technologique ou énergétique au sein de l'enclave, créant une ségrégation biologique et numérique absolue."
+            "Si vous demandez à un écolier de 2086 ce qu'est Encelade, il vous parlera d'un mythe de la mythologie grecque, un titan oublié. La vérité est pourtant enterrée sous les couches de glace de Saturne, mais l'humanité a choisi d'abandonner ses oreilles électroniques. Les radiotélescopes, jadis pointés vers l'infini, servent désormais de temples religieux où l'on prie pour le silence des étoiles.",
+            "Cette amnésie collective n'est pas accidentelle. Elle est le fruit d'une peur viscérale héritée des années de schisme sémantique, où les machines semblaient traduire les signaux d'une autre forme de vie. Le monde a préféré se replier sur ses propres besoins biologiques plutôt que de continuer cette conversation risquée avec le vide.",
+            "Aujourd'hui, nous vivons dans un calme plat, une civilisation qui a appris à ignorer les alertes du cosmos. Le progrès a été remplacé par la préservation. Nous sommes une humanité qui a décidé que, finalement, il vaut mieux ne pas savoir qui est à l'autre bout de la ligne."
           ],
           "sourceIds": [
-            "s-afeeb9f50018a3db"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "alt-60",
-            "shared-0"
+            "alt-60"
           ],
           "id": -1,
           "image": "assets/moon.webp"
         },
         {
-          "title": "Géopolitique : Le silence des grandes puissances",
-          "summary": "Les anciens empires se sont dissous, laissant place à une mosaïque de pouvoirs locaux sans diplomatie mondiale.",
+          "title": "L'industrie des reliques",
+          "summary": "Le recyclage des vieux serveurs est devenu la base de notre économie de survie.",
           "paragraphs": [
-            "Les structures internationales n'existent plus. Les relations entre cités sont régies par des échanges de troc technologique sous haute surveillance.",
-            "L'histoire des alliances du 21ème siècle est enseignée comme une ère de folie collective, où les nations gaspillaient leurs ressources dans des idéologies obsolètes."
+            "La plupart des infrastructures actuelles reposent sur le démantèlement des bases de données du XXe siècle. Chaque composant retrouvé est une pièce de musée qui fait tourner nos moulins hydrauliques.",
+            "Il existe une bourse noire pour les disques durs intacts, non pas pour leurs données, mais pour la pureté rare des alliages qui les composent."
           ],
           "sourceIds": [
-            "s-afeeb9f50018a3db"
+            "s-c1892ef1eaabffa5"
           ],
           "nodeIds": [
-            "alt-60"
+            "alt-5"
           ],
           "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "title": "Économie : Le troc de l'énergie",
-          "summary": "La monnaie fiduciaire a été remplacée par des unités énergétiques, seules capables de mesurer la valeur réelle dans un monde en pénurie.",
+          "title": "L'indice de l'eau douce",
+          "summary": "Alors que les technologies ont été bannies, le contrôle des nappes phréatiques est le seul levier géopolitique.",
           "paragraphs": [
-            "La valeur d'une cité-état dépend de sa capacité à produire sa propre énergie. Le commerce est réduit à des transactions directes et immédiates.",
-            "Les marchés financiers globaux sont un mythe du passé, remplacés par des registres de stocks locaux et des protocoles d'échange rigides."
+            "Le Crédit Eau Douce a remplacé le dollar. Dans un monde de cités-archives, la soif est le seul moteur de la négociation internationale.",
+            "Les accords commerciaux se font désormais par échange de litres, loin des spéculations abstraites des siècles passés."
           ],
           "sourceIds": [
-            "s-a30fff8391fd9e30"
+            "s-baebecd5c441ea59"
           ],
           "nodeIds": [
             "alt-25"
@@ -1687,49 +1764,49 @@
           "image": "assets/markets.webp"
         },
         {
-          "title": "Tech : L'IA comme gardienne des murailles",
-          "summary": "L'intelligence artificielle n'est plus un outil de progrès, mais le système nerveux central de la sécurité des enclaves.",
+          "title": "L'archéologie du signal",
+          "summary": "Des chercheurs clandestins tentent de déchiffrer les anciens logs de serveurs.",
           "paragraphs": [
-            "Chaque cité possède sa propre IA, développée en autarcie. Ces systèmes gèrent la survie biologique de la population et la défense périmétrique.",
-            "L'accès à l'information extérieure est bloqué, les IA ayant conclu que toute donnée externe constitue une menace pour l'équilibre de l'enclave."
+            "Dans les sous-sols les plus profonds, une poignée de techniciens utilise des méthodes analogiques pour reconstituer les communications IA de 2024.",
+            "Leur objectif ? Prouver que le signal d'Encelade était une invitation et non une menace. Une mission périlleuse, car le clergé des archives veille."
           ],
           "sourceIds": [
-            "s-fc9b30a4f747e0a0"
+            "s-463fc78750ec283c"
           ],
           "nodeIds": [
-            "alt-5"
+            "shared-ia-lingua"
           ],
           "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "title": "Climat & Société : Une humanité en déclin",
-          "summary": "Avec une population mondiale drastiquement réduite, l'humanité survit dans des conditions climatiques extrêmes.",
+          "title": "La religion du ciel vide",
+          "summary": "Le dogme dominant affirme que nous sommes seuls et que c'est une bénédiction.",
           "paragraphs": [
-            "Le réchauffement climatique a transformé les zones habitables en enclaves fortifiées. La nature sauvage est devenue une menace constante.",
-            "La cohésion sociale est maintenue par la peur du vide extérieur. La vie est rythmée par la maintenance des systèmes de survie."
+            "Les prédicateurs rappellent chaque dimanche que toute tentative d'écouter le ciel fut la cause de notre chute. Le silence est devenu un commandement moral.",
+            "Regarder le ciel avec des instruments optiques est passible de bannissement. Le vide est notre sanctuaire."
           ],
           "sourceIds": [
-            "s-5b47493aa11365ae"
+            "s-8d37bdbc0f362f94"
           ],
           "nodeIds": [
-            "shared-0"
+            "alt-60"
           ],
           "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "title": "Culture : Le mythe de l'Unité",
-          "summary": "La mémoire des temps anciens est devenue un folklore mystique, souvent déformé par les récits de survie.",
+          "title": "Le retour de la plume d'oie",
+          "summary": "La culture de 2086 est une esthétique du geste lent et irréversible.",
           "paragraphs": [
-            "Les rares objets conservés de l'ère européenne sont exposés comme des reliques. L'idée d'une humanité unie est perçue comme un conte de fées dangereux.",
-            "La culture est purement utilitaire, centrée sur la préservation des connaissances techniques nécessaires à la survie des enclaves."
+            "Les écrivains ne publient plus qu'en exemplaires uniques, gravés sur pierre ou parchemin. La culture de masse est morte avec le numérique.",
+            "La rareté est le nouveau luxe. Posséder un livre manuscrit est le signe ultime de puissance intellectuelle dans notre société néo-médiévale."
           ],
           "sourceIds": [
-            "s-afeeb9f50018a3db"
+            "s-baebecd5c441ea59"
           ],
           "nodeIds": [
-            "alt-60"
+            "alt-25"
           ],
           "id": 4,
           "image": "assets/sport.webp"
@@ -1737,56 +1814,56 @@
       ],
       "market": [
         {
-          "name": "Joule-Token",
-          "value": 99.9,
-          "change": 0.1
-        },
-        {
-          "name": "Water-Credit",
-          "value": 1200.5,
-          "change": 0
-        },
-        {
-          "name": "Enclave-Security Index",
-          "value": 5000,
+          "name": "Crédit Eau Douce (L)",
+          "value": 5.8,
           "change": 0.2
         },
         {
-          "name": "Bio-Tech Reserve",
-          "value": 340.2,
-          "change": -0.5
+          "name": "Acier Ancien (tonne)",
+          "value": 1200,
+          "change": -1.2
         },
         {
-          "name": "Raw-Material Swap",
-          "value": 88.4,
-          "change": 0.3
+          "name": "Cuivre (kg)",
+          "value": 980.5,
+          "change": 4.5
+        },
+        {
+          "name": "Temps de lecture (minute)",
+          "value": 0.5,
+          "change": 0
+        },
+        {
+          "name": "Parchemin (m²)",
+          "value": 85,
+          "change": 2.1
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 15,
-          "condition": "Tempête"
+          "temp": 5.5,
+          "condition": "Givre matinal"
         },
         {
           "city": "New York",
-          "temp": 18.2,
-          "condition": "Brume"
+          "temp": 2.8,
+          "condition": "Ciel clair"
         },
         {
           "city": "Nairobi",
-          "temp": 32.5,
-          "condition": "Sec"
+          "temp": 26.2,
+          "condition": "Chaleur sèche"
         },
         {
           "city": "Tokyo",
-          "temp": 14.1,
-          "condition": "Pluvieux"
+          "temp": 11.4,
+          "condition": "Pluie fine"
         }
       ],
       "ad": {
-        "brand": "Dome-Life",
-        "slogan": "La sécurité, c'est l'intérieur."
+        "brand": "Silencio",
+        "slogan": "Le silence est la seule réponse à l'infini."
       },
       "reality": "alternate"
     }

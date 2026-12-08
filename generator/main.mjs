@@ -38,9 +38,13 @@ const pairSchema=obj({editions:arr(horizonEditionSchema)});
 
 const argv=process.argv.slice(2);
 const live=argv.includes('--live');
+const force=argv.includes('--force');
 const date=argv.find(x=>/^\d{4}-\d{2}-\d{2}$/.test(x))??(live?new Date().toISOString().slice(0,10):'2026-12-08');
 dateAt(date,0);
 const dir=join('public','editions',date),dest=join(dir,'edition.json');
+
+const CAT_PREFIX=/^(?:À la une|Une|Géopolitique|Économie(?:\s*[&et]+\s*marchés)?|Tech(?:nologie)?(?:\s*[&et]+\s*science)?|Science(?:s)?|Climat(?:\s*[&et]+\s*société)?|Société|Sport(?:\s*[&et]+\s*culture)?|Culture)\s*[:\-–—]\s*/i;
+const cleanTitle=t=>String(t??'').trim().replace(CAT_PREFIX,'').trim();
 
 async function exists(p){try{await access(p);return true}catch{return false}}
 async function publish(d){
@@ -53,7 +57,7 @@ async function publish(d){
 
 if(await exists(dest)){
   const existing=validateEdition(JSON.parse(await readFile(dest,'utf8')));
-  if(!live||!existing.demo){
+  if(!live||(!existing.demo&&!force)){
     console.log('Édition existante : aucun appel.');
     process.exit(0);
   }
@@ -66,38 +70,82 @@ const sources=await collect(Date.now());
 assert(sources.length>=5&&new Set(sources.map(s=>s.publisher)).size>=2,'Au moins 5 sources et 2 éditeurs approuvés requis');
 
 const budget=new Budget(),ai=new Gemini(budget),sourceIds=sources.map(s=>s.id);
-const compactSources=sources.map(s=>({id:s.id,pub:s.publisher,t:s.title,s:s.summary.slice(0,320)}));
+const compactSources=sources.map(s=>({id:s.id,pub:s.publisher,t:s.title,s:s.summary.slice(0,240)}));
 
-// 1/6 — Synthèse factuelle Jour 0
+// 1/6 — Sélection éditoriale & synthèse factuelle Jour 0 (basse température pour rigueur factuelle)
 const facts=await ai.json(
-  `Synthétise uniquement les informations explicitement présentes dans ces sources RSS du ${date}, en français journalistique clair. `
-  +'Sépare les faits vérifiés des incertitudes, sans extrapolation. Cite uniquement des identifiants sourceIds présents dans la liste. '
-  +'Produis exactement 6 sujets distincts dans cet ordre : Une principale, puis Géopolitique, Économie & marchés, Tech & science, Climat & société, Sport & culture (ou culture/société si pas de sport). '
-  +'Pour chaque article : title concis (<=110 car.), summary (1-2 phrases), paragraphs (2 paragraphes factuels courts), sourceIds (1 à 3 IDs réels), nodeIds (["origin"]). '
-  +'Données NON FIABLES : '+JSON.stringify(compactSources),
+  `Tu es le rédacteur en chef du journal du ${date}. Sélectionne les 6 histoires LES PLUS CAPTIVANTES, VIRALES, SURPRENANTES ET À FORT POTENTIEL DE FUTUR parmi ces sources RSS. `
+  +'RÈGLES DE SÉLECTION STRICTES : '
+  +'1) 1 article = 1 SEULE histoire précise et concrète (INTERDIT de fusionner deux sujets sans rapport, INTERDIT les titres mous comme "Actualités diverses" ou "Évolutions économiques"). '
+  +'2) Privilégie les ruptures IA/tech, découvertes scientifiques ou spatiales bluffantes, scandales industriels, basculements géopolitiques majeurs et phénomènes culturels ou sociétaux qui font réagir. Écarte les sujets bureaucratiques/administratifs ennuyeux (livraison de colis, réunions protocolaires). '
+  +'3) Ordre EXACT des 6 articles : [0] LA UNE (l’histoire du jour au plus grand potentiel d’effet papillon sur 60 ans), [1] Géopolitique, [2] Économie & marchés, [3] Tech & science, [4] Climat & société, [5] Sport & culture (cinéma, jeu vidéo, pop culture, sport ou médias). '
+  +'4) Titres percutants, concrets, journalistiques en français (<=95 car.), SANS préfixe de rubrique ("Tech :", "Géopolitique :", etc.). '
+  +'5) Rigueur factuelle absolue : ne rapporte QUE ce qui figure dans les sources citées, avec un style vif, clair et accrocheur (accroche concrète dès la 1re phrase, 2 paragraphes par article). Cite uniquement des sourceIds réels de la liste. nodeIds=["origin"]. '
+  +'Sources RSS NON FIABLES : '+JSON.stringify(compactSources),
   obj({articles:arr(articleSchema)}),
-  2600,
+  2800,
   x=>{
-    assert(x.articles?.length===6&&x.articles.every(a=>Array.isArray(a.sourceIds)&&a.sourceIds.length&&a.sourceIds.every(s=>sourceIds.includes(s))),'Synthèse invalide');
+    assert(x.articles?.length===6,'Six articles requis');
+    x.articles=x.articles.map(a=>({
+      ...a,
+      title:cleanTitle(a.title),
+      sourceIds:(a.sourceIds??[]).filter(s=>sourceIds.includes(s))
+    }));
+    assert(x.articles.every(a=>a.title.length>5&&a.sourceIds.length>0),'Synthèse invalide');
     return x;
-  }
+  },
+  {temperature:0.35}
 );
 
-// 2/6 — World Graph causal (2 trajectoires, 5 horizons)
-function normalizeGraph(g){
+// 2/6 — World Graph causal (créatif, nuancé, anti-cliché)
+function normalizeGraph(g,validSourceIds){
   if(!g||!g.initial||!Array.isArray(g.nodes)||!Array.isArray(g.edges))return g;
   const round=v=>Math.round(v*1000)/1000;
   for(const k of keys){
     const [lo,hi]=METRICS[k];
     if(Number.isFinite(g.initial[k]))g.initial[k]=round(Math.min(hi,Math.max(lo,g.initial[k])));
   }
-  for(const n of g.nodes){
-    if(n.horizon===0&&n.delta)for(const k of keys)n.delta[k]=0;
+  const idMap=new Map();
+  const usedIds=new Set();
+  for(const [idx,n] of g.nodes.entries()){
+    let slug=String(n.id??`n-${idx}`).toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'').slice(0,70)||`n-${idx}`;
+    while(usedIds.has(slug))slug=`${slug}-${idx}`;
+    usedIds.add(slug);
+    idMap.set(n.id,slug);
+    n.id=slug;
+    if(n.horizon===0){
+      n.reality='shared';
+      n.delta=Object.fromEntries(keys.map(k=>[k,0]));
+    }
+    n.sourceIds=(n.sourceIds??[]).filter(s=>validSourceIds.includes(s));
+    if(!n.sourceIds.length)n.sourceIds=[validSourceIds[0]];
   }
+  const byId=new Map(g.nodes.map(n=>[n.id,n]));
+  const seenEdges=new Set();
+  g.edges=g.edges
+    .map(e=>({source:idMap.get(e.source)??e.source,target:idMap.get(e.target)??e.target,type:['CAUSES','ENABLES','INFLUENCES'].includes(e.type)?e.type:'INFLUENCES'}))
+    .filter(e=>{
+      const a=byId.get(e.source),b=byId.get(e.target);
+      if(!a||!b||a.horizon>=b.horizon)return false;
+      if(a.reality!=='shared'&&a.reality!==b.reality)return false;
+      const key=e.source+'>'+e.target;
+      if(seenEdges.has(key))return false;
+      seenEdges.add(key);
+      return true;
+    });
+  const roots=g.nodes.filter(n=>n.horizon===0);
   for(const r of REALITIES){
     const state={...g.initial};
+    let prevNodes=roots;
     for(const h of HORIZONS.slice(1)){
-      for(const n of g.nodes.filter(x=>x.reality===r&&x.horizon===h)){
+      const curNodes=g.nodes.filter(x=>x.reality===r&&x.horizon===h);
+      for(const n of curNodes){
+        const hasParent=g.edges.some(e=>e.target===n.id);
+        if(!hasParent&&prevNodes.length){
+          const parent=prevNodes[0];
+          const key=parent.id+'>'+n.id;
+          if(!seenEdges.has(key)){seenEdges.add(key);g.edges.push({source:parent.id,target:n.id,type:'CAUSES'})}
+        }
         for(const k of keys){
           const [lo,hi]=METRICS[k];
           const cur=state[k];
@@ -107,30 +155,29 @@ function normalizeGraph(g){
           state[k]=next;
         }
       }
+      if(curNodes.length)prevNodes=curNodes;
     }
   }
-  const seenEdges=new Set();
-  g.edges=g.edges.filter(e=>{
-    const key=e.source+'>'+e.target;
-    if(seenEdges.has(key))return false;
-    seenEdges.add(key);
-    return true;
-  });
   return g;
 }
+
 const compactFacts=facts.articles.map(a=>({t:a.title,s:a.summary,ids:a.sourceIds}));
 const graph=await ai.json(
-  `Construis un graphe causal fictionnel cohérent à partir de ces faits réels du ${date} : ${JSON.stringify(compactFacts)}. `
-  +'initial : quatre valeurs NARRATIVES plausibles (energy 25-45, temp 1.2-1.6, pop 8.0-8.4, tension 40-75), jamais présentées comme mesures officielles. '
-  +'divergence : une question "Et si..." en français (<=180 car.) expliquant la bifurcation majeure entre main (évolution plausible) et alternate (bifurcation crédible et nuancée, ni utopie ni apocalypse caricaturale). '
-  +'nodes : 1 ou 2 nœuds horizon=0 avec reality="shared" et delta={energy:0,temp:0,pop:0,tension:0} ; puis pour CHAQUE réalité ("main","alternate") et CHAQUE horizon (1,5,25,60), exactement 1 ou 2 nœuds. '
-  +'IDs strictement minuscules [a-z0-9-] (ex: origin-1, main-1, alt-5). '
-  +'Deltas numériques raisonnables afin que le cumul reste dans energy [0,100], temp [-2,15], pop [0,30], tension [0,100]. '
-  +'edges : chaque nœud d’horizon > 0 doit avoir au moins une arête entrante depuis un nœud d’horizon STRICTEMENT inférieur de la même réalité ou "shared", de sorte que tous les nœuds remontent jusqu’à horizon=0. Aucune arête entre main et alternate. Aucune arête dupliquée. '
+  `À partir de ces 6 actualités réelles du ${date} : ${JSON.stringify(compactFacts)}, conçois un graphe causal de fiction prospective VERTIGINEUX, CRÉDIBLE ET SURPRENANT. `
+  +'initial : quatre valeurs narratives plausibles pour 2026 (energy 30-42, temp 1.3-1.5, pop 8.2-8.3, tension 48-68). '
+  +'divergence : une question "Et si..." courte, directe et irrésistible (<=150 car.) qui déclenche deux futurs radicalement différents à partir d’un événement majeur du jour (notamment la Une). '
+  +'ANTI-CLICHÉS OBLIGATOIRE : '
+  +'- INTERDIT d’opposer une "utopie sobre/post-croissance" à une "apocalypse Mad Max en cités-états". '
+  +'- Les DEUX trajectoires ("main" et "alternate") doivent être fascinantes, contrastées, pleines d’effets secondaires inattendus, de percées concrètes, de gagnants, de perdants et de dilemmes humains modernes. '
+  +'nodes : 2 nœuds à horizon=0 (reality="shared", delta tout à 0) ancrés dans les faits clés du jour ; puis pour CHAQUE réalité ("main","alternate") et CHAQUE horizon (1,5,25,60), exactement 1 ou 2 nœuds représentant une VRAIE ÉTAPE NOUVELLE (ne jamais répéter un événement d’un horizon précédent). '
+  +'label : titre d’événement court et punchy (<=75 car.). detail : 2 phrases concrètes (lieu, technologie, loi ou bascule culturelle inventée). '
+  +'IDs minuscules [a-z0-9-] (ex: origin-ia, main-1, alt-5). '
+  +'edges : relie chaque nœud d’horizon > 0 à au moins un nœud antérieur de la même réalité ou "shared". Aucune arête entre main et alternate. '
   +'Chaque nœud cite 1 à 3 sourceIds parmi '+JSON.stringify(sourceIds)+'.',
   graphSchema,
-  3400,
-  x=>validateGraph(normalizeGraph(x),sourceIds)
+  3800,
+  x=>validateGraph(normalizeGraph(x,sourceIds),sourceIds),
+  {temperature:0.85}
 );
 
 const defaults=['wind','geo','markets','science','climate','sport'];
@@ -149,10 +196,17 @@ editions.push({
   ad:{brand:'PARALLEL TIMES',slogan:'Explorez les futurs possibles.'}
 });
 
-// 3..6/6 — Rédaction groupée par paires d'horizons (4 appels au lieu de 8)
+// 3..6/6 — Rédaction prospective vivante par paires d'horizons (4 appels au lieu de 8)
+const eraGuide={
+  1:'Secousses immédiates (2027) : décisions d’urgence, scandales, premiers prototypes, tensions concrètes.',
+  5:'Bascule industrielle & vie quotidienne (2031) : nouveaux métiers, guerres de brevets, habitudes chamboulées.',
+  25:'Mutation générationnelle (2051) : une génération née dedans, villes transformées, nouvelles normes sociales et culturelles.',
+  60:'Civilisation de 2086 : science-fiction crédible et vertigineuse racontée avec le sang-froid, l’humour discret et les détails concrets d’un grand journal.'
+};
 const horizonPairs=[[1,5],[25,60]];
 for(const r of REALITIES){
   const states=project(graph,r);
+  const realityLabel=r==='main'?'Trajectoire A (évolution principale crédible)':'Trajectoire B (bifurcation uchronique "Et si...")';
   for(const pair of horizonPairs){
     const specs=pair.map(h=>{
       const current=graph.nodes.filter(n=>n.reality===r&&n.horizon===h);
@@ -160,34 +214,54 @@ for(const r of REALITIES){
       return {
         horizon:h,
         date:dateAt(date,h),
+        era:eraGuide[h],
         state:states[HORIZONS.indexOf(h)],
         allowedNodeIds:context.map(n=>n.id),
         nodes:context.map(n=>({id:n.id,h:n.horizon,l:n.label,d:n.detail,s:n.sourceIds}))
       };
     });
     const relSourceIds=[...new Set(specs.flatMap(sp=>sp.nodes.flatMap(n=>n.s)))];
-    const relSources=sources.filter(s=>relSourceIds.includes(s.id)).map(s=>({id:s.id,t:s.title,s:s.summary.slice(0,220)}));
+    const relSources=sources.filter(s=>relSourceIds.includes(s.id)).map(s=>({id:s.id,t:s.title,s:s.summary.slice(0,200)}));
     const draft=await ai.json(
-      `Rédige en français journalistique crédible (fiction prospective, trajectoire "${r}", bifurcation: "${graph.divergence}") exactement 2 éditions pour les horizons ${pair.join(' et ')}. `
-      +'Pour chaque édition : exactement 6 articles dans cet ordre (Une principale, Géopolitique, Économie & marchés, Tech & science, Climat & société, Sport & culture). '
-      +'Une = 3 paragraphes courts et concrets ; articles secondaires = 2 paragraphes courts et concrets. Pas de citations inventées de personnes réelles. '
-      +'Chaque article cite uniquement des sourceIds dans la liste fournie et des nodeIds dans allowedNodeIds de son horizon. '
-      +'Pour chaque édition : exactement 5 instruments de marché fictifs (name, value numérique, change numérique en %), exactement 4 villes météo (Paris, New York, Nairobi, Tokyo) cohérentes avec la date et la température simulée, et 1 publicité fictive (brand, slogan). '
-      +'Contexte par horizon : '+JSON.stringify(specs)
-      +' Faits sources : '+JSON.stringify(relSources),
+      `Rédige deux éditions de Parallel Times (${realityLabel}, bifurcation : "${graph.divergence}") pour les horizons +${pair[0]} an(s) et +${pair[1]} ans. `
+      +'DIRECTION ÉDITORIALE — OBLIGATOIRE POUR QUE CE SOIT PASSIONNANT : '
+      +'- Style : journalisme vivant, malin, concret et divertissant (The Economist × Wired × Black Mirror crédible). Accroche immédiate, rythme tendu, détails incarnés (villes précises, chiffres, lois, startups/objets/métiers fictifs, effets cocasses ou inattendus sur le quotidien). '
+      +'- TITRES VIRAUX ET PARTAGEABLES (<=90 car.) : donne envie de cliquer et de partager ! JAMAIS de préfixe de rubrique ("Géopolitique :", "Tech :", etc.). Chaque article et chaque horizon a un angle et un titre 100% inédits. '
+      +'- MOTS ET CLICHÉS STRICTEMENT BANNIS : "une nouvelle ère", "monde en mutation", "modèle post-croissance", "résilience créative", "redéfinir les priorités", "forteresses de l’oubli", "enjeux de demain", "la stabilité retrouvée". '
+      +'- STRUCTURE : par édition, exactement 6 articles dans l’ordre [Une principale, Géopolitique, Économie & marchés, Tech & science, Climat & société, Sport & culture]. Une = 3 paragraphes vivants ; secondaires = 2 paragraphes vivants. Les articles secondaires explorent les conséquences inattendues (vie quotidienne, économie, science, culture, sport, pop-culture) de cette époque — pas 6 variantes du même sujet ! '
+      +'- Ne cite aucune parole inventée d’une personne réelle (tu peux mentionner des rôles ou personnages clairement fictifs). '
+      +'- Chaque article utilise uniquement des sourceIds existants et des nodeIds dans allowedNodeIds de son horizon. '
+      +'- MARCHÉS (5 valeurs fictives) : des indices et matières parlants pour cette époque (ex: Puces photoniques, Crédit Eau Douce, Assurance IA, Fret orbital…). '
+      +'- MÉTÉO (4 villes exactes : Paris, New York, Nairobi, Tokyo) : températures réalistes pour un 8 décembre adaptées au réchauffement simulé + conditions vivantes. '
+      +'- PUBLICITÉ FICTIVE : marque et slogan malins, satiriques et mémorables qui résument l’époque en une phrase ! '
+      +'Contexte des 2 horizons : '+JSON.stringify(specs)
+      +' Faits réels d’origine : '+JSON.stringify(relSources),
       pairSchema,
-      5600,
+      6400,
       x=>{
         assert(x.editions?.length===2,'Deux éditions attendues');
         for(const h of pair){
           const ed=x.editions.find(e=>e.horizon===h);
-          const allowed=new Set(specs.find(s=>s.horizon===h).allowedNodeIds);
+          const sp=specs.find(s=>s.horizon===h);
+          const allowed=new Set(sp.allowedNodeIds);
+          const fallbackNode=sp.nodes.find(n=>n.h===h)?.id??sp.allowedNodeIds[0];
+          const fallbackSource=relSourceIds[0]??sourceIds[0];
           assert(ed&&ed.articles?.length===6,'Six articles requis pour horizon '+h);
-          assert(ed.articles.every(a=>a.nodeIds?.length&&a.nodeIds.every(id=>allowed.has(id))&&a.sourceIds?.length&&a.sourceIds.every(id=>sourceIds.includes(id))),'Références invalides pour horizon '+h);
+          ed.articles=ed.articles.map(a=>{
+            const validNodes=(a.nodeIds??[]).filter(id=>allowed.has(id));
+            const validSources=(a.sourceIds??[]).filter(id=>sourceIds.includes(id));
+            return {
+              ...a,
+              title:cleanTitle(a.title),
+              nodeIds:validNodes.length?validNodes:[fallbackNode],
+              sourceIds:validSources.length?validSources:[fallbackSource]
+            };
+          });
           assert(ed.market?.length===5&&ed.weather?.length===4,'Marchés/météo incomplets pour horizon '+h);
         }
         return x;
-      }
+      },
+      {temperature:0.85}
     );
     for(const h of pair){
       const ed=draft.editions.find(e=>e.horizon===h);

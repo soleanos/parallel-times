@@ -1,0 +1,2 @@
+import {readdir,readFile,access} from 'node:fs/promises';import {validateEdition,assert} from '../shared/model.mjs';
+for(const date of (await readdir('public/editions')).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x))){const d=validateEdition(JSON.parse(await readFile(`public/editions/${date}/edition.json`,'utf8')));assert(d.date===date,'Date de fichier incohérente');for(const e of d.editions)for(const a of e.articles)await access('public/'+a.image);console.log('OK',date)}

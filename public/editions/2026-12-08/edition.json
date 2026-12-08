@@ -1,0 +1,1523 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-08",
+  "demo": true,
+  "sources": [],
+  "graph": {
+    "initial": {
+      "energy": 30,
+      "temp": 1.2,
+      "pop": 8.3,
+      "tension": 49
+    },
+    "divergence": "Et si la coopération énergétique internationale avait échoué ?",
+    "nodes": [
+      {
+        "id": "origin",
+        "horizon": 0,
+        "reality": "shared",
+        "label": "Coopération énergétique",
+        "detail": "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+        "sourceIds": [],
+        "delta": {}
+      },
+      {
+        "id": "main-1",
+        "horizon": 1,
+        "reality": "main",
+        "label": "Premiers projets pilotes",
+        "detail": "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 3,
+          "temp": 0.10000000000000009,
+          "pop": 0.09999999999999964,
+          "tension": -3
+        }
+      },
+      {
+        "id": "main-5",
+        "horizon": 5,
+        "reality": "main",
+        "label": "Industrialisation",
+        "detail": "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 12,
+          "temp": 0.09999999999999987,
+          "pop": 0.29999999999999893,
+          "tension": -3
+        }
+      },
+      {
+        "id": "main-25",
+        "horizon": 25,
+        "reality": "main",
+        "label": "Villes autonomes",
+        "detail": "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 23,
+          "temp": 0.5,
+          "pop": 1,
+          "tension": 4
+        }
+      },
+      {
+        "id": "main-60",
+        "horizon": 60,
+        "reality": "main",
+        "label": "Habitat flottant",
+        "detail": "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 14,
+          "temp": 0.5,
+          "pop": 0.7000000000000011,
+          "tension": 15
+        }
+      },
+      {
+        "id": "alternate-1",
+        "horizon": 1,
+        "reality": "alternate",
+        "label": "Rupture des négociations",
+        "detail": "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 1,
+          "temp": 0.10000000000000009,
+          "pop": 0.09999999999999964,
+          "tension": 6
+        }
+      },
+      {
+        "id": "alternate-5",
+        "horizon": 5,
+        "reality": "alternate",
+        "label": "Marchés fragmentés",
+        "detail": "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 3,
+          "temp": 0.19999999999999996,
+          "pop": 0.29999999999999893,
+          "tension": 6
+        }
+      },
+      {
+        "id": "alternate-25",
+        "horizon": 25,
+        "reality": "alternate",
+        "label": "Adaptation locale",
+        "detail": "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 15,
+          "temp": 0.7000000000000002,
+          "pop": 0.8000000000000007,
+          "tension": 4
+        }
+      },
+      {
+        "id": "alternate-60",
+        "horizon": 60,
+        "reality": "alternate",
+        "label": "Archipels modulaires",
+        "detail": "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+        "sourceIds": [],
+        "delta": {
+          "energy": 16,
+          "temp": 0.5999999999999996,
+          "pop": 0.5999999999999996,
+          "tension": 7
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "origin",
+        "target": "main-1",
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-1",
+        "target": "main-5",
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-5",
+        "target": "main-25",
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-25",
+        "target": "main-60",
+        "type": "CAUSES"
+      },
+      {
+        "source": "origin",
+        "target": "alternate-1",
+        "type": "CAUSES"
+      },
+      {
+        "source": "alternate-1",
+        "target": "alternate-5",
+        "type": "CAUSES"
+      },
+      {
+        "source": "alternate-5",
+        "target": "alternate-25",
+        "type": "CAUSES"
+      },
+      {
+        "source": "alternate-25",
+        "target": "alternate-60",
+        "type": "CAUSES"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "horizon": 0,
+      "reality": "main",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Le monde à la croisée des chemins énergétiques",
+          "summary": "Une édition de démonstration explore comment un programme de coopération énergétique pourrait transformer les décennies à venir.",
+          "paragraphs": [
+            "Une édition de démonstration explore comment un programme de coopération énergétique pourrait transformer les décennies à venir.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/wind.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les alliances se préparent à une nouvelle ère énergétique",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les marchés scrutent les investissements verts",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Le stockage électrique au cœur des recherches",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les villes renforcent leurs plans climatiques",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Le sport explore des infrastructures sobres",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "origin"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 12842,
+          "change": 0.35
+        },
+        {
+          "name": "Énergie",
+          "value": 11012,
+          "change": 0.58
+        },
+        {
+          "name": "Industrie",
+          "value": 9182,
+          "change": 0.81
+        },
+        {
+          "name": "Innovation",
+          "value": 7352,
+          "change": 1.04
+        },
+        {
+          "name": "Ressources",
+          "value": 5522,
+          "change": -1.27
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 6,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": -2,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 24,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 12,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "L’énergie de demain, chez vous."
+      }
+    },
+    {
+      "horizon": 1,
+      "reality": "main",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Les premiers réseaux énergétiques intelligents entrent en service",
+          "summary": "Des projets pilotes testent une nouvelle approche du partage de l’électricité. La baisse des coûts reste toutefois incertaine.",
+          "paragraphs": [
+            "Des projets pilotes testent une nouvelle approche du partage de l’électricité. La baisse des coûts reste toutefois incertaine.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/wind.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les premiers accords régionaux prennent forme",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les industriels parient sur les nouveaux réseaux",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Des batteries plus durables en phase de test",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les quartiers pilotes réduisent leurs besoins",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les compétitions testent de nouveaux formats",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-1"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 14126,
+          "change": 0.58
+        },
+        {
+          "name": "Énergie",
+          "value": 12113,
+          "change": 0.81
+        },
+        {
+          "name": "Industrie",
+          "value": 10100,
+          "change": 1.04
+        },
+        {
+          "name": "Innovation",
+          "value": 8087,
+          "change": 1.27
+        },
+        {
+          "name": "Ressources",
+          "value": 6074,
+          "change": -1.5
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 7,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": -1,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 25,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 13,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "L’énergie de demain, chez vous."
+      }
+    },
+    {
+      "horizon": 5,
+      "reality": "main",
+      "articles": [
+        {
+          "id": -1,
+          "title": "L’énergie propre devient le nouveau moteur de l’économie mondiale",
+          "summary": "Des infrastructures interconnectées redessinent les échanges énergétiques, tandis que les industriels accélèrent leurs investissements.",
+          "paragraphs": [
+            "Des infrastructures interconnectées redessinent les échanges énergétiques, tandis que les industriels accélèrent leurs investissements.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/wind.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les alliances énergétiques structurent les échanges",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les marchés saluent l’essor des réseaux propres",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Les nouvelles batteries entrent dans le quotidien",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les métropoles accélèrent leur adaptation",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les événements sportifs deviennent plus sobres",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-5"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 15410,
+          "change": 0.81
+        },
+        {
+          "name": "Énergie",
+          "value": 13214,
+          "change": 1.04
+        },
+        {
+          "name": "Industrie",
+          "value": 11018,
+          "change": 1.27
+        },
+        {
+          "name": "Innovation",
+          "value": 8822,
+          "change": 1.5
+        },
+        {
+          "name": "Ressources",
+          "value": 6626,
+          "change": -1.73
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 8,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 0,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 26,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 14,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "L’énergie de demain, chez vous."
+      }
+    },
+    {
+      "horizon": 25,
+      "reality": "main",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Les villes autonomes redessinent la carte du monde",
+          "summary": "Des métropoles côtières combinent production locale d’énergie, mobilité électrique et protection face à la montée des eaux.",
+          "paragraphs": [
+            "Des métropoles côtières combinent production locale d’énergie, mobilité électrique et protection face à la montée des eaux.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/green.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les coalitions régionales reconfigurent la diplomatie",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Une économie de l’énergie distribuée s’impose",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "La médecine de précision se démocratise",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les villes côtières investissent dans leur résilience",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les Jeux immersifs attirent un nouveau public",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-25"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 16695,
+          "change": 1.04
+        },
+        {
+          "name": "Énergie",
+          "value": 14316,
+          "change": 1.27
+        },
+        {
+          "name": "Industrie",
+          "value": 11937,
+          "change": 1.5
+        },
+        {
+          "name": "Innovation",
+          "value": 9558,
+          "change": 1.73
+        },
+        {
+          "name": "Ressources",
+          "value": 7179,
+          "change": -1.96
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 9,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 1,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 27,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 15,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "De votre ville à la Lune, sans escale."
+      }
+    },
+    {
+      "horizon": 60,
+      "reality": "main",
+      "articles": [
+        {
+          "id": -1,
+          "title": "La première ville flottante permanente entre en service dans le Pacifique",
+          "summary": "Baptisée Aora, cette mégastructure autonome accueille ses 50 000 premiers habitants. Conçue pour s’adapter à la montée des eaux, elle ouvre un nouveau chapitre de l’habitat humain.",
+          "paragraphs": [
+            "Baptisée Aora, cette mégastructure autonome accueille ses 50 000 premiers habitants. Conçue pour s’adapter à la montée des eaux, elle ouvre un nouveau chapitre de l’habitat humain.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/floating.webp"
+        },
+        {
+          "id": 0,
+          "title": "Sommet de Reykjavik : un nouvel équilibre mondial se dessine",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les marchés saluent le bond de l’économie maritime",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Vers une médecine de régénération plus accessible ?",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les métropoles côtières repensent leur habitat",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les Jeux immersifs unissent la planète",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "main-60"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 17979,
+          "change": 1.27
+        },
+        {
+          "name": "Énergie",
+          "value": 15417,
+          "change": 1.5
+        },
+        {
+          "name": "Industrie",
+          "value": 12855,
+          "change": 1.73
+        },
+        {
+          "name": "Innovation",
+          "value": 10293,
+          "change": 1.96
+        },
+        {
+          "name": "Ressources",
+          "value": 7731,
+          "change": -2.19
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 10,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 2,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 28,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 16,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "De votre ville à la Lune, sans escale."
+      }
+    },
+    {
+      "horizon": 1,
+      "reality": "alternate",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Le programme énergétique mondial s’enlise dans les négociations",
+          "summary": "Les divergences sur le financement reportent les premiers projets. Plusieurs régions choisissent des stratégies énergétiques indépendantes.",
+          "paragraphs": [
+            "Les divergences sur le financement reportent les premiers projets. Plusieurs régions choisissent des stratégies énergétiques indépendantes.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/industry.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les États privilégient leurs alliances régionales",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les investissements se réorientent vers la sécurité",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "La recherche mise sur des solutions locales",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les collectivités renforcent leurs plans de sobriété",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les événements sportifs adaptent leur organisation",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-1"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 14126,
+          "change": 0.58
+        },
+        {
+          "name": "Énergie",
+          "value": 12113,
+          "change": 0.81
+        },
+        {
+          "name": "Industrie",
+          "value": 10100,
+          "change": 1.04
+        },
+        {
+          "name": "Innovation",
+          "value": 8087,
+          "change": 1.27
+        },
+        {
+          "name": "Ressources",
+          "value": 6074,
+          "change": -1.5
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 8,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 0,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 26,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 14,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "L’énergie de demain, chez vous."
+      }
+    },
+    {
+      "horizon": 5,
+      "reality": "alternate",
+      "articles": [
+        {
+          "id": -1,
+          "title": "La rivalité énergétique accélère la fragmentation des marchés",
+          "summary": "Les États sécurisent leurs approvisionnements et développent des filières locales, au prix d’une hausse des coûts.",
+          "paragraphs": [
+            "Les États sécurisent leurs approvisionnements et développent des filières locales, au prix d’une hausse des coûts.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/industry.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les blocs économiques négocient leurs approvisionnements",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les tensions sur les ressources pèsent sur les marchés",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Le recyclage devient un levier industriel",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les villes misent sur des réseaux indépendants",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Le sport régional connaît un nouvel essor",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-5"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 15410,
+          "change": 0.81
+        },
+        {
+          "name": "Énergie",
+          "value": 13214,
+          "change": 1.04
+        },
+        {
+          "name": "Industrie",
+          "value": 11018,
+          "change": 1.27
+        },
+        {
+          "name": "Innovation",
+          "value": 8822,
+          "change": 1.5
+        },
+        {
+          "name": "Ressources",
+          "value": 6626,
+          "change": -1.73
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 9,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 1,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 27,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 15,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "L’énergie de demain, chez vous."
+      }
+    },
+    {
+      "horizon": 25,
+      "reality": "alternate",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Les métropoles réinventent leur autonomie face aux chocs climatiques",
+          "summary": "Les collectivités privilégient des solutions locales et des infrastructures sobres pour protéger les habitants et assurer leur approvisionnement.",
+          "paragraphs": [
+            "Les collectivités privilégient des solutions locales et des infrastructures sobres pour protéger les habitants et assurer leur approvisionnement.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les alliances se recomposent autour des ressources",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "L’économie circulaire gagne du terrain",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "Les innovations modulaires se multiplient",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les quartiers autonomes se développent",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les loisirs de proximité se réinventent",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-25"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 16695,
+          "change": 1.04
+        },
+        {
+          "name": "Énergie",
+          "value": 14316,
+          "change": 1.27
+        },
+        {
+          "name": "Industrie",
+          "value": 11937,
+          "change": 1.5
+        },
+        {
+          "name": "Innovation",
+          "value": 9558,
+          "change": 1.73
+        },
+        {
+          "name": "Ressources",
+          "value": 7179,
+          "change": -1.96
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 10,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 2,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 28,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 16,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "De votre ville à la Lune, sans escale."
+      }
+    },
+    {
+      "horizon": 60,
+      "reality": "alternate",
+      "articles": [
+        {
+          "id": -1,
+          "title": "Les archipels autonomes remplacent les grands projets de villes flottantes",
+          "summary": "Des communautés côtières plus petites développent des habitats modulaires. Les infrastructures sont décentralisées et adaptées à chaque territoire.",
+          "paragraphs": [
+            "Des communautés côtières plus petites développent des habitats modulaires. Les infrastructures sont décentralisées et adaptées à chaque territoire.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/floating.webp"
+        },
+        {
+          "id": 0,
+          "title": "Les archipels négocient leurs accords de coopération",
+          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "paragraphs": [
+            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/geo.webp"
+        },
+        {
+          "id": 1,
+          "title": "Les industries locales dominent les nouveaux marchés",
+          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "paragraphs": [
+            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/markets.webp"
+        },
+        {
+          "id": 2,
+          "title": "La robotique modulaire change la construction",
+          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "paragraphs": [
+            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/science.webp"
+        },
+        {
+          "id": 3,
+          "title": "Les communautés côtières inventent un habitat flexible",
+          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "paragraphs": [
+            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/climate.webp"
+        },
+        {
+          "id": 4,
+          "title": "Les festivals connectent des territoires dispersés",
+          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "paragraphs": [
+            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
+            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+          ],
+          "sourceIds": [],
+          "nodeIds": [
+            "alternate-60"
+          ],
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "PT Global 100",
+          "value": 17979,
+          "change": 1.27
+        },
+        {
+          "name": "Énergie",
+          "value": 15417,
+          "change": 1.5
+        },
+        {
+          "name": "Industrie",
+          "value": 12855,
+          "change": 1.73
+        },
+        {
+          "name": "Innovation",
+          "value": 10293,
+          "change": 1.96
+        },
+        {
+          "name": "Ressources",
+          "value": 7731,
+          "change": -2.19
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 11,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "New York",
+          "temp": 3,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 29,
+          "condition": "Éclaircies"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 17,
+          "condition": "Pluie"
+        }
+      ],
+      "ad": {
+        "brand": "ORBITALIS",
+        "slogan": "De votre ville à la Lune, sans escale."
+      }
+    }
+  ]
+}

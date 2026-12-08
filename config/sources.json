@@ -1,0 +1,5 @@
+[
+  {"publisher":"Nations unies — Actualités","url":"https://news.un.org/feed/subscribe/en/news/all/rss.xml","allowedHosts":["news.un.org"],"approved":false},
+  {"publisher":"NASA — News releases","url":"https://www.nasa.gov/news-release/feed/","allowedHosts":["www.nasa.gov"],"approved":false},
+  {"publisher":"BBC — World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","allowedHosts":["feeds.bbci.co.uk"],"approved":false}
+]

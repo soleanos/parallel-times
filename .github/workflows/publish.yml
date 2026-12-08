@@ -1,0 +1,97 @@
+name: Publish Parallel Times
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      generate:
+        description: 'Generate using Gemini (requires explicit repository configuration)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: parallel-times-publication
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Configure bot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Restore generation checkpoints
+        if: github.event_name == 'schedule' || inputs.generate == true
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: pt-generation-v2-${{ github.run_id }}
+          restore-keys: pt-generation-v2-
+      - name: Generate daily edition
+        if: (github.event_name == 'schedule' || inputs.generate == true) && vars.ENABLE_DAILY_GENERATION == 'true'
+        env:
+          ENABLE_DAILY_GENERATION: ${{ vars.ENABLE_DAILY_GENERATION }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+          BILLING_MODE: ${{ vars.BILLING_MODE }}
+          FREE_PROJECT_CONFIRMED: ${{ vars.FREE_PROJECT_CONFIRMED }}
+          CREDIT_PERIOD_START: ${{ vars.CREDIT_PERIOD_START }}
+          CREDIT_PERIOD_END: ${{ vars.CREDIT_PERIOD_END }}
+          CREDIT_CONFIRMED_AT: ${{ vars.CREDIT_CONFIRMED_AT }}
+          CONFIRMED_AVAILABLE_USD: ${{ vars.CONFIRMED_AVAILABLE_USD }}
+          TEXT_INPUT_USD_PER_MTOK: ${{ vars.TEXT_INPUT_USD_PER_MTOK }}
+          TEXT_OUTPUT_USD_PER_MTOK: ${{ vars.TEXT_OUTPUT_USD_PER_MTOK }}
+          IMAGE_MAX_USD: ${{ vars.IMAGE_MAX_USD }}
+          MAX_DAILY_IMAGES: ${{ vars.MAX_DAILY_IMAGES }}
+          DURABLE_GIT_LEDGER: 'true'
+        run: npm run generate -- --live
+      - run: npm test && npm run validate
+      - name: Build static site
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: npm run build
+      - name: Optional social cards (no AI)
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install Pillow==11.3.0
+          .venv/bin/python scripts/share.py
+          node scripts/link-share.mjs
+      - name: Persist edition
+        run: |
+          git add public/editions
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: publish validated edition'
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

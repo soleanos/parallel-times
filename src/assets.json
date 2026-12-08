@@ -1,0 +1,14 @@
+{
+  "floating": "assets/floating.webp",
+  "geo": "assets/geo.webp",
+  "markets": "assets/markets.webp",
+  "science": "assets/science.webp",
+  "climate": "assets/climate.webp",
+  "sport": "assets/sport.webp",
+  "moon": "assets/moon.webp",
+  "ad": "assets/ad.webp",
+  "wind": "assets/wind.webp",
+  "industry": "assets/industry.webp",
+  "green": "assets/green.webp",
+  "rocket": "assets/rocket.webp"
+}

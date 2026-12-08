@@ -45,7 +45,8 @@ jobs:
         env:
           ENABLE_DAILY_GENERATION: ${{ vars.ENABLE_DAILY_GENERATION }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          GEMINI_AUTH_MODE: ${{ vars.GEMINI_AUTH_MODE }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL || 'gemini-3.1-flash-lite' }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
           BILLING_MODE: ${{ vars.BILLING_MODE }}
           FREE_PROJECT_CONFIRMED: ${{ vars.FREE_PROJECT_CONFIRMED }}
@@ -62,12 +63,12 @@ jobs:
       - run: npm test && npm run validate
       - name: Build static site
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: npm run build
       - name: Optional social cards (no AI)
         continue-on-error: true
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
         run: |
           python3 -m venv .venv
           .venv/bin/python -m pip install Pillow==11.3.0

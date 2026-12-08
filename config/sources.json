@@ -1,5 +1,8 @@
 [
-  {"publisher":"Nations unies — Actualités","url":"https://news.un.org/feed/subscribe/en/news/all/rss.xml","allowedHosts":["news.un.org"],"approved":false},
-  {"publisher":"NASA — News releases","url":"https://www.nasa.gov/news-release/feed/","allowedHosts":["www.nasa.gov"],"approved":false},
-  {"publisher":"BBC — World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","allowedHosts":["feeds.bbci.co.uk"],"approved":false}
+  {"publisher":"Nations unies — Actualités","url":"https://news.un.org/feed/subscribe/en/news/all/rss.xml","allowedHosts":["news.un.org"],"approved":true},
+  {"publisher":"BBC — World","url":"https://feeds.bbci.co.uk/news/world/rss.xml","allowedHosts":["feeds.bbci.co.uk"],"approved":true},
+  {"publisher":"BBC — Science & Environment","url":"https://feeds.bbci.co.uk/news/science_and_environment/rss.xml","allowedHosts":["feeds.bbci.co.uk"],"approved":true},
+  {"publisher":"BBC — Business","url":"https://feeds.bbci.co.uk/news/business/rss.xml","allowedHosts":["feeds.bbci.co.uk"],"approved":true},
+  {"publisher":"France 24 — À la une","url":"https://www.france24.com/fr/rss","allowedHosts":["www.france24.com"],"approved":true},
+  {"publisher":"NASA — News releases","url":"https://www.nasa.gov/news-release/feed/","allowedHosts":["www.nasa.gov"],"approved":false}
 ]

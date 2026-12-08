@@ -1,0 +1,46 @@
+{
+  "reservations": [
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "text",
+      "usd": 0,
+      "run": "local"
+    }
+  ]
+}

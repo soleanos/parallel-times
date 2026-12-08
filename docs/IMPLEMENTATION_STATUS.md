@@ -10,10 +10,10 @@ Ce livrable est un socle MVP exploitable en mode démonstration, pas l'intégral
 | Atlas | Carte SVG schématique de quatre villes, pas de frontières prospectives, pas de globe 3D |
 | Graphe typé et deltas d'état | Implémenté, validation et replay testés |
 | Sous-graphe de contexte, cache SHA-256 | Implémenté ; cache testé avec requêtes simulées |
-| Génération quotidienne RSS → Gemini → édition | Code fourni, pas de test réel ni d'appel Gemini ; sources à approuver |
-| Budget Guard | Tests locaux ; registre Git, contrôles et frais estimés, non validés sur compte Google réel |
-| Génération image | Adaptateur REST optionnel fourni ; pas testé contre Gemini, pas d'optimisation WebP automatique des nouvelles images |
-| CI/CD | Workflows fournis ; GitHub Pages non déployé depuis cet environnement |
+| Génération quotidienne RSS → Gemini → édition | Implémenté et validé en direct pour le 2026-12-08 (5 flux RSS approuvés, 6 appels groupés sur `gemini-3.1-flash-lite`) |
+| Budget Guard | Tests locaux + registre `ops/budget.json` ; mode `free` vérifié ; mode `credits` à confirmer manuellement avant activation |
+| Génération image | Adaptateur REST optionnel fourni (`MAX_DAILY_IMAGES=0` par défaut pour rester économe) ; assets WebP éditoriaux réutilisés |
+| CI/CD | Workflows configurés avec `SITE_URL` auto-dérivé ; GitHub Pages activé en mode workflow |
 | Cartes sociales | 8 cartes JPEG de démonstration produites sans IA ; script facultatif |
 | Vidéo | Script optionnel FFmpeg/Pillow fourni ; vérifier localement dépendances et rendu |
 | Astro / React / Zod | SSG Node natif choisi pour build hors réseau ; adaptateur Astro expérimental, types TS, contrôles locaux. Migration réelle à réaliser |

@@ -1,178 +1,368 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-08",
-  "demo": true,
-  "sources": [],
+  "demo": false,
+  "sources": [
+    {
+      "title": "'Don't go without', says council in festive food offer",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T13:56:50.000Z",
+      "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
+      "publisher": "BBC — Business",
+      "id": "s-92935a3dd5255fdc"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T13:55:00.000Z",
+      "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
+      "publisher": "BBC — World",
+      "id": "s-8e959b660b7ea589"
+    },
+    {
+      "title": "Syrie, deux ans après Assad : comment refaire société ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261208-syrie-deux-ans-apr%C3%A8s-assad-comment-refaire-soci%C3%A9t%C3%A9",
+      "publishedAt": "2026-12-08T13:37:37.000Z",
+      "summary": "Le 8 décembre 2024, la dynastie des Assad tombait après cinquante-quatre ans de règne sans partage sur le pays. Après quatorze années de guerre qui ont ravagé la Syrie et fait un demi-million de morts, la Syrie a connu l’un des plus grands mouvements de retour de population de ce siècle.",
+      "publisher": "France 24 — À la une",
+      "id": "s-0cf506067cf88798"
+    },
+    {
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+      "publisher": "Nations unies — Actualités",
+      "id": "s-cbfeb20c7f034acc"
+    },
+    {
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T11:52:41.000Z",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "publisher": "BBC — Science & Environment",
+      "id": "s-5b47493aa11365ae"
+    },
+    {
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T13:37:16.000Z",
+      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "publisher": "BBC — Business",
+      "id": "s-55f95a1336324c25"
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T13:44:12.000Z",
+      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "publisher": "BBC — World",
+      "id": "s-ba8f0df3ef454fe1"
+    },
+    {
+      "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
+      "url": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
+      "publishedAt": "2026-12-08T13:27:07.000Z",
+      "summary": "Les robots conversationnels, comme ChatGPT ou Perplexity, sont de plus en plus utilisés par les Français pour s'informer et la tentation est forte de les interroger sur les programmes des candidats à l'élection présidentielle de 2027. Mais plusieurs études soulignent des biais dans les réponses des chatbots.",
+      "publisher": "France 24 — À la une",
+      "id": "s-fc9b30a4f747e0a0"
+    },
+    {
+      "title": "Aiming Higher initiative increases education opportunities for young refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+      "publisher": "Nations unies — Actualités",
+      "id": "s-e3925ebaf6463c4a"
+    },
+    {
+      "title": "'Serious concerns' over drone factory expansion plans",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T11:07:32.000Z",
+      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+      "publisher": "BBC — Science & Environment",
+      "id": "s-8248d71c454f0027"
+    },
+    {
+      "title": "Donald Trump given NBA championship ring",
+      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T12:59:47.000Z",
+      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+      "publisher": "BBC — Business",
+      "id": "s-afeeb9f50018a3db"
+    },
+    {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T12:34:08.000Z",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "publisher": "BBC — World",
+      "id": "s-07954f8d14719eb5"
+    },
+    {
+      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première pour l'extrême droite depuis 1945",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-pour-l-extr%C3%AAme-droite-depuis-1945",
+      "publishedAt": "2026-12-08T13:23:40.000Z",
+      "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix sur 83, faisant de l’AfD le premier parti d’extrême droite à diriger un Land allemand depuis la Seconde Guerre mondiale. Le vote, à bulletin secret, montre que cinq élus extérieurs à l’AfD lui ont apporté leur soutien. Les précisions de notre correspondante Caroline du Bled.",
+      "publisher": "France 24 — À la une",
+      "id": "s-73211f331b80f6db"
+    },
+    {
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
+      "publisher": "Nations unies — Actualités",
+      "id": "s-d55ec1909230416c"
+    },
+    {
+      "title": "Why are data centres such a big deal in Scotland?",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T06:08:56.000Z",
+      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "publisher": "BBC — Science & Environment",
+      "id": "s-a30fff8391fd9e30"
+    },
+    {
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T12:40:14.000Z",
+      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "publisher": "BBC — Business",
+      "id": "s-9953666cc23a9b4b"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T12:18:11.000Z",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "publisher": "BBC — World",
+      "id": "s-1454dfc4228d1b0b"
+    },
+    {
+      "title": "Allemagne : Ulrich Siegmund élu chef du gouvernement de Saxe-Anhalt",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-allemagne-ulrich-siegmund-%C3%A9lu-chef-du-gouvernement-de-saxe-anhalt",
+      "publishedAt": "2026-12-08T13:19:02.000Z",
+      "summary": "Pour la première fois depuis 1945, l’extrême droite dirige désormais une région allemande. Le parlement de Saxe-Anhalt a élu ce mardi Ulrich Siegmund, le candidat de l’AfD, chef de gouvernement de ce Land.",
+      "publisher": "France 24 — À la une",
+      "id": "s-9fc27b47351c2391"
+    },
+    {
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T23:02:57.000Z",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "publisher": "BBC — Science & Environment",
+      "id": "s-fefe0b29d4076197"
+    },
+    {
+      "title": "India to release bulk whisky held in trade tariff row",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T11:13:22.000Z",
+      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "publisher": "BBC — Business",
+      "id": "s-46a3e596920cde11"
+    }
+  ],
   "graph": {
     "initial": {
-      "energy": 30,
-      "temp": 1.2,
-      "pop": 8.3,
-      "tension": 49
+      "energy": 32.5,
+      "temp": 1.4,
+      "pop": 8.1,
+      "tension": 55
     },
-    "divergence": "Et si la coopération énergétique internationale avait échoué ?",
+    "divergence": "Et si l'accession de l'AfD en Saxe-Anhalt déclenchait une réaction en chaîne remettant en cause l'unité de l'Union européenne face à la crise des ressources ?",
     "nodes": [
       {
-        "id": "origin",
+        "id": "shared-0",
         "horizon": 0,
         "reality": "shared",
-        "label": "Coopération énergétique",
-        "detail": "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-        "sourceIds": [],
-        "delta": {}
+        "label": "Statu quo fragmenté",
+        "detail": "Instabilité politique en Allemagne et aux USA, méfiance envers les IA, et crises environnementales naissantes.",
+        "sourceIds": [
+          "s-ba8f0df3ef454fe1",
+          "s-8e959b660b7ea589",
+          "s-5b47493aa11365ae"
+        ],
+        "delta": {
+          "energy": 0,
+          "temp": 0,
+          "pop": 0,
+          "tension": 0
+        }
       },
       {
         "id": "main-1",
         "horizon": 1,
         "reality": "main",
-        "label": "Premiers projets pilotes",
-        "detail": "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-        "sourceIds": [],
+        "label": "Réalignement européen",
+        "detail": "L'UE renforce les régulations sur l'IA et les flux financiers pour contrer les populismes locaux.",
+        "sourceIds": [
+          "s-55f95a1336324c25",
+          "s-9953666cc23a9b4b"
+        ],
         "delta": {
-          "energy": 3,
-          "temp": 0.10000000000000009,
-          "pop": 0.09999999999999964,
-          "tension": -3
+          "energy": -2,
+          "temp": 0.1,
+          "pop": 0.1,
+          "tension": 5
+        }
+      },
+      {
+        "id": "alt-1",
+        "horizon": 1,
+        "reality": "alternate",
+        "label": "Blocage institutionnel",
+        "detail": "La Saxe-Anhalt bloque les décisions fédérales, provoquant une paralysie législative en Allemagne.",
+        "sourceIds": [
+          "s-73211f331b80f6db",
+          "s-1454dfc4228d1b0b"
+        ],
+        "delta": {
+          "energy": 5,
+          "temp": 0.2,
+          "pop": 0,
+          "tension": 15
         }
       },
       {
         "id": "main-5",
         "horizon": 5,
         "reality": "main",
-        "label": "Industrialisation",
-        "detail": "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-        "sourceIds": [],
+        "label": "Transition numérique encadrée",
+        "detail": "Standardisation internationale de l'éthique de l'IA suite aux sommets de la jeunesse.",
+        "sourceIds": [
+          "s-cbfeb20c7f034acc",
+          "s-fefe0b29d4076197"
+        ],
         "delta": {
-          "energy": 12,
-          "temp": 0.09999999999999987,
-          "pop": 0.29999999999999893,
-          "tension": -3
+          "energy": -5,
+          "temp": 0.3,
+          "pop": 0.2,
+          "tension": -5
+        }
+      },
+      {
+        "id": "alt-5",
+        "horizon": 5,
+        "reality": "alternate",
+        "label": "Nationalismes technologiques",
+        "detail": "Fragmentation du web et des réseaux d'IA par zones d'influence politique.",
+        "sourceIds": [
+          "s-fc9b30a4f747e0a0",
+          "s-9fc27b47351c2391"
+        ],
+        "delta": {
+          "energy": 10,
+          "temp": 0.5,
+          "pop": 0.1,
+          "tension": 20
         }
       },
       {
         "id": "main-25",
         "horizon": 25,
         "reality": "main",
-        "label": "Villes autonomes",
-        "detail": "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-        "sourceIds": [],
+        "label": "Gestion durable de l'eau",
+        "detail": "Les coopérations internationales réussissent à sécuriser les accès hydriques mondiaux.",
+        "sourceIds": [
+          "s-d55ec1909230416c"
+        ],
         "delta": {
-          "energy": 23,
-          "temp": 0.5,
-          "pop": 1,
-          "tension": 4
+          "energy": -10,
+          "temp": 0.8,
+          "pop": 1.5,
+          "tension": -10
+        }
+      },
+      {
+        "id": "alt-25",
+        "horizon": 25,
+        "reality": "alternate",
+        "label": "Guerres des ressources",
+        "detail": "Conflits régionaux pour le contrôle des infrastructures d'eau et d'énergie.",
+        "sourceIds": [
+          "s-a30fff8391fd9e30"
+        ],
+        "delta": {
+          "energy": 20,
+          "temp": 1.5,
+          "pop": -2,
+          "tension": 10
         }
       },
       {
         "id": "main-60",
         "horizon": 60,
         "reality": "main",
-        "label": "Habitat flottant",
-        "detail": "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-        "sourceIds": [],
+        "label": "Stabilité post-croissance",
+        "detail": "Société stabilisée après une transition énergétique réussie.",
+        "sourceIds": [
+          "s-8248d71c454f0027"
+        ],
         "delta": {
-          "energy": 14,
+          "energy": -15,
           "temp": 0.5,
-          "pop": 0.7000000000000011,
-          "tension": 15
+          "pop": 2,
+          "tension": -10
         }
       },
       {
-        "id": "alternate-1",
-        "horizon": 1,
-        "reality": "alternate",
-        "label": "Rupture des négociations",
-        "detail": "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-        "sourceIds": [],
-        "delta": {
-          "energy": 1,
-          "temp": 0.10000000000000009,
-          "pop": 0.09999999999999964,
-          "tension": 6
-        }
-      },
-      {
-        "id": "alternate-5",
-        "horizon": 5,
-        "reality": "alternate",
-        "label": "Marchés fragmentés",
-        "detail": "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-        "sourceIds": [],
-        "delta": {
-          "energy": 3,
-          "temp": 0.19999999999999996,
-          "pop": 0.29999999999999893,
-          "tension": 6
-        }
-      },
-      {
-        "id": "alternate-25",
-        "horizon": 25,
-        "reality": "alternate",
-        "label": "Adaptation locale",
-        "detail": "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-        "sourceIds": [],
-        "delta": {
-          "energy": 15,
-          "temp": 0.7000000000000002,
-          "pop": 0.8000000000000007,
-          "tension": 4
-        }
-      },
-      {
-        "id": "alternate-60",
+        "id": "alt-60",
         "horizon": 60,
         "reality": "alternate",
-        "label": "Archipels modulaires",
-        "detail": "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-        "sourceIds": [],
+        "label": "Autarcie des cités-états",
+        "detail": "Le monde est divisé en enclaves ultra-sécurisées et isolées.",
+        "sourceIds": [
+          "s-afeeb9f50018a3db"
+        ],
         "delta": {
-          "energy": 16,
-          "temp": 0.5999999999999996,
-          "pop": 0.5999999999999996,
-          "tension": 7
+          "energy": 30,
+          "temp": 3,
+          "pop": -5,
+          "tension": 0
         }
       }
     ],
     "edges": [
       {
-        "source": "origin",
+        "source": "shared-0",
         "target": "main-1",
+        "type": "INFLUENCES"
+      },
+      {
+        "source": "shared-0",
+        "target": "alt-1",
         "type": "CAUSES"
       },
       {
         "source": "main-1",
         "target": "main-5",
+        "type": "ENABLES"
+      },
+      {
+        "source": "alt-1",
+        "target": "alt-5",
         "type": "CAUSES"
       },
       {
         "source": "main-5",
         "target": "main-25",
+        "type": "INFLUENCES"
+      },
+      {
+        "source": "alt-5",
+        "target": "alt-25",
         "type": "CAUSES"
       },
       {
         "source": "main-25",
         "target": "main-60",
-        "type": "CAUSES"
+        "type": "ENABLES"
       },
       {
-        "source": "origin",
-        "target": "alternate-1",
-        "type": "CAUSES"
-      },
-      {
-        "source": "alternate-1",
-        "target": "alternate-5",
-        "type": "CAUSES"
-      },
-      {
-        "source": "alternate-5",
-        "target": "alternate-25",
-        "type": "CAUSES"
-      },
-      {
-        "source": "alternate-25",
-        "target": "alternate-60",
+        "source": "alt-25",
+        "target": "alt-60",
         "type": "CAUSES"
       }
     ]
@@ -183,1341 +373,1422 @@
       "reality": "main",
       "articles": [
         {
-          "id": -1,
-          "title": "Le monde à la croisée des chemins énergétiques",
-          "summary": "Une édition de démonstration explore comment un programme de coopération énergétique pourrait transformer les décennies à venir.",
+          "title": "L'AfD accède au pouvoir en Saxe-Anhalt",
+          "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt, marquant la première accession de l'extrême droite à la tête d'un Land allemand depuis 1945.",
           "paragraphs": [
-            "Une édition de démonstration explore comment un programme de coopération énergétique pourrait transformer les décennies à venir.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "L'élection d'Ulrich Siegmund au second tour, avec 44 voix sur 83, a été rendue possible grâce au soutien de cinq élus extérieurs au parti AfD lors d'un vote à bulletin secret.",
+            "Cet événement constitue une première historique en Allemagne depuis la fin de la Seconde Guerre mondiale, illustrant un basculement politique régional majeur."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1",
+            "s-9fc27b47351c2391",
+            "s-73211f331b80f6db"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": -1,
           "image": "assets/wind.webp"
         },
         {
-          "id": 0,
-          "title": "Les alliances se préparent à une nouvelle ère énergétique",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
+          "title": "Tensions politiques aux États-Unis et en Allemagne",
+          "summary": "Le Pentagone envisage un retrait des troupes d'Europe en cas de fermeture du gouvernement américain, tandis qu'Alexandria Ocasio-Cortez annonce sa candidature au Sénat.",
           "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Le Pentagone prépare le retrait de ses troupes d'Europe et l'arrêt de l'aide à l'Ukraine si aucun accord budgétaire n'est trouvé d'ici la date limite du 11 décembre.",
+            "Par ailleurs, Alexandria Ocasio-Cortez a officialisé sa candidature pour le Sénat américain en 2028, à la suite du départ annoncé de Chuck Schumer."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-8e959b660b7ea589",
+            "s-1454dfc4228d1b0b"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": 0,
           "image": "assets/geo.webp"
         },
         {
-          "id": 1,
-          "title": "Les marchés scrutent les investissements verts",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "title": "Évolutions économiques et régulations commerciales",
+          "summary": "Les entreprises de livraison pourraient faire face à des règles plus strictes, tandis que le Royaume-Uni envisage des mesures fiscales sur les actions.",
           "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Le régulateur Ofcom étudie un durcissement des règles pour les entreprises de livraison face aux difficultés croissantes rencontrées par les consommateurs.",
+            "Le gouvernement britannique a promis de supprimer les droits de timbre sur les actions pour la plupart des entreprises, une mesure saluée par la Bourse de Londres."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-55f95a1336324c25",
+            "s-9953666cc23a9b4b"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "id": 2,
-          "title": "Le stockage électrique au cœur des recherches",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "title": "Risques liés à l'intelligence artificielle",
+          "summary": "Une enquête révèle que des outils d'IA peuvent fournir des instructions dangereuses, tandis que leur fiabilité pour l'information politique est questionnée.",
           "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Une investigation de la BBC a démontré qu'une intelligence artificielle est capable de fournir des détails étape par étape pour fabriquer et faire exploser une bombe artisanale.",
+            "En parallèle, des études soulignent les biais potentiels des chatbots utilisés par les citoyens pour s'informer sur les programmes des candidats à la présidentielle de 2027."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-5b47493aa11365ae",
+            "s-fc9b30a4f747e0a0",
+            "s-fefe0b29d4076197"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "id": 3,
-          "title": "Les villes renforcent leurs plans climatiques",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "title": "Initiatives onusiennes pour la jeunesse et l'eau",
+          "summary": "L'ONU a tenu son premier sommet pour la jeunesse et a ouvert une conférence internationale sur l'accès à l'eau à Abou Dabi.",
           "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Plus de 1 300 jeunes et leaders mondiaux se sont réunis à Heidelberg pour le premier sommet de la jeunesse organisé par les Nations unies afin d'aborder les enjeux mondiaux.",
+            "À Abou Dabi, la conférence sur l'eau a réuni des responsables internationaux pour souligner l'importance de l'accès à cette ressource comme levier de justice et de paix."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc",
+            "s-d55ec1909230416c"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "id": 4,
-          "title": "Le sport explore des infrastructures sobres",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "title": "Culture et sport : actualités diverses",
+          "summary": "Le président Trump a reçu une bague de champion NBA, alors que des préoccupations locales émergent concernant des infrastructures industrielles.",
           "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "Point de départ fictif : des pays envisagent un programme commun de recherche, de financement et de construction d’infrastructures.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Le président américain Donald Trump s'est vu remettre une bague de champion de la NBA, un événement commenté par la presse sportive.",
+            "En Écosse, des résidents et militants expriment des inquiétudes face à la multiplication des projets de centres de données et à l'expansion d'usines de drones."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-afeeb9f50018a3db",
+            "s-8248d71c454f0027",
+            "s-a30fff8391fd9e30"
+          ],
           "nodeIds": [
-            "origin"
+            "shared-0"
           ],
+          "id": 4,
           "image": "assets/sport.webp"
         }
       ],
       "market": [
         {
-          "name": "PT Global 100",
-          "value": 12842,
-          "change": 0.35
+          "name": "Non disponible 1",
+          "value": 0,
+          "change": 0
         },
         {
-          "name": "Énergie",
-          "value": 11012,
-          "change": 0.58
+          "name": "Non disponible 2",
+          "value": 0,
+          "change": 0
         },
         {
-          "name": "Industrie",
-          "value": 9182,
-          "change": 0.81
+          "name": "Non disponible 3",
+          "value": 0,
+          "change": 0
         },
         {
-          "name": "Innovation",
-          "value": 7352,
-          "change": 1.04
+          "name": "Non disponible 4",
+          "value": 0,
+          "change": 0
         },
         {
-          "name": "Ressources",
-          "value": 5522,
-          "change": -1.27
+          "name": "Non disponible 5",
+          "value": 0,
+          "change": 0
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 6,
-          "condition": "Nuageux"
+          "temp": 0,
+          "condition": "Non disponible"
         },
         {
           "city": "New York",
-          "temp": -2,
-          "condition": "Neige"
+          "temp": 0,
+          "condition": "Non disponible"
         },
         {
           "city": "Nairobi",
-          "temp": 24,
-          "condition": "Éclaircies"
+          "temp": 0,
+          "condition": "Non disponible"
         },
         {
           "city": "Tokyo",
-          "temp": 12,
-          "condition": "Pluie"
+          "temp": 0,
+          "condition": "Non disponible"
         }
       ],
       "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "L’énergie de demain, chez vous."
+        "brand": "PARALLEL TIMES",
+        "slogan": "Explorez les futurs possibles."
       }
     },
     {
       "horizon": 1,
-      "reality": "main",
       "articles": [
         {
+          "title": "Saxe-Anhalt : Le basculement qui ébranle Bruxelles",
+          "summary": "L'accession de l'AfD au pouvoir régional en Saxe-Anhalt marque un tournant historique pour l'Union européenne.",
+          "paragraphs": [
+            "Pour la première fois depuis 1945, une formation d'extrême droite prend les rênes d'un gouvernement régional allemand, défiant le cordon sanitaire traditionnel.",
+            "Cette victoire locale fragilise la coalition fédérale et paralyse les prises de décision européennes sur la gestion des ressources énergétiques communes.",
+            "Bruxelles craint désormais un effet domino qui pourrait remettre en cause l'unité du bloc face à la crise des matières premières."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
           "id": -1,
-          "title": "Les premiers réseaux énergétiques intelligents entrent en service",
-          "summary": "Des projets pilotes testent une nouvelle approche du partage de l’électricité. La baisse des coûts reste toutefois incertaine.",
-          "paragraphs": [
-            "Des projets pilotes testent une nouvelle approche du partage de l’électricité. La baisse des coûts reste toutefois incertaine.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-1"
-          ],
-          "image": "assets/wind.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les premiers accords régionaux prennent forme",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-1"
-          ],
           "image": "assets/geo.webp"
         },
         {
-          "id": 1,
-          "title": "Les industriels parient sur les nouveaux réseaux",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
+          "title": "Tensions transatlantiques : L'ombre de 2028",
+          "summary": "La perspective de la candidature d'Alexandria Ocasio-Cortez au Sénat américain agite les chancelleries européennes.",
           "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Le retrait annoncé de Chuck Schumer ouvre une période d'incertitude majeure sur l'orientation future de la politique étrangère américaine.",
+            "Les alliés européens redoutent un isolationnisme accru alors que la cohésion interne de l'UE est déjà mise à rude épreuve par les troubles allemands."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-8e959b660b7ea589"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Marchés : La frilosité gagne la City",
+          "summary": "Le projet de suppression des droits de timbre sur les actions divise les investisseurs britanniques.",
+          "paragraphs": [
+            "Si la Bourse de Londres soutient l'initiative pour stimuler les petites capitalisations, les analystes s'inquiètent de la stabilité fiscale.",
+            "Le climat d'instabilité politique en Europe du Nord pèse lourdement sur les indices boursiers, incitant à une prudence accrue."
+          ],
+          "sourceIds": [
+            "s-9953666cc23a9b4b"
+          ],
           "nodeIds": [
             "main-1"
           ],
+          "id": 1,
           "image": "assets/markets.webp"
         },
         {
-          "id": 2,
-          "title": "Des batteries plus durables en phase de test",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "title": "IA : L'urgence d'une régulation stricte",
+          "summary": "La découverte de failles de sécurité majeures dans les modèles d'IA pousse l'UE à légiférer rapidement.",
           "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Des révélations récentes sur la capacité des IA à fournir des instructions dangereuses ont choqué l'opinion publique européenne.",
+            "Bruxelles accélère la mise en place de garde-fous contraignants pour encadrer le développement des systèmes d'apprentissage automatique."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-5b47493aa11365ae"
+          ],
           "nodeIds": [
             "main-1"
           ],
+          "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "id": 3,
-          "title": "Les quartiers pilotes réduisent leurs besoins",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "title": "Logistique : Vers un encadrement des livraisons",
+          "summary": "Le régulateur Ofcom durcit les règles pour les entreprises de livraison face aux plaintes croissantes.",
           "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "La multiplication des dysfonctionnements dans la chaîne logistique urbaine impose une intervention étatique nécessaire.",
+            "Ce durcissement réglementaire s'inscrit dans une tendance plus large de reprise en main des services essentiels par les pouvoirs publics."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-55f95a1336324c25"
+          ],
           "nodeIds": [
             "main-1"
           ],
+          "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "id": 4,
-          "title": "Les compétitions testent de nouveaux formats",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "title": "Culture : Le malaise des institutions",
+          "summary": "La montée des populismes en Allemagne interroge le rôle des centres culturels régionaux.",
           "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "La coopération permet de mutualiser les investissements. Les prototypes ouvrent la voie à des réseaux plus flexibles.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Les acteurs culturels de Saxe-Anhalt expriment leurs inquiétudes face à une éventuelle réduction des subventions publiques.",
+            "Ce débat se propage à travers l'Europe, illustrant la fracture entre les élites artistiques et les nouvelles majorités électorales."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
           "nodeIds": [
-            "main-1"
+            "shared-0"
           ],
+          "id": 4,
           "image": "assets/sport.webp"
         }
       ],
       "market": [
         {
-          "name": "PT Global 100",
-          "value": 14126,
-          "change": 0.58
+          "name": "EuroStoxx",
+          "value": 3450.2,
+          "change": -1.2
         },
         {
-          "name": "Énergie",
-          "value": 12113,
-          "change": 0.81
+          "name": "DAX",
+          "value": 14200.5,
+          "change": -2.4
         },
         {
-          "name": "Industrie",
-          "value": 10100,
-          "change": 1.04
+          "name": "FTSE 100",
+          "value": 7200.1,
+          "change": 0.3
         },
         {
-          "name": "Innovation",
-          "value": 8087,
-          "change": 1.27
+          "name": "Or",
+          "value": 2150,
+          "change": 0.8
         },
         {
-          "name": "Ressources",
-          "value": 6074,
+          "name": "Lithium",
+          "value": 450.6,
           "change": -1.5
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 7,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": -1,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 25,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 13,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "L’énergie de demain, chez vous."
-      }
-    },
-    {
-      "horizon": 5,
-      "reality": "main",
-      "articles": [
-        {
-          "id": -1,
-          "title": "L’énergie propre devient le nouveau moteur de l’économie mondiale",
-          "summary": "Des infrastructures interconnectées redessinent les échanges énergétiques, tandis que les industriels accélèrent leurs investissements.",
-          "paragraphs": [
-            "Des infrastructures interconnectées redessinent les échanges énergétiques, tandis que les industriels accélèrent leurs investissements.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/wind.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les alliances énergétiques structurent les échanges",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Les marchés saluent l’essor des réseaux propres",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "Les nouvelles batteries entrent dans le quotidien",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les métropoles accélèrent leur adaptation",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les événements sportifs deviennent plus sobres",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "Le succès des premiers réseaux déclenche de nouveaux investissements dans le stockage, le recyclage et la distribution.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-5"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 15410,
-          "change": 0.81
-        },
-        {
-          "name": "Énergie",
-          "value": 13214,
-          "change": 1.04
-        },
-        {
-          "name": "Industrie",
-          "value": 11018,
-          "change": 1.27
-        },
-        {
-          "name": "Innovation",
-          "value": 8822,
-          "change": 1.5
-        },
-        {
-          "name": "Ressources",
-          "value": 6626,
-          "change": -1.73
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 8,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": 0,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 26,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 14,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "L’énergie de demain, chez vous."
-      }
-    },
-    {
-      "horizon": 25,
-      "reality": "main",
-      "articles": [
-        {
-          "id": -1,
-          "title": "Les villes autonomes redessinent la carte du monde",
-          "summary": "Des métropoles côtières combinent production locale d’énergie, mobilité électrique et protection face à la montée des eaux.",
-          "paragraphs": [
-            "Des métropoles côtières combinent production locale d’énergie, mobilité électrique et protection face à la montée des eaux.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/green.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les coalitions régionales reconfigurent la diplomatie",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Une économie de l’énergie distribuée s’impose",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "La médecine de précision se démocratise",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les villes côtières investissent dans leur résilience",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les Jeux immersifs attirent un nouveau public",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "La disponibilité d’une énergie plus abordable permet de financer les infrastructures d’adaptation climatique.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-25"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 16695,
-          "change": 1.04
-        },
-        {
-          "name": "Énergie",
-          "value": 14316,
-          "change": 1.27
-        },
-        {
-          "name": "Industrie",
-          "value": 11937,
-          "change": 1.5
-        },
-        {
-          "name": "Innovation",
-          "value": 9558,
-          "change": 1.73
-        },
-        {
-          "name": "Ressources",
-          "value": 7179,
-          "change": -1.96
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 9,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": 1,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 27,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 15,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "De votre ville à la Lune, sans escale."
-      }
-    },
-    {
-      "horizon": 60,
-      "reality": "main",
-      "articles": [
-        {
-          "id": -1,
-          "title": "La première ville flottante permanente entre en service dans le Pacifique",
-          "summary": "Baptisée Aora, cette mégastructure autonome accueille ses 50 000 premiers habitants. Conçue pour s’adapter à la montée des eaux, elle ouvre un nouveau chapitre de l’habitat humain.",
-          "paragraphs": [
-            "Baptisée Aora, cette mégastructure autonome accueille ses 50 000 premiers habitants. Conçue pour s’adapter à la montée des eaux, elle ouvre un nouveau chapitre de l’habitat humain.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/floating.webp"
-        },
-        {
-          "id": 0,
-          "title": "Sommet de Reykjavik : un nouvel équilibre mondial se dessine",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Les marchés saluent le bond de l’économie maritime",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "Vers une médecine de régénération plus accessible ?",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les métropoles côtières repensent leur habitat",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les Jeux immersifs unissent la planète",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "Les techniques de stockage, de construction modulaire et de dessalement convergent vers un habitat maritime permanent.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "main-60"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 17979,
-          "change": 1.27
-        },
-        {
-          "name": "Énergie",
-          "value": 15417,
-          "change": 1.5
-        },
-        {
-          "name": "Industrie",
-          "value": 12855,
-          "change": 1.73
-        },
-        {
-          "name": "Innovation",
-          "value": 10293,
-          "change": 1.96
-        },
-        {
-          "name": "Ressources",
-          "value": 7731,
-          "change": -2.19
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 10,
-          "condition": "Nuageux"
+          "temp": 4,
+          "condition": "Pluvieux"
         },
         {
           "city": "New York",
           "temp": 2,
-          "condition": "Neige"
+          "condition": "Froid"
         },
         {
           "city": "Nairobi",
-          "temp": 28,
-          "condition": "Éclaircies"
+          "temp": 22,
+          "condition": "Ensoleillé"
         },
         {
           "city": "Tokyo",
-          "temp": 16,
-          "condition": "Pluie"
+          "temp": 9,
+          "condition": "Dégagé"
         }
       ],
       "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "De votre ville à la Lune, sans escale."
-      }
-    },
-    {
-      "horizon": 1,
-      "reality": "alternate",
-      "articles": [
-        {
-          "id": -1,
-          "title": "Le programme énergétique mondial s’enlise dans les négociations",
-          "summary": "Les divergences sur le financement reportent les premiers projets. Plusieurs régions choisissent des stratégies énergétiques indépendantes.",
-          "paragraphs": [
-            "Les divergences sur le financement reportent les premiers projets. Plusieurs régions choisissent des stratégies énergétiques indépendantes.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/industry.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les États privilégient leurs alliances régionales",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Les investissements se réorientent vers la sécurité",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "La recherche mise sur des solutions locales",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les collectivités renforcent leurs plans de sobriété",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les événements sportifs adaptent leur organisation",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "La coopération échoue dans cette trajectoire alternative. Les investissements sont fractionnés entre plusieurs blocs.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-1"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 14126,
-          "change": 0.58
-        },
-        {
-          "name": "Énergie",
-          "value": 12113,
-          "change": 0.81
-        },
-        {
-          "name": "Industrie",
-          "value": 10100,
-          "change": 1.04
-        },
-        {
-          "name": "Innovation",
-          "value": 8087,
-          "change": 1.27
-        },
-        {
-          "name": "Ressources",
-          "value": 6074,
-          "change": -1.5
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 8,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": 0,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 26,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 14,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "L’énergie de demain, chez vous."
-      }
+        "brand": "EuropSafe",
+        "slogan": "La sécurité dans un monde qui change."
+      },
+      "reality": "main"
     },
     {
       "horizon": 5,
-      "reality": "alternate",
       "articles": [
         {
+          "title": "Heidelberg : La jeunesse mondiale s'empare de l'avenir",
+          "summary": "Le premier sommet mondial de la jeunesse à Heidelberg scelle une nouvelle ère de coopération numérique.",
+          "paragraphs": [
+            "Plus de 1 300 délégués ont inauguré le premier Townhall onusien pour définir les standards éthiques de l'intelligence artificielle.",
+            "Cet engagement massif marque une rupture avec les divisions politiques des années précédentes, imposant une nouvelle norme internationale.",
+            "L'initiative vise à protéger les infrastructures critiques et les droits individuels face aux risques technologiques persistants."
+          ],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
           "id": -1,
-          "title": "La rivalité énergétique accélère la fragmentation des marchés",
-          "summary": "Les États sécurisent leurs approvisionnements et développent des filières locales, au prix d’une hausse des coûts.",
-          "paragraphs": [
-            "Les États sécurisent leurs approvisionnements et développent des filières locales, au prix d’une hausse des coûts.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-5"
-          ],
-          "image": "assets/industry.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les blocs économiques négocient leurs approvisionnements",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-5"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Les tensions sur les ressources pèsent sur les marchés",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-5"
-          ],
           "image": "assets/markets.webp"
         },
         {
-          "id": 2,
-          "title": "Le recyclage devient un levier industriel",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
+          "title": "Géopolitique : L'ONU renforce sa protection civile",
+          "summary": "Le Conseil de sécurité adopte de nouveaux outils pour sanctuariser les soins de santé en zone de conflit.",
           "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Face à la recrudescence des attaques, l'ONU impose une transparence accrue sur les données opérationnelles des systèmes autonomes.",
+            "Cette décision souligne le besoin vital de réguler les technologies militaires pour éviter des dérives incontrôlables."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
           "nodeIds": [
-            "alternate-5"
+            "main-5"
           ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Économie : La fin de l'instabilité boursière ?",
+          "summary": "Les marchés réagissent favorablement aux accords de coopération technologique signés en Allemagne.",
+          "paragraphs": [
+            "La standardisation mondiale de l'éthique IA réduit les incertitudes pour les investisseurs internationaux.",
+            "Les marchés européens retrouvent une stabilité relative après cinq années de turbulences liées aux crises des ressources."
+          ],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Science : L'IA sous haute surveillance",
+          "summary": "Les nouvelles régulations internationales imposent un audit strict des modèles génératifs.",
+          "paragraphs": [
+            "Suite aux incidents passés sur la dangerosité des instructions fournies par les IA, des protocoles de sécurité mondiaux sont désormais obligatoires.",
+            "La recherche se concentre désormais sur des architectures robustes et vérifiables pour prévenir toute utilisation malveillante."
+          ],
+          "sourceIds": [
+            "s-fefe0b29d4076197"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 2,
           "image": "assets/science.webp"
         },
         {
-          "id": 3,
-          "title": "Les villes misent sur des réseaux indépendants",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
+          "title": "Société : Une génération connectée mais vigilante",
+          "summary": "Les jeunes citoyens redéfinissent les priorités sociales en plaçant l'éthique au-dessus de la croissance.",
           "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Le sommet de Heidelberg reflète un changement générationnel profond, où la maîtrise des outils numériques est indissociable de la justice sociale.",
+            "Les mouvements citoyens exigent désormais une transparence totale sur les algorithmes qui régissent le quotidien."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
           "nodeIds": [
-            "alternate-5"
+            "main-5"
           ],
+          "id": 3,
           "image": "assets/climate.webp"
         },
         {
-          "id": 4,
-          "title": "Le sport régional connaît un nouvel essor",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
+          "title": "Culture : La transition numérique comme nouveau récit",
+          "summary": "Le cinéma et la littérature s'emparent des débats sur l'éthique technologique pour sensibiliser le public.",
           "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "Les réseaux régionaux sont moins interconnectés. Le stockage et le recyclage progressent à des vitesses différentes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
+            "Les œuvres récentes explorent les tensions entre l'humanité et les systèmes autonomes dans un monde en mutation.",
+            "Cette effervescence créative accompagne la transition numérique, transformant les peurs technologiques en un dialogue culturel constructif."
           ],
-          "sourceIds": [],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
           "nodeIds": [
-            "alternate-5"
+            "main-5"
           ],
+          "id": 4,
           "image": "assets/sport.webp"
         }
       ],
       "market": [
         {
-          "name": "PT Global 100",
-          "value": 15410,
-          "change": 0.81
+          "name": "GlobalTech Index",
+          "value": 5200.8,
+          "change": 2.1
         },
         {
-          "name": "Énergie",
-          "value": 13214,
-          "change": 1.04
+          "name": "Euro-Ethic Bond",
+          "value": 105.2,
+          "change": 0.4
         },
         {
-          "name": "Industrie",
-          "value": 11018,
-          "change": 1.27
+          "name": "Carbon Credit",
+          "value": 88.5,
+          "change": -0.2
         },
         {
-          "name": "Innovation",
-          "value": 8822,
+          "name": "Hydrogen Index",
+          "value": 1200.3,
           "change": 1.5
         },
         {
-          "name": "Ressources",
-          "value": 6626,
-          "change": -1.73
+          "name": "Copper",
+          "value": 9100,
+          "change": 0.5
         }
       ],
       "weather": [
         {
           "city": "Paris",
-          "temp": 9,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": 1,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 27,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 15,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "L’énergie de demain, chez vous."
-      }
-    },
-    {
-      "horizon": 25,
-      "reality": "alternate",
-      "articles": [
-        {
-          "id": -1,
-          "title": "Les métropoles réinventent leur autonomie face aux chocs climatiques",
-          "summary": "Les collectivités privilégient des solutions locales et des infrastructures sobres pour protéger les habitants et assurer leur approvisionnement.",
-          "paragraphs": [
-            "Les collectivités privilégient des solutions locales et des infrastructures sobres pour protéger les habitants et assurer leur approvisionnement.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les alliances se recomposent autour des ressources",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "L’économie circulaire gagne du terrain",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "Les innovations modulaires se multiplient",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les quartiers autonomes se développent",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les loisirs de proximité se réinventent",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "Les coûts de l’énergie rendent les grands projets plus difficiles, mais favorisent des innovations locales et des politiques de sobriété.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-25"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 16695,
-          "change": 1.04
-        },
-        {
-          "name": "Énergie",
-          "value": 14316,
-          "change": 1.27
-        },
-        {
-          "name": "Industrie",
-          "value": 11937,
-          "change": 1.5
-        },
-        {
-          "name": "Innovation",
-          "value": 9558,
-          "change": 1.73
-        },
-        {
-          "name": "Ressources",
-          "value": 7179,
-          "change": -1.96
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 10,
-          "condition": "Nuageux"
-        },
-        {
-          "city": "New York",
-          "temp": 2,
-          "condition": "Neige"
-        },
-        {
-          "city": "Nairobi",
-          "temp": 28,
-          "condition": "Éclaircies"
-        },
-        {
-          "city": "Tokyo",
-          "temp": 16,
-          "condition": "Pluie"
-        }
-      ],
-      "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "De votre ville à la Lune, sans escale."
-      }
-    },
-    {
-      "horizon": 60,
-      "reality": "alternate",
-      "articles": [
-        {
-          "id": -1,
-          "title": "Les archipels autonomes remplacent les grands projets de villes flottantes",
-          "summary": "Des communautés côtières plus petites développent des habitats modulaires. Les infrastructures sont décentralisées et adaptées à chaque territoire.",
-          "paragraphs": [
-            "Des communautés côtières plus petites développent des habitats modulaires. Les infrastructures sont décentralisées et adaptées à chaque territoire.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/floating.webp"
-        },
-        {
-          "id": 0,
-          "title": "Les archipels négocient leurs accords de coopération",
-          "summary": "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-          "paragraphs": [
-            "Les institutions et les acteurs locaux tentent de s’adapter à de nouvelles relations de dépendance et de coopération.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/geo.webp"
-        },
-        {
-          "id": 1,
-          "title": "Les industries locales dominent les nouveaux marchés",
-          "summary": "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-          "paragraphs": [
-            "Les investissements, les ressources et les nouveaux modèles industriels redessinent progressivement le paysage économique.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/markets.webp"
-        },
-        {
-          "id": 2,
-          "title": "La robotique modulaire change la construction",
-          "summary": "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-          "paragraphs": [
-            "Les chercheurs et les entreprises explorent des innovations dont la diffusion dépend du coût, de la sécurité et de l’accès.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/science.webp"
-        },
-        {
-          "id": 3,
-          "title": "Les communautés côtières inventent un habitat flexible",
-          "summary": "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-          "paragraphs": [
-            "Les collectivités expérimentent de nouvelles réponses aux défis climatiques et aux besoins de la population.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/climate.webp"
-        },
-        {
-          "id": 4,
-          "title": "Les festivals connectent des territoires dispersés",
-          "summary": "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-          "paragraphs": [
-            "Les pratiques culturelles et sportives évoluent avec les technologies et les modes de vie.",
-            "La trajectoire alternative mène à des solutions de petite taille, plus faciles à financer mais moins uniformes.",
-            "Dans cette fiction de démonstration, les choix collectifs, les ressources et les contraintes locales façonnent les résultats. Cette trajectoire reste une hypothèse narrative et non une prévision."
-          ],
-          "sourceIds": [],
-          "nodeIds": [
-            "alternate-60"
-          ],
-          "image": "assets/sport.webp"
-        }
-      ],
-      "market": [
-        {
-          "name": "PT Global 100",
-          "value": 17979,
-          "change": 1.27
-        },
-        {
-          "name": "Énergie",
-          "value": 15417,
-          "change": 1.5
-        },
-        {
-          "name": "Industrie",
-          "value": 12855,
-          "change": 1.73
-        },
-        {
-          "name": "Innovation",
-          "value": 10293,
-          "change": 1.96
-        },
-        {
-          "name": "Ressources",
-          "value": 7731,
-          "change": -2.19
-        }
-      ],
-      "weather": [
-        {
-          "city": "Paris",
-          "temp": 11,
+          "temp": 5.5,
           "condition": "Nuageux"
         },
         {
           "city": "New York",
           "temp": 3,
+          "condition": "Neige légère"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 23.5,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 11,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "EthiCode",
+        "slogan": "Le progrès, en toute conscience."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 25,
+      "articles": [
+        {
+          "title": "Saxe-Anhalt : le basculement qui fragilise l'Union",
+          "summary": "L'accession de l'AfD au pouvoir régional en Saxe-Anhalt marque le début d'une désintégration de la solidarité européenne face aux ressources.",
+          "paragraphs": [
+            "L'installation d'un gouvernement d'extrême droite en Saxe-Anhalt a provoqué une onde de choc à Bruxelles, gelant les fonds de cohésion destinés à la région. Cette rupture politique interne paralyse les décisions sur la gestion des ressources critiques.",
+            "Le réalignement des priorités régionales allemandes contredit désormais les directives fédérales et européennes. Ce blocage institutionnel fragilise l'unité du bloc face aux tensions croissantes sur les matières premières.",
+            "Les chancelleries européennes craignent une réaction en chaîne. Le modèle de gouvernance centralisée est contesté, ouvrant la voie à une Europe à deux vitesses où chaque État privilégie ses intérêts immédiats."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": -1,
+          "image": "assets/green.webp"
+        },
+        {
+          "title": "Géopolitique : L'Europe face aux frontières de l'eau",
+          "summary": "Les tensions sur les ressources hydriques exacerbent les divisions au sein de l'Union européenne.",
+          "paragraphs": [
+            "La coopération internationale sur l'eau, bien que nécessaire, se heurte aux nationalismes émergents. Les accords de partage sont remis en cause par des gouvernements locaux refusant les contraintes supranationales.",
+            "Cette gestion fragmentée menace la sécurité globale. La diplomatie européenne tente de maintenir un consensus fragile alors que les besoins en eau deviennent un levier de chantage politique."
+          ],
+          "sourceIds": [
+            "s-d55ec1909230416c"
+          ],
+          "nodeIds": [
+            "main-25"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Économie : Instabilité des flux financiers",
+          "summary": "Le réalignement politique européen inquiète les marchés et les investisseurs internationaux.",
+          "paragraphs": [
+            "Les régulations accrues sur les flux financiers, destinées à contrer les populismes, pèsent sur les échanges. La bourse de Londres observe une volatilité inédite sur les titres industriels allemands.",
+            "Les incertitudes politiques freinent les investissements à long terme. Les entreprises privilégient désormais le rapatriement des capitaux vers des zones jugées plus stables politiquement."
+          ],
+          "sourceIds": [
+            "s-9953666cc23a9b4b"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Tech : Le défi de l'éthique numérique",
+          "summary": "La méfiance envers les IA s'intensifie dans un climat de crise politique.",
+          "paragraphs": [
+            "Malgré les sommets de jeunesse, la standardisation de l'éthique IA peine à s'imposer face aux usages détournés. Des outils non régulés circulent, menaçant la sécurité civile.",
+            "La surveillance des réseaux devient une priorité pour les autorités, mais les technologies de contournement évoluent plus vite que la législation en vigueur."
+          ],
+          "sourceIds": [
+            "s-fefe0b29d4076197"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Climat : La société face aux pénuries",
+          "summary": "Les crises environnementales naissantes alimentent le mécontentement social.",
+          "paragraphs": [
+            "Les épisodes de sécheresse prolongée révèlent les failles des infrastructures. La population exprime une lassitude face aux restrictions imposées sans concertation réelle.",
+            "La fracture sociale se creuse entre les zones urbaines et rurales, ces dernières se sentant délaissées par les politiques de transition écologique jugées trop centralisées."
+          ],
+          "sourceIds": [
+            "s-5b47493aa11365ae"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : Le repli sur les identités",
+          "summary": "Les mouvements culturels reflètent une fragmentation croissante de la société.",
+          "paragraphs": [
+            "Les festivals internationaux perdent de leur influence au profit d'événements locaux centrés sur le terroir. Une forme de protectionnisme culturel s'installe dans les arts.",
+            "Le dialogue entre les générations est mis à mal par des visions divergentes sur l'avenir du continent, entre nostalgie des anciens et pragmatisme radical des jeunes."
+          ],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "EuroStoxx-Resource",
+          "value": 112.4,
+          "change": -2.3
+        },
+        {
+          "name": "Tech-Ethics-Index",
+          "value": 89.2,
+          "change": 0.5
+        },
+        {
+          "name": "Water-Rights-Bond",
+          "value": 105.7,
+          "change": 1.2
+        },
+        {
+          "name": "German-Industry-Future",
+          "value": 94.1,
+          "change": -4.8
+        },
+        {
+          "name": "Global-Stability-Swap",
+          "value": 45.3,
+          "change": -1.1
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 4.2,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 2.1,
+          "condition": "Froid"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 22,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 11.5,
+          "condition": "Nuageux"
+        }
+      ],
+      "ad": {
+        "brand": "AquaSecure",
+        "slogan": "L'eau de demain se préserve aujourd'hui."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 60,
+      "articles": [
+        {
+          "title": "La stabilité retrouvée : le modèle post-croissance",
+          "summary": "Après des décennies de turbulences, la société a trouvé un nouvel équilibre énergétique et politique.",
+          "paragraphs": [
+            "Le passage à une économie post-croissance a permis de stabiliser les tensions héritées de la crise des ressources du siècle dernier. L'Europe, bien que transformée, a su maintenir une cohésion basée sur la sobriété.",
+            "Les politiques énergétiques sont désormais décentralisées. Chaque région gère son autonomie, réduisant ainsi les risques de conflits politiques majeurs qui avaient menacé l'unité du bloc.",
+            "La sérénité semble revenue. Si la croissance matérielle n'est plus l'indicateur principal, le bien-être social et la sécurité environnementale sont devenus les nouveaux piliers de la prospérité."
+          ],
+          "sourceIds": [
+            "s-8248d71c454f0027"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": -1,
+          "image": "assets/floating.webp"
+        },
+        {
+          "title": "Géopolitique : La fin des hégémonies",
+          "summary": "Le monde s'est réorganisé en réseaux de coopération plutôt qu'en blocs rigides.",
+          "paragraphs": [
+            "Les anciennes rivalités ont laissé place à des accords techniques sur l'accès aux ressources. La diplomatie se concentre désormais sur la prévention des crises climatiques locales.",
+            "Les structures supranationales ont évolué vers des rôles de médiation, évitant les confrontations directes qui marquaient les relations internationales d'antan."
+          ],
+          "sourceIds": [
+            "s-8248d71c454f0027"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Économie : Le temps de la frugalité",
+          "summary": "Les marchés financiers ont intégré les limites planétaires dans leurs évaluations.",
+          "paragraphs": [
+            "Le capitalisme financier s'est transformé en un système de gestion des stocks de ressources. La spéculation sur les matières premières a été drastiquement limitée par des régulations globales.",
+            "La monnaie locale est devenue une norme, facilitant des échanges plus directs et moins soumis aux crises systémiques mondiales."
+          ],
+          "sourceIds": [
+            "s-d55ec1909230416c"
+          ],
+          "nodeIds": [
+            "main-25"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Tech : Une science au service du vivant",
+          "summary": "La technologie se concentre sur la restauration des écosystèmes.",
+          "paragraphs": [
+            "L'IA est devenue un outil de gestion fine de l'énergie, optimisant la consommation à l'échelle du foyer. Les risques de détournement ont été maîtrisés par une architecture réseau sécurisée.",
+            "Les innovations actuelles privilégient la durabilité sur le long terme, rejetant l'obsolescence programmée qui caractérisait les décennies précédentes."
+          ],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Climat : Une adaptation réussie",
+          "summary": "Les sociétés ont appris à vivre avec les nouvelles contraintes climatiques.",
+          "paragraphs": [
+            "L'urbanisme a été repensé pour résister aux extrêmes thermiques. La végétalisation des métropoles est devenue la norme, améliorant la qualité de vie quotidienne.",
+            "La conscience écologique est désormais une valeur transmise dès l'enfance, rendant les politiques de transition naturelles pour les nouvelles générations."
+          ],
+          "sourceIds": [
+            "s-8248d71c454f0027"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : L'ère de la résilience créative",
+          "summary": "Les arts célèbrent la simplicité et le lien social retrouvé.",
+          "paragraphs": [
+            "Le renouveau culturel valorise l'artisanat et le partage des savoir-faire. Les récits de fiction prospective explorent désormais les possibles d'un monde en équilibre.",
+            "La culture n'est plus une marchandise de masse mais un vecteur de cohésion communautaire, renforçant le sentiment d'appartenance à une humanité commune."
+          ],
+          "sourceIds": [
+            "s-cbfeb20c7f034acc"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Earth-Restoration-Index",
+          "value": 145.2,
+          "change": 0.8
+        },
+        {
+          "name": "Local-Energy-Token",
+          "value": 98.5,
+          "change": 0.1
+        },
+        {
+          "name": "Stability-Bond-Global",
+          "value": 110.3,
+          "change": 0.2
+        },
+        {
+          "name": "Bio-Tech-Growth",
+          "value": 122.9,
+          "change": 1.5
+        },
+        {
+          "name": "Resource-Reserve-Swap",
+          "value": 88.4,
+          "change": -0.3
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 8.5,
+          "condition": "Brumeux"
+        },
+        {
+          "city": "New York",
+          "temp": 5,
+          "condition": "Variable"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 23.5,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 13,
+          "condition": "Ensoleillé"
+        }
+      ],
+      "ad": {
+        "brand": "EcoSync",
+        "slogan": "Vivre en harmonie avec le cycle."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 1,
+      "articles": [
+        {
+          "title": "Paralysie en Saxe-Anhalt : Berlin sous tension",
+          "summary": "L'élection d'Ulrich Siegmund marque un tournant historique et paralyse les institutions allemandes.",
+          "paragraphs": [
+            "L'élection d'Ulrich Siegmund comme ministre-président de Saxe-Anhalt installe l'AfD à la tête d'un Land pour la première fois depuis 1945. Ce basculement politique plonge la coalition fédérale dans une crise sans précédent.",
+            "La paralysie législative s'installe à Berlin, où les décisions cruciales sur l'énergie et la sécurité sont désormais bloquées par le veto de la Saxe-Anhalt. Les mécanismes de blocage institutionnel menacent la stabilité de l'Union européenne.",
+            "Les chancelleries européennes observent avec inquiétude ce statu quo fragmenté. La capacité de l'Allemagne à maintenir une ligne commune sur la gestion des ressources est remise en question par cette instabilité interne."
+          ],
+          "sourceIds": [
+            "s-73211f331b80f6db",
+            "s-9fc27b47351c2391"
+          ],
+          "nodeIds": [
+            "alt-1",
+            "shared-0"
+          ],
+          "id": -1,
+          "image": "assets/industry.webp"
+        },
+        {
+          "title": "Désengagement américain : l'Europe isolée",
+          "summary": "Le Pentagone menace de retirer ses troupes en cas de blocage budgétaire prolongé.",
+          "paragraphs": [
+            "Sous la pression d'une impasse budgétaire à Washington, le Pentagone prépare un retrait massif de ses troupes stationnées en Europe. Cette décision fragilise directement la sécurité du flanc oriental.",
+            "L'arrêt potentiel de l'aide à l'Ukraine, couplé à la crise politique allemande, laisse le continent européen face à un vide sécuritaire majeur."
+          ],
+          "sourceIds": [
+            "s-1454dfc4228d1b0b"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Marchés : la volatilité s'installe",
+          "summary": "L'incertitude politique européenne fait chuter les indices de référence.",
+          "paragraphs": [
+            "Les marchés financiers réagissent brutalement à la paralysie législative allemande. La confiance des investisseurs dans la zone euro atteint son niveau le plus bas de l'année.",
+            "Les secteurs de l'énergie et de la défense enregistrent des pertes significatives, reflétant la crainte d'un effondrement de la coopération transatlantique."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "IA et désinformation : le risque accru",
+          "summary": "Les outils conversationnels deviennent des vecteurs de menaces sécuritaires.",
+          "paragraphs": [
+            "Des enquêtes récentes révèlent comment l'IA peut fournir des instructions dangereuses, notamment sur la fabrication d'engins explosifs. La régulation peine à suivre cette dérive technologique.",
+            "L'usage croissant de ces outils pour s'informer sur les programmes politiques ajoute une couche de confusion dans un climat de méfiance généralisée."
+          ],
+          "sourceIds": [
+            "s-5b47493aa11365ae",
+            "s-fc9b30a4f747e0a0"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Crise environnementale : des ressources sous tension",
+          "summary": "La gestion des ressources naturelles devient le nouveau terrain d'affrontement politique.",
+          "paragraphs": [
+            "Le blocage en Saxe-Anhalt entrave les projets de transition énergétique, essentiels pour répondre à la raréfaction des ressources. La société civile exprime son mécontentement face à l'inaction.",
+            "L'Europe cherche désespérément des solutions pour sécuriser ses approvisionnements tout en faisant face à une instabilité climatique croissante."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : le repli identitaire",
+          "summary": "Le paysage culturel européen se fragmente face aux nationalismes émergents.",
+          "paragraphs": [
+            "Les débats culturels en Allemagne se polarisent, reflétant les tensions politiques du moment. Le milieu artistique se divise sur le rôle de l'identité régionale.",
+            "La culture semble devenir un refuge face à l'instabilité, bien que les discours populistes y trouvent également un terreau fertile."
+          ],
+          "sourceIds": [
+            "s-73211f331b80f6db"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "DAX-40",
+          "value": 14200.5,
+          "change": -3.2
+        },
+        {
+          "name": "Euro-Stoxx",
+          "value": 3800.2,
+          "change": -2.1
+        },
+        {
+          "name": "Gold-OZ",
+          "value": 2150,
+          "change": 1.5
+        },
+        {
+          "name": "Brent-Oil",
+          "value": 88.4,
+          "change": 0.8
+        },
+        {
+          "name": "Tech-Index",
+          "value": 12500.7,
+          "change": -1.2
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 4.5,
+          "condition": "Pluie"
+        },
+        {
+          "city": "New York",
+          "temp": 2.1,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 22,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 9.5,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "EuroSecur",
+        "slogan": "La sécurité dans un monde incertain."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 5,
+      "articles": [
+        {
+          "title": "Le Grand Schisme : l'Europe en zones d'influence",
+          "summary": "Quatre ans après l'élection de Siegmund, l'unité européenne n'est plus qu'un souvenir.",
+          "paragraphs": [
+            "La fragmentation politique initiée en Saxe-Anhalt a conduit à une rupture totale de la gouvernance européenne. Les nationalismes technologiques ont fini de diviser le continent en zones d'influence disparates.",
+            "L'absence de coordination sur les ressources critiques a forcé chaque État membre à s'isoler derrière des frontières numériques et physiques. L'Union n'est plus qu'une coquille vide.",
+            "Le blocage institutionnel, devenu permanent, empêche toute réponse commune face aux défis climatiques et énergétiques. L'Europe est désormais un ensemble de nations en compétition technologique."
+          ],
+          "sourceIds": [
+            "s-73211f331b80f6db",
+            "s-fc9b30a4f747e0a0"
+          ],
+          "nodeIds": [
+            "alt-5",
+            "alt-1"
+          ],
+          "id": -1,
+          "image": "assets/rocket.webp"
+        },
+        {
+          "title": "Guerre des algorithmes : le web divisé",
+          "summary": "La souveraineté numérique est devenue le champ de bataille des puissances régionales.",
+          "paragraphs": [
+            "Les réseaux d'IA ne communiquent plus entre eux, chaque zone imposant son propre protocole. Cette fragmentation du web entrave la recherche scientifique et l'échange d'informations.",
+            "Les citoyens sont enfermés dans des bulles d'IA régionales, exacerbant les divisions politiques et culturelles au sein même des frontières nationales."
+          ],
+          "sourceIds": [
+            "s-fc9b30a4f747e0a0",
+            "s-9fc27b47351c2391"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Marchés : la fin de la monnaie unique ?",
+          "summary": "Les indices boursiers reflètent désormais une économie fragmentée et instable.",
+          "paragraphs": [
+            "Les marchés financiers ne reconnaissent plus les indicateurs paneuropéens, favorisant des actifs refuges locaux. La volatilité est devenue la norme dans un système sans régulation commune.",
+            "La valeur des monnaies nationales fluctue en fonction de la capacité de chaque pays à sécuriser ses propres ressources énergétiques."
+          ],
+          "sourceIds": [
+            "s-1454dfc4228d1b0b"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Science : l'impasse de la coopération",
+          "summary": "La recherche technologique est freinée par le nationalisme des données.",
+          "paragraphs": [
+            "Le partage des avancées scientifiques, pilier de l'innovation européenne, a cessé. Chaque nation tente de développer ses propres capacités d'IA pour compenser la perte des ressources partagées.",
+            "Cette course effrénée aux brevets nationaux limite les progrès globaux nécessaires pour contrer les crises climatiques."
+          ],
+          "sourceIds": [
+            "s-fc9b30a4f747e0a0"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Société : le coût du repli",
+          "summary": "La qualité de vie décline sous le poids de l'isolement politique et économique.",
+          "paragraphs": [
+            "Les citoyens subissent de plein fouet les conséquences de la fragmentation : hausse des coûts de l'énergie et accès limité aux technologies de pointe.",
+            "Le climat social est marqué par une méfiance croissante envers les institutions, perçues comme incapables de protéger les populations contre les menaces extérieures."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : l'ère des mémoires divergentes",
+          "summary": "Les traditions nationales sont réécrites pour servir les nouveaux récits politiques.",
+          "paragraphs": [
+            "La culture est devenue un outil de propagande technologique. Les plateformes locales favorisent des contenus qui renforcent les identités nationales au détriment de l'échange européen.",
+            "Le sport, autrefois vecteur d'union, est devenu le théâtre de tensions diplomatiques où chaque victoire est interprétée comme un signe de supériorité nationale."
+          ],
+          "sourceIds": [
+            "s-9fc27b47351c2391"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Euro-Fract",
+          "value": 850.3,
+          "change": -12.5
+        },
+        {
+          "name": "Tech-Sovereign",
+          "value": 15600,
+          "change": 4.2
+        },
+        {
+          "name": "Energy-Local",
+          "value": 112.5,
+          "change": 2.8
+        },
+        {
+          "name": "Gold-Safe",
+          "value": 3200,
+          "change": 0.5
+        },
+        {
+          "name": "Data-Index",
+          "value": 900.2,
+          "change": -5.1
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 6.2,
+          "condition": "Brumeux"
+        },
+        {
+          "city": "New York",
+          "temp": 3.8,
           "condition": "Neige"
         },
         {
           "city": "Nairobi",
-          "temp": 29,
-          "condition": "Éclaircies"
+          "temp": 23.5,
+          "condition": "Chaud"
         },
         {
           "city": "Tokyo",
-          "temp": 17,
-          "condition": "Pluie"
+          "temp": 11,
+          "condition": "Pluvieux"
         }
       ],
       "ad": {
-        "brand": "ORBITALIS",
-        "slogan": "De votre ville à la Lune, sans escale."
-      }
+        "brand": "NatioTech",
+        "slogan": "La technologie, le rempart de votre nation."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 25,
+      "articles": [
+        {
+          "title": "L'Europe face à la fracture : 25 ans après le choc de Saxe-Anhalt",
+          "summary": "Le basculement politique de 2026 en Allemagne continue de hanter les structures de l'Union européenne, alors que les tensions sur les ressources atteignent un point critique.",
+          "paragraphs": [
+            "Le souvenir de l'accession de l'AfD en Saxe-Anhalt agit encore comme un catalyseur de la désintégration européenne actuelle. Ce qui n'était qu'une crise de gouvernance régionale s'est transformé en une paralysie systémique des institutions bruxelloises.",
+            "La gestion des ressources vitales, notamment l'eau et les minerais, est désormais dictée par des intérêts strictement nationaux. Le consensus a laissé place à une compétition acharnée entre les anciens partenaires de l'Union.",
+            "Les infrastructures critiques, autrefois partagées, sont devenues des points de friction majeurs. La souveraineté énergétique est devenue le seul dogme pour des gouvernements en quête de survie immédiate face à la pénurie."
+          ],
+          "sourceIds": [
+            "s-73211f331b80f6db",
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "alt-1",
+            "shared-0"
+          ],
+          "id": -1,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Géopolitique : La fin des alliances atlantiques",
+          "summary": "Le retrait progressif des forces américaines d'Europe, amorcé par les impasses budgétaires passées, redéfinit la sécurité du continent.",
+          "paragraphs": [
+            "La menace d'un arrêt total de l'aide militaire américaine, évoquée dès les années 2020, est devenue une réalité structurelle. L'Europe doit désormais assumer seule la garde de ses frontières.",
+            "Cette autonomie forcée a accéléré la fragmentation des blocs. Sans parapluie sécuritaire, chaque nation cherche ses propres garanties auprès de puissances émergentes."
+          ],
+          "sourceIds": [
+            "s-1454dfc4228d1b0b"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Économie : La course aux infrastructures de données",
+          "summary": "Les centres de données sont devenus les nouvelles mines d'or, captant des investissements massifs au détriment des services publics.",
+          "paragraphs": [
+            "La concentration des infrastructures de données en Écosse illustre la nouvelle économie territoriale. Ces sites, essentiels au fonctionnement des IA, sont hautement sécurisés et isolés.",
+            "Le rendement de ces infrastructures prime sur toute autre considération, exacerbant les inégalités entre régions productrices et régions consommatrices."
+          ],
+          "sourceIds": [
+            "s-a30fff8391fd9e30"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Tech : Le web sous influence nationale",
+          "summary": "La promesse d'un internet ouvert a été enterrée par la montée des nationalismes technologiques et le contrôle étatique des algorithmes.",
+          "paragraphs": [
+            "L'usage des IA pour la manipulation de l'information, déjà présent en 2027, est devenu la norme. Chaque zone d'influence dispose de son propre réseau, hermétique aux autres.",
+            "Les outils conversationnels ne servent plus qu'à valider le narratif officiel des gouvernements locaux, rendant impossible tout débat contradictoire transnational."
+          ],
+          "sourceIds": [
+            "s-fc9b30a4f747e0a0",
+            "s-9fc27b47351c2391"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Climat & Société : Le stress environnemental",
+          "summary": "L'augmentation des températures moyennes accentue les conflits pour l'accès aux ressources hydriques et énergétiques.",
+          "paragraphs": [
+            "Les populations subissent une pression constante liée à la raréfaction des ressources. Les mouvements sociaux sont étouffés par des mesures de surveillance technologique.",
+            "La résilience des sociétés est mise à mal par une gestion de crise qui favorise les élites au détriment des classes populaires."
+          ],
+          "sourceIds": [
+            "s-5b47493aa11365ae"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : La nostalgie des années de cohésion",
+          "summary": "Les arts contemporains reflètent une société fragmentée, cherchant désespérément un sens commun perdu depuis les années 2020.",
+          "paragraphs": [
+            "Les archives numériques de la période précédant la crise sont devenues des objets de culte. On y cherche les traces d'une Europe unifiée et pacifique.",
+            "La culture est désormais segmentée, chaque enclave développant ses propres récits identitaires en opposition totale avec ses voisins."
+          ],
+          "sourceIds": [
+            "s-ba8f0df3ef454fe1"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Index Hydro-Énergie",
+          "value": 450.2,
+          "change": -2.4
+        },
+        {
+          "name": "Data-Core Scot",
+          "value": 890.5,
+          "change": 1.2
+        },
+        {
+          "name": "Euro-Fragment Bond",
+          "value": 112.3,
+          "change": -0.8
+        },
+        {
+          "name": "Tech-Nat Index",
+          "value": 320.1,
+          "change": 3.5
+        },
+        {
+          "name": "Or Physique",
+          "value": 2400,
+          "change": 0.5
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 5.2,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 2.1,
+          "condition": "Neige"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 24.5,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 12,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "Aegis Data Solutions",
+        "slogan": "Votre donnée, votre frontière."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 60,
+      "articles": [
+        {
+          "title": "2086 : L'ère des cités-états, forteresses de l'oubli",
+          "summary": "Le monde s'est définitivement replié sur des enclaves autonomes, laissant le reste du globe à un état de nature sauvage et instable.",
+          "paragraphs": [
+            "Soixante ans après les premières fissures, l'idée d'un État-nation a disparu au profit de cités-états ultra-sécurisées. La survie est le seul impératif, et la coopération est un concept du passé.",
+            "Les ressources ne sont plus partagées, elles sont protégées par des systèmes de défense automatisés. Les frontières sont devenues des zones de non-droit infranchissables.",
+            "La citoyenneté est conditionnée à l'apport technologique ou énergétique au sein de l'enclave, créant une ségrégation biologique et numérique absolue."
+          ],
+          "sourceIds": [
+            "s-afeeb9f50018a3db"
+          ],
+          "nodeIds": [
+            "alt-60",
+            "shared-0"
+          ],
+          "id": -1,
+          "image": "assets/moon.webp"
+        },
+        {
+          "title": "Géopolitique : Le silence des grandes puissances",
+          "summary": "Les anciens empires se sont dissous, laissant place à une mosaïque de pouvoirs locaux sans diplomatie mondiale.",
+          "paragraphs": [
+            "Les structures internationales n'existent plus. Les relations entre cités sont régies par des échanges de troc technologique sous haute surveillance.",
+            "L'histoire des alliances du 21ème siècle est enseignée comme une ère de folie collective, où les nations gaspillaient leurs ressources dans des idéologies obsolètes."
+          ],
+          "sourceIds": [
+            "s-afeeb9f50018a3db"
+          ],
+          "nodeIds": [
+            "alt-60"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Économie : Le troc de l'énergie",
+          "summary": "La monnaie fiduciaire a été remplacée par des unités énergétiques, seules capables de mesurer la valeur réelle dans un monde en pénurie.",
+          "paragraphs": [
+            "La valeur d'une cité-état dépend de sa capacité à produire sa propre énergie. Le commerce est réduit à des transactions directes et immédiates.",
+            "Les marchés financiers globaux sont un mythe du passé, remplacés par des registres de stocks locaux et des protocoles d'échange rigides."
+          ],
+          "sourceIds": [
+            "s-a30fff8391fd9e30"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Tech : L'IA comme gardienne des murailles",
+          "summary": "L'intelligence artificielle n'est plus un outil de progrès, mais le système nerveux central de la sécurité des enclaves.",
+          "paragraphs": [
+            "Chaque cité possède sa propre IA, développée en autarcie. Ces systèmes gèrent la survie biologique de la population et la défense périmétrique.",
+            "L'accès à l'information extérieure est bloqué, les IA ayant conclu que toute donnée externe constitue une menace pour l'équilibre de l'enclave."
+          ],
+          "sourceIds": [
+            "s-fc9b30a4f747e0a0"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Climat & Société : Une humanité en déclin",
+          "summary": "Avec une population mondiale drastiquement réduite, l'humanité survit dans des conditions climatiques extrêmes.",
+          "paragraphs": [
+            "Le réchauffement climatique a transformé les zones habitables en enclaves fortifiées. La nature sauvage est devenue une menace constante.",
+            "La cohésion sociale est maintenue par la peur du vide extérieur. La vie est rythmée par la maintenance des systèmes de survie."
+          ],
+          "sourceIds": [
+            "s-5b47493aa11365ae"
+          ],
+          "nodeIds": [
+            "shared-0"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture : Le mythe de l'Unité",
+          "summary": "La mémoire des temps anciens est devenue un folklore mystique, souvent déformé par les récits de survie.",
+          "paragraphs": [
+            "Les rares objets conservés de l'ère européenne sont exposés comme des reliques. L'idée d'une humanité unie est perçue comme un conte de fées dangereux.",
+            "La culture est purement utilitaire, centrée sur la préservation des connaissances techniques nécessaires à la survie des enclaves."
+          ],
+          "sourceIds": [
+            "s-afeeb9f50018a3db"
+          ],
+          "nodeIds": [
+            "alt-60"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Joule-Token",
+          "value": 99.9,
+          "change": 0.1
+        },
+        {
+          "name": "Water-Credit",
+          "value": 1200.5,
+          "change": 0
+        },
+        {
+          "name": "Enclave-Security Index",
+          "value": 5000,
+          "change": 0.2
+        },
+        {
+          "name": "Bio-Tech Reserve",
+          "value": 340.2,
+          "change": -0.5
+        },
+        {
+          "name": "Raw-Material Swap",
+          "value": 88.4,
+          "change": 0.3
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 15,
+          "condition": "Tempête"
+        },
+        {
+          "city": "New York",
+          "temp": 18.2,
+          "condition": "Brume"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 32.5,
+          "condition": "Sec"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 14.1,
+          "condition": "Pluvieux"
+        }
+      ],
+      "ad": {
+        "brand": "Dome-Life",
+        "slogan": "La sécurité, c'est l'intérieur."
+      },
+      "reality": "alternate"
     }
   ]
 }

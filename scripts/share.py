@@ -25,5 +25,5 @@ for p in ROOT.glob('editions/*/edition.json'):
    size-=2
   y=160
   for l in lines[:7]:dr.text((28,y),l,font=f,fill='#171713');y+=size+8
-  dr.line((28,544,552,544),fill=accent,width=2);dr.text((28,565),'THE WORLD AHEAD  •  '+('RÉALITÉ B' if e['reality']=='alternate' else 'RÉALITÉ A'),font=font(18),fill=accent);im.save(dest/f"{e['reality']}-{e['horizon']}.jpg",quality=88,optimize=True)
+  dr.line((28,544,552,544),fill=accent,width=2);dr.text((28,565),'THE WORLD AHEAD  •  '+('AUTRE FUTUR (ET SI…)' if e['reality']=='alternate' else 'SCÉNARIO PRINCIPAL'),font=font(18),fill=accent);im.save(dest/f"{e['reality']}-{e['horizon']}.jpg",quality=88,optimize=True)
 print('Cartes sociales créées dans dist/editions/.../share/ (sans IA)')

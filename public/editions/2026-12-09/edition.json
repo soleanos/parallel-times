@@ -1,0 +1,1877 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-09",
+  "demo": false,
+  "sources": [
+    {
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T12:16:54.000Z",
+      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+      "publisher": "BBC — World",
+      "id": "s-6bccadd5bec8f95f"
+    },
+    {
+      "title": "Escroquerie aux cryptomonnaies : à Nancy, quatre hommes condamnés à des peines de trois à dix ans de prison",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/escroquerie-aux-cryptomonnaies-a-nancy-quatre-hommes-condamnes-a-des-peines-de-trois-a-dix-ans-de-prison_6819782_4408996.html",
+      "publishedAt": "2026-12-09T12:01:52.000Z",
+      "summary": "Ils ont été condamnés pour escroquerie aux faux placements en cryptomonnaies ou en diamants. Le préjudice total atteint 4 millions d’euros.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-1249a1376051e403"
+    },
+    {
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "publishedAt": "2026-12-09T12:00:04.000Z",
+      "summary": "And what do you need if you want to join in on the fun?",
+      "publisher": "Ars Technica",
+      "id": "s-4927036322840d9b"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "publishedAt": "2026-12-09T11:21:14.000Z",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
+      "publisher": "The Verge",
+      "id": "s-0258b8176010c1c1"
+    },
+    {
+      "title": "L&G confirms it will lose more than 300 staff",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T11:17:27.000Z",
+      "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+      "publisher": "BBC — Business",
+      "id": "s-4d072d73ae752ba4"
+    },
+    {
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T10:44:41.000Z",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "publisher": "BBC — Technology",
+      "id": "s-dbb67e0c2b1ee3e9"
+    },
+    {
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+      "publishedAt": "2026-12-09T04:22:14.000Z",
+      "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-7f744cb9ef18cf69"
+    },
+    {
+      "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+      "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T22:15:19.000Z",
+      "summary": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-84cddb4161993a0b"
+    },
+    {
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T11:01:36.000Z",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "publisher": "BBC — World",
+      "id": "s-9c48e4c91b4fcdf0"
+    },
+    {
+      "title": "Climat : un milliard de personnes ont connu leur mois de novembre le plus chaud jamais enregistré",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/09/climat-un-milliard-de-personnes-a-travers-le-monde-ont-connu-leur-mois-de-novembre-le-plus-chaud-jamais-enregistre_6819775_1652612.html",
+      "publishedAt": "2026-12-09T11:08:00.000Z",
+      "summary": "La moitié des personnes touchées vivent en Afrique mais d’autres zones, comme les Caraïbes et l’Amérique du Sud, sont concernées. Ces températures inhabituellement élevées sont notamment dues au phénomène El Niño, le plus intense jamais observé.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-301d8b22eca44872"
+    },
+    {
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "publishedAt": "2026-12-08T23:27:28.000Z",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "publisher": "Ars Technica",
+      "id": "s-ca0eafd2e08868a8"
+    },
+    {
+      "title": "Spotify is cutting 5 percent of its global workforce",
+      "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+      "publishedAt": "2026-12-09T09:03:19.000Z",
+      "summary": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norström and Gustav Söderström announced the layoffs in a blog post today, […]",
+      "publisher": "The Verge",
+      "id": "s-7c46197c88c04fae"
+    },
+    {
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T09:57:07.000Z",
+      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "publisher": "BBC — Business",
+      "id": "s-f2a11b9a957d6668"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T06:45:37.000Z",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "publisher": "BBC — Technology",
+      "id": "s-68361ac2a332c337"
+    },
+    {
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "publishedAt": "2026-12-09T03:53:33.000Z",
+      "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-86108dc0508ab8de"
+    },
+    {
+      "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+      "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T22:02:35.000Z",
+      "summary": "The musician was not home at the time of the blaze, according to his representatives.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-5d84f65110d54d42"
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T10:33:42.000Z",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "publisher": "BBC — World",
+      "id": "s-168b07007d8d5ae1"
+    },
+    {
+      "title": "« Grogneur », l’ours qui cogne sur les candidats à la présidentielle sauf sur David Lisnard",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/09/grogneur-l-ours-qui-cogne-sur-les-candidats-a-la-presidentielle-sauf-sur-david-lisnard_6819770_4500055.html",
+      "publishedAt": "2026-12-09T10:00:19.000Z",
+      "summary": "« Elle ou il s’est fait remarquer. » Coup de projecteur sur une femme, un homme, ou un personnage fictif, qui a marqué l’actualité. Cette semaine, la peluche devenue virale en interpellant les candidats à l’élection présidentielle et en prônant des idées ultralibérales.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-e6d2e712443a9858"
+    },
+    {
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "publishedAt": "2026-12-08T23:09:00.000Z",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "publisher": "Ars Technica",
+      "id": "s-176f8f92eb0bc63c"
+    },
+    {
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "publishedAt": "2026-12-08T22:37:20.000Z",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+      "publisher": "The Verge",
+      "id": "s-4f9b28b0b20d9953"
+    },
+    {
+      "title": "Living wage campaign sets higher rate for 2027",
+      "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T07:55:27.000Z",
+      "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+      "publisher": "BBC — Business",
+      "id": "s-0fd4af9e1bc2c4e4"
+    },
+    {
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T06:25:30.000Z",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "publisher": "BBC — Technology",
+      "id": "s-6f1bfabc393813c0"
+    },
+    {
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "publishedAt": "2026-12-09T02:50:20.000Z",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
+      "publisher": "ScienceDaily — Top Science",
+      "id": "s-64de3adae31dbddd"
+    },
+    {
+      "title": "TRNSMT organisers axe Scotland's biggest music festival",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T17:51:37.000Z",
+      "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+      "publisher": "BBC — Entertainment & Arts",
+      "id": "s-fe1ad808d53c66e6"
+    },
+    {
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T10:23:58.000Z",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+      "publisher": "BBC — World",
+      "id": "s-a753af5c5c67479d"
+    },
+    {
+      "title": "Jean-Baptiste Perrier, juriste : « Avant la mise en place de la justice transactionnelle en 2016, aucune multinationale n’avait été condamnée pour corruption »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/09/jean-baptiste-perrier-juriste-avant-la-mise-en-place-de-la-justice-transactionnelle-en-2016-aucune-multinationale-n-avait-ete-condamnee-pour-corruption_6819768_3224.html",
+      "publishedAt": "2026-12-09T10:00:05.000Z",
+      "summary": "A l’occasion des 10 ans de la convention judiciaire d’intérêt public instaurée par la loi Sapin 2, l’universitaire revient, dans un entretien au « Monde », sur cette procédure qui permet aux entreprises mises en cause pour des faits de corruption ou de fraude fiscale de négocier avec le parquet.",
+      "publisher": "Le Monde — À la une",
+      "id": "s-5b1d4a0a5db81e30"
+    },
+    {
+      "title": "US government loosens block on wind power approvals",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "publishedAt": "2026-12-08T20:14:43.000Z",
+      "summary": "The recent infrastructure law may be driving the approvals.",
+      "publisher": "Ars Technica",
+      "id": "s-ac9b80c0b2281798"
+    },
+    {
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "publishedAt": "2026-12-08T21:31:54.000Z",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+      "publisher": "The Verge",
+      "id": "s-d46ccd141a93c5b7"
+    }
+  ],
+  "graph": {
+    "initial": {
+      "energy": 38.5,
+      "temp": 1.4,
+      "pop": 8.25,
+      "tension": 55
+    },
+    "divergence": "Et si la crise des cyberattaques sur les infrastructures critiques forçait une déconnexion partielle du commerce mondial ?",
+    "nodes": [
+      {
+        "id": "shared-01",
+        "horizon": 0,
+        "reality": "shared",
+        "label": "Accélération de la bureaucratie par IA à New York",
+        "detail": "La ville déploie 500 agents algorithmiques pour automatiser les permis et la gestion réglementaire. Cette transition vise à réduire les coûts opérationnels face aux tensions budgétaires.",
+        "sourceIds": [
+          "s-0258b8176010c1c1"
+        ],
+        "delta": {
+          "energy": 0,
+          "temp": 0,
+          "pop": 0,
+          "tension": 0
+        }
+      },
+      {
+        "id": "shared-02",
+        "horizon": 0,
+        "reality": "shared",
+        "label": "Déstabilisation énergétique et commerciale",
+        "detail": "L'attaque sur Riyad et les cyberattaques en Australie paralysent les chaînes de valeur. Les marchés réagissent par une volatilité accrue des cours des matières premières.",
+        "sourceIds": [
+          "s-168b07007d8d5ae1",
+          "s-dbb67e0c2b1ee3e9"
+        ],
+        "delta": {
+          "energy": 0,
+          "temp": 0,
+          "pop": 0,
+          "tension": 0
+        }
+      },
+      {
+        "id": "main-1",
+        "horizon": 1,
+        "reality": "main",
+        "label": "Standardisation mondiale de la cybersécurité",
+        "detail": "Les États adoptent des protocoles de défense numérique communs pour sécuriser les flux logistiques. Cela stabilise les marchés mais accroît le contrôle étatique sur le web.",
+        "sourceIds": [
+          "s-6f1bfabc393813c0"
+        ],
+        "delta": {
+          "energy": 2,
+          "temp": 0.1,
+          "pop": 0,
+          "tension": 5
+        }
+      },
+      {
+        "id": "main-5",
+        "horizon": 5,
+        "reality": "main",
+        "label": "Économie de plateforme ultra-automatisée",
+        "detail": "Le modèle de New York est exporté, réduisant les effectifs administratifs mondiaux de 15%. La productivité augmente, compensant les pertes d'emplois technologiques de 2026.",
+        "sourceIds": [
+          "s-0258b8176010c1c1",
+          "s-4d072d73ae752ba4"
+        ],
+        "delta": {
+          "energy": 5,
+          "temp": 0.2,
+          "pop": 0.1,
+          "tension": -5
+        }
+      },
+      {
+        "id": "main-25",
+        "horizon": 25,
+        "reality": "main",
+        "label": "Transition énergétique pilotée par IA",
+        "detail": "L'IA optimise les réseaux électriques mondiaux, permettant d'absorber les chocs climatiques. La dépendance au pétrole diminue drastiquement grâce à l'efficacité énergétique.",
+        "sourceIds": [
+          "s-301d8b22eca44872"
+        ],
+        "delta": {
+          "energy": -15,
+          "temp": 0.3,
+          "pop": 0.3,
+          "tension": -10
+        }
+      },
+      {
+        "id": "main-60",
+        "horizon": 60,
+        "reality": "main",
+        "label": "Stabilisation climatique et technologique",
+        "detail": "La gestion automatisée des ressources a permis d'atteindre un équilibre soutenable. La population mondiale se stabilise grâce à l'amélioration du niveau de vie global.",
+        "sourceIds": [
+          "s-301d8b22eca44872"
+        ],
+        "delta": {
+          "energy": -10,
+          "temp": 0.1,
+          "pop": -0.2,
+          "tension": -5
+        }
+      },
+      {
+        "id": "alt-1",
+        "horizon": 1,
+        "reality": "alternate",
+        "label": "Fragmentation du cyberespace",
+        "detail": "Les nations se replient sur des intranets souverains pour éviter les cyberattaques. Le commerce international ralentit, accentuant les licenciements dans les services numériques.",
+        "sourceIds": [
+          "s-dbb67e0c2b1ee3e9",
+          "s-7c46197c88c04fae"
+        ],
+        "delta": {
+          "energy": 5,
+          "temp": 0,
+          "pop": 0,
+          "tension": 15
+        }
+      },
+      {
+        "id": "alt-5",
+        "horizon": 5,
+        "reality": "alternate",
+        "label": "Protectionnisme technologique accru",
+        "detail": "La fin des disques physiques et le contrôle des données créent des silos culturels. Les entreprises peinent à opérer au-delà de leurs frontières régionales.",
+        "sourceIds": [
+          "s-d46ccd141a93c5b7"
+        ],
+        "delta": {
+          "energy": 8,
+          "temp": 0.1,
+          "pop": 0,
+          "tension": 10
+        }
+      },
+      {
+        "id": "alt-25",
+        "horizon": 25,
+        "reality": "alternate",
+        "label": "Stagnation économique régionale",
+        "detail": "L'absence de coopération technologique empêche les solutions climatiques globales. La hausse des températures fragilise les infrastructures locales non entretenues.",
+        "sourceIds": [
+          "s-301d8b22eca44872"
+        ],
+        "delta": {
+          "energy": 10,
+          "temp": 0.8,
+          "pop": -0.5,
+          "tension": 15
+        }
+      },
+      {
+        "id": "alt-60",
+        "horizon": 60,
+        "reality": "alternate",
+        "label": "Crise des ressources et déclin démographique",
+        "detail": "Le manque de coordination internationale face aux chocs climatiques entraîne des migrations forcées. La tension politique atteint des sommets inédits.",
+        "sourceIds": [
+          "s-168b07007d8d5ae1"
+        ],
+        "delta": {
+          "energy": 15,
+          "temp": 1.2,
+          "pop": -1.5,
+          "tension": 5
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "shared-01",
+        "target": "main-5",
+        "type": "ENABLES"
+      },
+      {
+        "source": "shared-02",
+        "target": "main-1",
+        "type": "CAUSES"
+      },
+      {
+        "source": "shared-02",
+        "target": "alt-1",
+        "type": "CAUSES"
+      },
+      {
+        "source": "main-1",
+        "target": "main-5",
+        "type": "INFLUENCES"
+      },
+      {
+        "source": "main-5",
+        "target": "main-25",
+        "type": "ENABLES"
+      },
+      {
+        "source": "main-25",
+        "target": "main-60",
+        "type": "INFLUENCES"
+      },
+      {
+        "source": "alt-1",
+        "target": "alt-5",
+        "type": "CAUSES"
+      },
+      {
+        "source": "alt-5",
+        "target": "alt-25",
+        "type": "CAUSES"
+      },
+      {
+        "source": "alt-25",
+        "target": "alt-60",
+        "type": "INFLUENCES"
+      }
+    ]
+  },
+  "editions": [
+    {
+      "horizon": 0,
+      "reality": "main",
+      "articles": [
+        {
+          "title": "L'IA au cœur de la réforme administrative à New York",
+          "summary": "La gouverneure de New York a annoncé la mise en œuvre de plus de 500 réformes réglementaires assistées par l'intelligence artificielle pour réduire la bureaucratie.",
+          "paragraphs": [
+            "La gouverneure Kathy Hochul a dévoilé cette semaine un vaste programme de modernisation des agences d'État. En s'appuyant sur des outils d'intelligence artificielle, l'administration new-yorkaise entend simplifier ses processus internes et éliminer les lourdeurs administratives qui entravent l'efficacité des services publics.",
+            "Ce déploiement marque une étape significative dans l'intégration de l'IA au sein de la gouvernance locale. D'autres ajustements réglementaires sont déjà prévus pour les mois à venir, témoignant d'une volonté politique de transformer durablement le fonctionnement des institutions par le numérique."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": -1,
+          "image": "assets/wind.webp"
+        },
+        {
+          "title": "Tensions géopolitiques : une attaque Houthie frappe Riyad",
+          "summary": "Un projectile tiré par les rebelles Houthis a touché un gratte-ciel à Riyad, faisant au moins 13 blessés selon les autorités saoudiennes.",
+          "paragraphs": [
+            "L'attaque, survenue mardi soir, a visé la tour Kingdom, un symbole économique majeur de la capitale saoudienne. Les rebelles Houthis, soutenus par l'Iran, avaient préalablement averti de leur intention de cibler cette infrastructure stratégique.",
+            "Les autorités saoudiennes ont confirmé le bilan humain, soulignant la vulnérabilité persistante des centres urbains face aux projectiles. Cet événement ravive les craintes d'une escalade sécuritaire dans la région, alors que les tensions diplomatiques restent à un niveau critique."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Vague de licenciements dans le secteur technologique et financier",
+          "summary": "Les entreprises Spotify et Legal & General annoncent des réductions d'effectifs significatives, reflétant une tendance à la restructuration économique.",
+          "paragraphs": [
+            "Le géant du streaming Spotify a confirmé la suppression de 5 % de ses effectifs mondiaux, soit environ 400 postes, avec la possibilité de coupes supplémentaires l'année prochaine. Parallèlement, le groupe financier L&G a officialisé le départ de plus de 300 collaborateurs, s'inscrivant dans un plan de restructuration entamé en septembre.",
+            "Ces annonces successives illustrent les difficultés rencontrées par les grandes entreprises pour maintenir leur rentabilité dans un contexte économique incertain. Les plans sociaux en cours soulignent une volonté de rationalisation des coûts opérationnels face à une croissance ralentie."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4",
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Cyberattaques : les infrastructures critiques sous pression",
+          "summary": "L'Australie fait face à une paralysie de ses services de vente en ligne après une cyberattaque majeure, tandis que le Royaume-Uni renforce son arsenal législatif.",
+          "paragraphs": [
+            "Le plus grand supermarché d'Australie, Woolworths, subit toujours les conséquences d'une attaque criminelle ayant mis hors service ses systèmes de vente en ligne. Aucune date de retour à la normale n'a été communiquée, illustrant la fragilité des chaînes d'approvisionnement face aux menaces numériques.",
+            "Face à cette recrudescence, le gouvernement britannique prépare un plan d'action cyber incluant des mesures restrictives contre les suspects de cybercriminalité. Ces nouvelles dispositions visent à limiter l'accès en ligne des individus identifiés comme des menaces pour la sécurité des infrastructures."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9",
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Novembre 2026 : un record de chaleur historique",
+          "summary": "Un milliard de personnes ont subi le mois de novembre le plus chaud jamais enregistré, sous l'influence du phénomène El Niño.",
+          "paragraphs": [
+            "Les données climatiques confirment une anomalie thermique majeure touchant particulièrement l'Afrique, les Caraïbes et l'Amérique du Sud. Ce pic de température est attribué à l'intensité exceptionnelle du phénomène El Niño, qui perturbe les cycles météorologiques mondiaux.",
+            "Cette situation souligne l'accélération des dérèglements climatiques, impactant directement les populations les plus vulnérables. La persistance de ces températures inhabituellement élevées pose des défis croissants en matière de santé publique et de gestion des ressources naturelles."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Fin de l'ère des disques physiques pour la PlayStation 5",
+          "summary": "Sony confirme l'arrêt de la production de disques physiques pour les nouveaux jeux PS5 à partir de 2028.",
+          "paragraphs": [
+            "La transition vers le tout-numérique se précise pour l'industrie du jeu vidéo. Sony a informé les éditeurs que les commandes de disques pour les nouveaux titres devront être soumises avant décembre 2027, marquant la fin progressive du support physique pour sa console phare.",
+            "Cette décision stratégique reflète l'évolution des habitudes de consommation des joueurs, désormais largement tournés vers les plateformes de téléchargement et le cloud gaming. Ce changement marque un tournant historique pour le marché du jeu vidéo, qui délaisse définitivement le format disque."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "shared-01",
+            "shared-02"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Non disponible 1",
+          "value": 0,
+          "change": 0
+        },
+        {
+          "name": "Non disponible 2",
+          "value": 0,
+          "change": 0
+        },
+        {
+          "name": "Non disponible 3",
+          "value": 0,
+          "change": 0
+        },
+        {
+          "name": "Non disponible 4",
+          "value": 0,
+          "change": 0
+        },
+        {
+          "name": "Non disponible 5",
+          "value": 0,
+          "change": 0
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 0,
+          "condition": "Non disponible"
+        },
+        {
+          "city": "New York",
+          "temp": 0,
+          "condition": "Non disponible"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 0,
+          "condition": "Non disponible"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 0,
+          "condition": "Non disponible"
+        }
+      ],
+      "ad": {
+        "brand": "PARALLEL TIMES",
+        "slogan": "Explorez les futurs possibles."
+      }
+    },
+    {
+      "horizon": 1,
+      "articles": [
+        {
+          "title": "Le Web sous tutelle : le protocole de sécurité redessine le commerce",
+          "summary": "Face à la vulnérabilité des infrastructures critiques, les nations imposent une standardisation numérique stricte, transformant internet en un espace régulé et sécurisé.",
+          "paragraphs": [
+            "L'année écoulée a marqué la fin de l'insouciance numérique. Après les paralysies logistiques majeures en Australie, les gouvernements ont instauré des protocoles de défense communs, imposant aux entreprises un filtrage strict de leurs flux de données transfrontaliers.",
+            "Cette standardisation mondiale, bien que nécessaire pour stabiliser les chaînes d'approvisionnement, restreint désormais l'accès aux plateformes internationales. Les entreprises doivent prouver leur conformité aux normes étatiques pour opérer, créant des corridors numériques fermés et surveillés.",
+            "Pour le citoyen, cela se traduit par une navigation plus lente et une authentification renforcée. Si la stabilité des marchés semble revenue, le prix à payer est une fragmentation visible de l'espace informationnel mondial, désormais segmenté par juridictions nationales."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": -1,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Riyad réorganise sa défense après les frappes",
+          "summary": "La capitale saoudienne renforce ses systèmes de détection aérienne et numérique suite aux incidents de l'an dernier.",
+          "paragraphs": [
+            "Le traumatisme des frappes sur les gratte-ciel de Riyad a conduit à une refonte totale de la stratégie de sécurité régionale. Les investissements se concentrent désormais sur l'interopérabilité des systèmes de défense, liant surveillance physique et cybersurveillance.",
+            "Cette militarisation accrue du territoire modifie le paysage urbain. Les zones d'affaires sont devenues des forteresses numériques, où chaque accès est scruté pour prévenir toute intrusion coordonnée contre les infrastructures énergétiques."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le secteur technologique en cure d'austérité",
+          "summary": "Après les licenciements massifs, les entreprises revoient leurs effectifs à la baisse pour optimiser leurs marges.",
+          "paragraphs": [
+            "Les géants du streaming et de la finance, à l'instar de Spotify, poursuivent leur réduction de voilure. La fin de la croissance à tout prix force ces firmes à rationaliser leurs opérations, mettant fin à l'ère des embauches démesurées.",
+            "Cette contraction impacte directement les marchés de l'emploi dans les métropoles. Les profils administratifs et techniques sont les plus exposés, poussant les travailleurs vers une reconversion imposée par la restructuration profonde du secteur."
+          ],
+          "sourceIds": [
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Cyber-sécurité : la nouvelle frontière des États",
+          "summary": "La lutte contre la cybercriminalité devient la priorité législative absolue, avec des mesures restrictives inédites.",
+          "paragraphs": [
+            "Le Royaume-Uni a ouvert la voie avec son plan d'action contre la cybercriminalité. Désormais, les suspects identifiés font face à des restrictions d'accès immédiates, une mesure qui soulève des débats sur la protection des libertés individuelles.",
+            "Ces politiques, désormais imitées par d'autres nations, transforment la gestion des risques numériques en une affaire de souveraineté nationale, où la frontière entre sécurité publique et contrôle privé devient poreuse."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Une adaptation forcée des villes",
+          "summary": "Le record de chaleur de novembre 2026 a déclenché une vague de rénovations urbaines sans précédent.",
+          "paragraphs": [
+            "Les données climatiques de l'année passée ont agi comme un électrochoc. Partout dans le monde, les municipalités investissent dans le rafraîchissement urbain, abandonnant les plans d'urbanisme classiques pour des structures plus résistantes aux records thermiques.",
+            "La vie quotidienne s'adapte : les horaires de bureau se décalent pour éviter les heures de pointe de chaleur, tandis que les systèmes de climatisation collectifs deviennent la norme dans les zones densément peuplées."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "La fin du format physique pour le jeu vidéo",
+          "summary": "Le marché du divertissement bascule définitivement vers le tout-numérique, malgré les résistances des collectionneurs.",
+          "paragraphs": [
+            "Le passage au dématérialisé est devenu irréversible. Les éditeurs ne produisent plus de disques pour les consoles de nouvelle génération, privilégiant une distribution par téléchargement direct et serveurs distants.",
+            "Cette transition simplifie la logistique mais place le consommateur sous la dépendance totale des plateformes, qui peuvent désormais retirer ou modifier les titres à distance sans préavis."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "TechIndex",
+          "value": 12450.2,
+          "change": -2.4
+        },
+        {
+          "name": "GlobalEnergy",
+          "value": 89.3,
+          "change": 1.1
+        },
+        {
+          "name": "CyberDefense",
+          "value": 340.5,
+          "change": 4.5
+        },
+        {
+          "name": "LogisticsNet",
+          "value": 112.8,
+          "change": -0.8
+        },
+        {
+          "name": "GoldSafe",
+          "value": 2150,
+          "change": 0.3
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 6,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 8,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 24,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 12,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "SecureConnect",
+        "slogan": "Votre accès au monde, enfin sous contrôle."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 5,
+      "articles": [
+        {
+          "title": "New York, 2031 : l'administration sous pilotage automatique",
+          "summary": "La révolution algorithmique de la ville a réduit les effectifs administratifs de 15 %, redéfinissant la gestion publique.",
+          "paragraphs": [
+            "Cinq ans après le déploiement des 500 agents algorithmiques, New York est devenue le laboratoire mondial d'une administration automatisée. Les permis, les régulations et les budgets sont désormais gérés par des systèmes d'IA, supprimant les goulots d'étranglement bureaucratiques.",
+            "Si cette transition a permis de stabiliser les finances municipales, elle a radicalement transformé le marché du travail local. Les postes administratifs traditionnels ont disparu, remplacés par une petite élite de superviseurs système chargés de maintenir les flux.",
+            "Le modèle new-yorkais s'exporte désormais dans les capitales mondiales, marquant une nouvelle phase de l'économie globale où la productivité administrative compense les pertes d'emplois technologiques de la décennie précédente."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "main-5",
+            "shared-01"
+          ],
+          "id": -1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "La diplomatie des câbles : le monde en îlots",
+          "summary": "Les tensions géopolitiques ont figé les échanges numériques, créant des zones de souveraineté technologique isolées.",
+          "paragraphs": [
+            "Le rêve d'un internet global a laissé place à une mosaïque de réseaux interconnectés par des passerelles strictement surveillées. Les nations privilégient désormais l'autarcie numérique pour protéger leurs infrastructures critiques des intrusions étrangères.",
+            "Cette nouvelle donne géopolitique a rendu obsolètes les anciens traités de libre-échange numérique. Désormais, chaque flux de données est un acte diplomatique qui nécessite une validation préalable des protocoles de sécurité nationaux."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "main-1",
+            "main-5"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "L'industrie financière face à la fin des intermédiaires",
+          "summary": "L'automatisation poussée à l'extrême redéfinit les structures de coût dans le secteur financier.",
+          "paragraphs": [
+            "Les licenciements massifs observés il y a cinq ans n'étaient que le début d'une restructuration profonde. Les banques et fonds d'investissement ont externalisé la majorité de leurs tâches d'analyse à des systèmes d'IA, réduisant drastiquement les effectifs humains.",
+            "Le résultat est une volatilité plus faible, mais une concentration accrue du pouvoir entre les mains des propriétaires des algorithmes. La finance de 2031 est plus efficace, plus rapide, mais moins accessible aux nouveaux acteurs."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "La surveillance des infrastructures : le nouveau standard",
+          "summary": "La cybersécurité n'est plus un service, mais une infrastructure vitale intégrée à chaque objet connecté.",
+          "paragraphs": [
+            "Les leçons des cyberattaques de 2026 sont gravées dans le matériel. Chaque appareil, du grille-pain au transformateur électrique, intègre désormais une puce de défense certifiée par l'État, rendant les cyberattaques massives techniquement complexes.",
+            "Cette sécurité totale a un prix : une dépendance accrue envers les fournisseurs de puces et une surveillance constante des usages, intégrée directement dans le fonctionnement de base des réseaux nationaux."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Les nouvelles solidarités locales",
+          "summary": "Face à l'automatisation et au contrôle numérique, les citoyens privilégient les liens de proximité.",
+          "paragraphs": [
+            "La vie en 2031 s'est recentrée sur l'échelle locale. Avec une part croissante de la population travaillant dans des cadres automatisés, le besoin de sociabilité réelle en dehors du travail a redynamisé les quartiers et les initiatives citoyennes.",
+            "Le climat, toujours instable, a renforcé cette tendance. Les communautés s'organisent autour de micro-réseaux énergétiques et d'espaces de vie partagés, créant une forme de résilience sociale face aux incertitudes mondiales."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Le renouveau du spectacle vivant",
+          "summary": "Le tout-numérique ayant atteint ses limites, le public redécouvre le plaisir de l'expérience physique.",
+          "paragraphs": [
+            "Après des années de divertissement dématérialisé, la culture subit un retour de balancier. Les salles de concert, les théâtres et les galeries connaissent un regain d'intérêt massif, le public cherchant une authenticité que les flux numériques ne peuvent offrir.",
+            "Ce phénomène s'étend aux jeux : les tournois en présentiel et les événements communautaires deviennent les nouveaux vecteurs de la culture populaire, valorisant le contact humain au-delà de l'écran."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "AI-AdminIndex",
+          "value": 15600.5,
+          "change": 0.8
+        },
+        {
+          "name": "LocalEnergy",
+          "value": 95.2,
+          "change": 0.2
+        },
+        {
+          "name": "CyberShield",
+          "value": 480,
+          "change": 1.5
+        },
+        {
+          "name": "CommunityTech",
+          "value": 135.4,
+          "change": 0.9
+        },
+        {
+          "name": "HumanService",
+          "value": 2200,
+          "change": 1.2
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 7.5,
+          "condition": "Couvert"
+        },
+        {
+          "city": "New York",
+          "temp": 9,
+          "condition": "Pluie fine"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 25,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 13,
+          "condition": "Vent"
+        }
+      ],
+      "ad": {
+        "brand": "PureLife Local",
+        "slogan": "Déconnectez de l'algorithme, reconnectez avec vos voisins."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 25,
+      "articles": [
+        {
+          "title": "La fin du tout-connecté : le prix de la stabilité numérique",
+          "summary": "Vingt-cinq ans après les cyber-attaques massives, le monde a opté pour une fragmentation sécurisée des infrastructures critiques.",
+          "paragraphs": [
+            "L'ère de l'interconnexion globale sans entraves a cédé la place à une architecture en silos étanches. Depuis la grande crise de 2030, les infrastructures énergétiques et logistiques fonctionnent sur des réseaux locaux isolés, protégés par des protocoles de défense numérique standardisés qui limitent drastiquement les accès extérieurs.",
+            "Si cette stratégie a permis de restaurer la confiance des marchés, elle a profondément altéré le quotidien. La fluidité des échanges mondiaux a laissé place à une bureaucratie algorithmique rigide, où chaque transaction internationale est validée par des agents IA agissant comme des douanes numériques.",
+            "Cette transition, bien qu'onéreuse, a stabilisé les prix de l'énergie. Les réseaux intelligents, optimisés par une IA centralisée, absorbent désormais les chocs climatiques avec une efficacité que les infrastructures obsolètes des années 2020 ne pouvaient imaginer."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0",
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "main-25",
+            "main-1"
+          ],
+          "id": -1,
+          "image": "assets/green.webp"
+        },
+        {
+          "title": "Riyad et la nouvelle diplomatie du silence",
+          "summary": "Le traumatisme des attaques de 2026 a durablement transformé la sécurité urbaine dans les capitales du Golfe.",
+          "paragraphs": [
+            "Vingt-cinq ans après l'attaque ayant frappé le cœur de Riyad, la ville est devenue une forteresse technologique. La surveillance prédictive et la sécurisation des espaces publics font désormais partie intégrante du paysage urbain, effaçant les traces des tensions géopolitiques passées.",
+            "La diplomatie régionale ne repose plus sur l'ouverture des flux, mais sur des accords de non-agression numérique. Les infrastructures critiques sont désormais protégées par des systèmes redondants, rendant les frappes asymétriques beaucoup moins efficaces qu'à l'aube du siècle."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le New York administratif : l'IA comme seul guichet",
+          "summary": "La ville a réussi le pari de l'automatisation totale de ses services municipaux, réduisant ses coûts de gestion.",
+          "paragraphs": [
+            "Le modèle new-yorkais, autrefois controversé avec ses 500 agents algorithmiques, est devenu la norme mondiale. La gestion des permis et de l'urbanisme est aujourd'hui entièrement pilotée par IA, éliminant les lenteurs bureaucratiques qui plombaient les budgets municipaux en 2026.",
+            "Cette mutation a libéré des ressources colossales, permettant à la métropole de réinvestir dans ses infrastructures physiques adaptées au climat. La productivité administrative a bondi, compensant largement les pertes d'emplois tertiaires observées au début des années 2030."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "main-5",
+            "shared-01"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "La mutation silencieuse du marché du travail",
+          "summary": "Les licenciements technologiques des années 2020 n'étaient que le prélude à une restructuration profonde des compétences.",
+          "paragraphs": [
+            "Le secteur technologique, qui avait licencié massivement au milieu de la décennie 2020 pour ajuster ses effectifs, a fini par stabiliser un nouveau modèle d'emploi. L'automatisation n'a pas supprimé le travail, elle a déplacé le besoin vers la maintenance des systèmes IA.",
+            "Les entreprises comme celles du secteur financier ont réduit leurs effectifs humains de 15% en moyenne, mais les nouveaux métiers liés à la cybersécurité et à l'éthique des algorithmes ont permis d'absorber une partie de la main-d'œuvre qualifiée."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4",
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Vivre avec deux degrés de plus",
+          "summary": "L'adaptation climatique est devenue le moteur principal de l'innovation technologique et architecturale.",
+          "paragraphs": [
+            "Après avoir connu les records de chaleur de 2026, les populations mondiales ont appris à vivre dans un climat stabilisé à +2°C. L'architecture bioclimatique, couplée à une gestion énergétique ultra-optimisée, est devenue la norme dans toutes les grandes métropoles mondiales.",
+            "La gestion de l'eau et des ressources est désormais une priorité politique absolue. Les crises de 2026 ont servi de catalyseur pour une prise de conscience durable, forçant une restructuration des filières agricoles et industrielles."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "main-25"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "L'héritage immatériel : la fin du support physique",
+          "summary": "Le déclin des disques amorcé avec la PlayStation 5 s'est généralisé à toute l'industrie culturelle.",
+          "paragraphs": [
+            "Le passage au tout-dématérialisé, initié par le secteur du jeu vidéo il y a deux décennies, est aujourd'hui total. La culture est devenue un flux constant, accessible instantanément, mais dépendant entièrement de la stabilité des réseaux locaux.",
+            "Les archives physiques sont devenues des objets de collection rares. La consommation culturelle actuelle se concentre sur des expériences personnalisées par l'IA, transformant le rapport au divertissement de masse."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "CyberSec Global",
+          "value": 145.2,
+          "change": 2.1
+        },
+        {
+          "name": "GreenGrid Index",
+          "value": 210.5,
+          "change": -0.4
+        },
+        {
+          "name": "AI Admin Tech",
+          "value": 89.3,
+          "change": 1.2
+        },
+        {
+          "name": "Local Energy Corp",
+          "value": 112.8,
+          "change": 0.8
+        },
+        {
+          "name": "Meta-Logistics",
+          "value": 76.4,
+          "change": -1.5
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 12,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 8,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 26,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 14,
+          "condition": "Venté"
+        }
+      ],
+      "ad": {
+        "brand": "Aegis Network",
+        "slogan": "Votre ville est isolée, votre sécurité est totale."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 60,
+      "articles": [
+        {
+          "title": "2086 : L'équilibre retrouvé d'une planète régulée",
+          "summary": "Soixante ans après les crises, la gestion automatisée des ressources a permis d'atteindre une stabilité durable.",
+          "paragraphs": [
+            "Au seuil de la fin du siècle, la population mondiale s'est stabilisée autour de 8,5 milliards d'habitants. L'ère de la croissance effrénée a laissé place à une gestion fine et automatisée des ressources, pilotée par des systèmes IA dont la fiabilité n'est plus contestée.",
+            "Cette civilisation, née des leçons de la grande déconnexion, a fait de la sobriété énergétique un impératif technologique. L'interdépendance mondiale a été remplacée par des écosystèmes régionaux résilients, capables de maintenir un niveau de vie élevé avec une empreinte réduite.",
+            "L'angoisse des cyberattaques de 2026 semble bien loin. La sécurité numérique est désormais une infrastructure invisible, aussi naturelle que l'électricité, intégrée dans le tissu même des objets et des bâtiments."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": -1,
+          "image": "assets/floating.webp"
+        },
+        {
+          "title": "La diplomatie des réseaux autonomes",
+          "summary": "La souveraineté numérique est devenue le fondement des relations internationales modernes.",
+          "paragraphs": [
+            "Les tensions géopolitiques ont muté vers une gestion des protocoles d'échange. Le monde ne craint plus les attaques sur les infrastructures physiques, car chaque région dispose de ses propres capacités de production énergétique et alimentaire.",
+            "Les alliances se forment désormais autour de standards de communication sécurisés. La diplomatie consiste à harmoniser ces îlots technologiques sans jamais compromettre l'autonomie critique des nations."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "main-1"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "L'automatisation : un confort invisible à New York",
+          "summary": "La gestion municipale est devenue si efficace qu'elle s'est effacée du quotidien des citoyens.",
+          "paragraphs": [
+            "New York fonctionne comme un organisme vivant. Les 500 agents algorithmiques de 2026 sont devenus des millions de micro-processus gérant le trafic, l'énergie et l'entretien urbain sans aucune intervention humaine.",
+            "Cette efficacité a permis à la ville de réduire ses coûts opérationnels à un niveau historiquement bas, permettant de financer des espaces publics de haute qualité et une éducation personnalisée par IA."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "shared-01"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "La science au service de la résilience",
+          "summary": "La recherche se concentre désormais sur la maintenance des systèmes complexes et la durabilité.",
+          "paragraphs": [
+            "Le secteur technologique ne cherche plus à conquérir de nouveaux marchés mondiaux, mais à optimiser l'existant. La science des matériaux et l'efficacité énergétique sont au cœur des priorités de recherche mondiales.",
+            "Les licenciements massifs des années 2020 ne sont plus qu'une note de bas de page dans les manuels d'histoire économique, illustrant une période de transition nécessaire vers une économie de la maintenance."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4"
+          ],
+          "nodeIds": [
+            "main-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Le climat de 2086 : un nouvel habitacle",
+          "summary": "La hausse des températures s'est stabilisée, permettant une adaptation définitive des modes de vie.",
+          "paragraphs": [
+            "Avec une température moyenne globale en hausse de 2,1°C, le monde a appris à vivre avec les conséquences du réchauffement. Les villes côtières ont été protégées ou adaptées, et les zones agricoles ont été déplacées pour suivre les nouvelles conditions climatiques.",
+            "La gestion des ressources par IA a permis d'éviter les pénuries que beaucoup craignaient au début du siècle. La société a intégré la contrainte environnementale comme une donnée de base."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture et mémoire : l'art à l'ère de l'IA",
+          "summary": "Le divertissement est devenu une expérience hautement immersive et personnalisée.",
+          "paragraphs": [
+            "La fin des disques physiques, amorcée avec la PlayStation 5, a ouvert la voie à une culture totalement immatérielle. L'IA générative co-crée aujourd'hui des œuvres avec les artistes, offrant une diversité infinie.",
+            "Les archives historiques numérisées permettent à chaque citoyen d'accéder à l'intégralité du patrimoine culturel humain, transformant chaque foyer en une bibliothèque universelle."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "main-60"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Global Stability Index",
+          "value": 320.1,
+          "change": 0.2
+        },
+        {
+          "name": "Resource Management AI",
+          "value": 195.4,
+          "change": 0.5
+        },
+        {
+          "name": "Bio-Tech Infrastructure",
+          "value": 240.8,
+          "change": 0.3
+        },
+        {
+          "name": "Local Renewables Trust",
+          "value": 155.2,
+          "change": 0.1
+        },
+        {
+          "name": "Human-Centric Services",
+          "value": 98.7,
+          "change": -0.2
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 13.5,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "New York",
+          "temp": 9.2,
+          "condition": "Brumeux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 27.5,
+          "condition": "Sec"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 15,
+          "condition": "Doux"
+        }
+      ],
+      "ad": {
+        "brand": "SustainaCore",
+        "slogan": "La technologie qui se fait oublier pour que vous viviez mieux."
+      },
+      "reality": "main"
+    },
+    {
+      "horizon": 1,
+      "articles": [
+        {
+          "title": "Le grand cloisonnement numérique : la fin de l'internet global",
+          "summary": "Face à la multiplication des cyberattaques sur les réseaux électriques et bancaires, les États imposent des intranets nationaux, fracturant le commerce et la circulation des données.",
+          "paragraphs": [
+            "L'année 2027 restera comme celle où la toile mondiale s'est effilochée. Sous la pression des cyber-sabotages, les gouvernements ont décrété des mesures de confinement numérique, isolant leurs infrastructures critiques des flux extérieurs non sécurisés.",
+            "Ce repli souverainiste transforme radicalement l'économie. Les entreprises multinationales, contraintes de dédoubler leurs serveurs pour chaque zone géographique, font face à une explosion des coûts opérationnels et à des délais de logistique inédits.",
+            "Pour les citoyens, le quotidien se numérise en silo : le télétravail international est devenu une exception complexe et les services en ligne, jadis fluides, se heurtent désormais aux barrières des nouveaux pare-feu nationaux."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9",
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "alt-1",
+            "shared-02"
+          ],
+          "id": -1,
+          "image": "assets/industry.webp"
+        },
+        {
+          "title": "Riyad réorganise sa défense après le choc de l'an dernier",
+          "summary": "La péninsule arabique accélère la sécurisation de ses centres névralgiques face aux menaces persistantes sur ses infrastructures.",
+          "paragraphs": [
+            "Douze mois après l'attaque ayant frappé un gratte-ciel de la capitale, les autorités saoudiennes ont finalisé leur bouclier cyber-physique. Les systèmes de gestion énergétique sont désormais déconnectés des réseaux publics.",
+            "Cette stratégie de bunkerisation technologique sert de modèle à de nombreux pays de la région, qui craignent que les tensions géopolitiques ne paralysent à nouveau leurs capacités d'exportation pétrolière."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le secteur financier face à la restructuration forcée",
+          "summary": "La fragmentation des marchés et la chute des échanges numériques entraînent une vague de départs massifs dans les grandes institutions.",
+          "paragraphs": [
+            "L'incapacité à maintenir des plateformes de trading unifiées à l'échelle mondiale a forcé les banques à revoir leurs effectifs. Les coupes franches se multiplient, touchant particulièrement les équipes de support technique international.",
+            "Les analystes prévoient une année difficile pour le secteur des services, alors que la complexité des transactions transfrontalières rend le maintien de vastes structures mondiales économiquement intenable."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4",
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Supermarchés en Australie : le retour lent à la normale",
+          "summary": "Après la paralysie totale des systèmes de commande en ligne, la grande distribution australienne privilégie désormais les réseaux locaux.",
+          "paragraphs": [
+            "Le traumatisme de la cyberattaque sur les infrastructures logistiques a durablement changé les habitudes de consommation. Le commerce de détail en ligne n'a jamais retrouvé son niveau d'automatisation d'avant-crise.",
+            "Les enseignes misent désormais sur des systèmes de gestion décentralisés, moins vulnérables mais plus coûteux, forçant une hausse des prix à la consommation qui pèse sur les ménages."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "New York : l'IA administrative sous haute surveillance",
+          "summary": "Les réformes basées sur l'intelligence artificielle à New York font face à des audits de sécurité rigoureux suite aux récents piratages.",
+          "paragraphs": [
+            "Après avoir vanté des centaines de réformes administratives assistées par IA, l'administration new-yorkaise doit désormais prouver l'étanchéité de ses systèmes face aux tentatives d'intrusion répétées.",
+            "La confiance des citoyens envers ces outils automatisés est mise à rude épreuve, alors que la ville cherche à maintenir ses services tout en renforçant ses protocoles de défense numérique."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Les disques physiques retrouvent grâce aux yeux des gamers",
+          "summary": "Face à l'instabilité des serveurs de téléchargement, le support physique redevient un standard de fiabilité pour le divertissement.",
+          "paragraphs": [
+            "La fin annoncée de la dématérialisation totale pour la PlayStation 5 marque un tournant culturel. Les joueurs préfèrent désormais posséder leurs titres sur un support tangible, garantissant l'accès malgré les coupures réseau.",
+            "Ce retour en arrière, jugé impensable il y a deux ans, illustre la volonté des consommateurs de s'affranchir de la dépendance aux infrastructures numériques incertaines."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Cyber-Defense Index",
+          "value": 142.3,
+          "change": 4.5
+        },
+        {
+          "name": "Global Trade Flow",
+          "value": 88.7,
+          "change": -2.1
+        },
+        {
+          "name": "Energy Security Bond",
+          "value": 105.2,
+          "change": 0.8
+        },
+        {
+          "name": "Tech Services Composite",
+          "value": 62.4,
+          "change": -3.4
+        },
+        {
+          "name": "Physical Media Stocks",
+          "value": 112.9,
+          "change": 5.2
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 5.2,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 8.1,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 24.5,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 12.3,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "SecureLink Hardware",
+        "slogan": "Parce que vos données méritent un coffre-fort, pas un cloud."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 5,
+      "articles": [
+        {
+          "title": "Cinq ans après : le monde des silos numériques",
+          "summary": "Le rêve d'un internet universel a laissé place à une mosaïque de réseaux nationaux étanches, redéfinissant les échanges économiques et culturels.",
+          "paragraphs": [
+            "En 2031, la notion de 'Web mondial' est devenue un concept historique. Le commerce international s'est adapté à cette fragmentation, privilégiant des échanges par blocs régionaux où la sécurité des données prime sur la liberté de flux.",
+            "Cette nouvelle architecture a créé des gagnants industriels locaux, spécialisés dans la maintenance de ces intranets souverains. Cependant, elle a également érigé des barrières invisibles qui limitent l'innovation technologique à des espaces restreints.",
+            "Le citoyen moyen navigue désormais dans un environnement numérique sécurisé mais limité, où la compatibilité entre les services d'un pays et d'un autre est devenue l'exception plutôt que la règle."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9"
+          ],
+          "nodeIds": [
+            "alt-1",
+            "alt-5"
+          ],
+          "id": -1,
+          "image": "assets/rocket.webp"
+        },
+        {
+          "title": "La fin de l'hégémonie des plateformes globales",
+          "summary": "Le déclin des géants du streaming face à la montée en puissance des services de contenus régionaux et physiques.",
+          "paragraphs": [
+            "Le modèle d'abonnement mondial, autrefois dominant, s'est effondré sous le poids des régulations nationales. La culture numérique s'est régionalisée, favorisant des plateformes locales plus résilientes.",
+            "Les consommateurs ont massivement adopté des solutions hybrides mêlant accès locaux sécurisés et stockage physique, marquant la fin de la dépendance aux infrastructures de serveurs distants."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "La logistique mondiale à l'heure du protectionnisme",
+          "summary": "Les chaînes d'approvisionnement ont été entièrement repensées pour fonctionner sans dépendre des réseaux numériques globaux.",
+          "paragraphs": [
+            "Les incidents de 2026 ont servi de leçon : les infrastructures critiques sont désormais gérées par des systèmes redondants, volontairement isolés. Le commerce international est devenu plus lent, mais bien plus stable.",
+            "Ce protectionnisme technologique a favorisé une renaissance industrielle locale, les pays cherchant à produire sur leur sol ce qu'ils ne peuvent plus importer par des flux numériques sécurisés."
+          ],
+          "sourceIds": [
+            "s-6f1bfabc393813c0"
+          ],
+          "nodeIds": [
+            "shared-02",
+            "alt-5"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Riyad : le hub technologique du bloc régional",
+          "summary": "La capitale saoudienne s'est imposée comme le centre névralgique de la cybersécurité pour la région, attirant les investissements des nations voisines.",
+          "paragraphs": [
+            "Après avoir stabilisé ses réseaux, Riyad exporte aujourd'hui son expertise en matière d'infrastructures déconnectées. Les partenariats technologiques se multiplient, renforçant la cohésion économique de la zone.",
+            "Le gratte-ciel frappé en 2026 est devenu un symbole de cette résilience, abritant désormais le centre de commandement numérique national le plus protégé de la péninsule."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Le climat, une variable désormais intégrée aux marchés",
+          "summary": "Les records de chaleur de la fin 2026 ont durablement modifié les stratégies de planification urbaine et d'investissement énergétique.",
+          "paragraphs": [
+            "Cinq ans après, la gestion des pics thermiques est devenue un pilier de la stabilité économique. Les villes, mieux isolées, investissent massivement dans des systèmes de refroidissement passifs.",
+            "Les assureurs et les investisseurs intègrent systématiquement ces données climatiques, faisant de la résilience environnementale le premier critère de valorisation immobilière."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "IA et services publics : vers une gestion locale",
+          "summary": "New York a stabilisé ses systèmes IA en les cloisonnant, évitant les risques de piratage massif tout en maintenant l'efficacité administrative.",
+          "paragraphs": [
+            "La ville a réussi à maintenir ses réformes administratives en créant des sous-réseaux isolés. L'IA n'est plus une menace systémique, mais un outil interne, sécurisé et auditable en temps réel.",
+            "Cette gestion locale a permis de restaurer la confiance des usagers, prouvant qu'une technologie maîtrisée peut coexister avec une sécurité rigoureuse."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Regional Tech Silos",
+          "value": 155.6,
+          "change": 2.3
+        },
+        {
+          "name": "Local Industrial Index",
+          "value": 128.4,
+          "change": 1.1
+        },
+        {
+          "name": "Global Data Security ETF",
+          "value": 98.2,
+          "change": -0.5
+        },
+        {
+          "name": "Physical Assets Fund",
+          "value": 134.1,
+          "change": 3.8
+        },
+        {
+          "name": "Energy Stability Bond",
+          "value": 110.5,
+          "change": 0.2
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 6.8,
+          "condition": "Brumeux"
+        },
+        {
+          "city": "New York",
+          "temp": 9.5,
+          "condition": "Averses"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 25.1,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 13.9,
+          "condition": "Clair"
+        }
+      ],
+      "ad": {
+        "brand": "SouverainNet",
+        "slogan": "Votre pays, vos données, votre sécurité. Enfin chez soi."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 25,
+      "articles": [
+        {
+          "title": "La fin du réseau global : le grand repli des intranets nationaux",
+          "summary": "Vingt-cinq ans après la multiplication des cyberattaques, le web mondial a laissé place à des réseaux souverains cloisonnés, modifiant durablement le commerce et les échanges.",
+          "paragraphs": [
+            "L'époque où l'information circulait sans entraves est révolue. Depuis la grande fragmentation des années 2030, les infrastructures critiques sont désormais isolées derrière des pare-feux nationaux infranchissables, rendant le concept même de 'web mondial' obsolète.",
+            "Pour les entreprises, cette déconnexion partielle a imposé une logistique locale coûteuse mais sécurisée. Le commerce transfrontalier est devenu une affaire de protocoles diplomatiques complexes plutôt qu'une simple transaction numérique fluide.",
+            "Les citoyens, habitués à naviguer dans des silos digitaux, perçoivent désormais l'internet étranger comme une zone de risque majeur, préférant la stabilité des plateformes nationales, même au prix d'une perte d'accès à la culture globale."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9",
+            "s-7c46197c88c04fae"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": -1,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Le Golfe, une forteresse énergétique en autarcie",
+          "summary": "Après les chocs de 2026, la péninsule arabique a radicalement transformé sa gestion des infrastructures pour se prémunir contre toute intrusion numérique.",
+          "paragraphs": [
+            "Les gratte-ciels de Riyad sont devenus des citadelles technologiques. L'automatisation, autrefois connectée au cloud international, est désormais gérée par des systèmes en boucle fermée, physiquement déconnectés de toute interface externe.",
+            "Cette stratégie de bunkerisation a permis de sécuriser les flux énergétiques, mais a isolé le royaume des marchés financiers décentralisés, forçant une réorganisation totale de ses partenariats économiques régionaux."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "shared-02"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "Le désert numérique : l'emploi face à la fin de l'externalisation",
+          "summary": "La fin de l'interopérabilité mondiale a provoqué une vague de licenciements structurels dans les secteurs qui dépendaient du flux de données transfrontalier.",
+          "paragraphs": [
+            "Les grandes firmes de services, qui employaient autrefois des milliers de prestataires distants, ont dû rapatrier leurs opérations pour répondre aux exigences de sécurité nationale.",
+            "Ce retour au local a provoqué une mutation des compétences : les ingénieurs système sont désormais plus prisés que les développeurs d'applications globales, signe d'une économie qui privilégie la maintenance physique à la croissance logicielle."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "L'IA administrative : une gestion rigide sous surveillance",
+          "summary": "L'IA, autrefois promesse d'ouverture, est devenue l'outil central de contrôle des services publics new-yorkais pour éviter toute faille de sécurité.",
+          "paragraphs": [
+            "La gouvernance urbaine s'appuie désormais sur des algorithmes ultra-localisés qui gèrent l'énergie et l'eau sans aucune connexion aux serveurs extérieurs, garantissant une continuité de service à l'abri des cyber-sabotages.",
+            "Si l'efficacité est au rendez-vous, cette rigidité administrative pèse lourdement sur les citoyens, qui doivent se soumettre à des processus de vérification d'identité systématiques pour chaque démarche."
+          ],
+          "sourceIds": [
+            "s-0258b8176010c1c1"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "Vivre avec 2,3 degrés de plus : l'adaptation forcée",
+          "summary": "Les infrastructures urbaines, privées de solutions climatiques globales, doivent désormais faire face seules aux canicules chroniques.",
+          "paragraphs": [
+            "L'impossibilité de partager des technologies de refroidissement à l'échelle internationale a contraint les villes à développer des solutions de fortune, comme le déploiement massif de revêtements réfléchissants.",
+            "La gestion de la chaleur est devenue une question de sécurité nationale, les autorités locales craignant que les systèmes de climatisation connectés ne deviennent des points d'entrée pour des cyberattaques malveillantes."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "La nostalgie de l'objet : le retour des supports physiques",
+          "summary": "Face à l'incertitude des réseaux, la culture se replie sur le disque et le stockage local, loin des plateformes de streaming défaillantes.",
+          "paragraphs": [
+            "Le marché du jeu vidéo et du cinéma a opéré un virage inattendu : le support physique est devenu la norme pour garantir l'accès aux contenus, loin des risques de coupure des flux numériques.",
+            "Les collectionneurs et les familles privilégient désormais les disques haute capacité, perçus comme le seul moyen de préserver un accès ininterrompu au patrimoine culturel face à la fragilité des infrastructures."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Index Sûreté Numérique",
+          "value": 1420.5,
+          "change": 1.2
+        },
+        {
+          "name": "Pétrole Brut (Régional)",
+          "value": 88.3,
+          "change": -0.5
+        },
+        {
+          "name": "Tech Hardware Local",
+          "value": 312.4,
+          "change": 2.1
+        },
+        {
+          "name": "Services Cloud Externe",
+          "value": 45.2,
+          "change": -8.4
+        },
+        {
+          "name": "Énergie Renouvelable",
+          "value": 210.8,
+          "change": 0.3
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 12,
+          "condition": "Pluvieux"
+        },
+        {
+          "city": "New York",
+          "temp": 15.5,
+          "condition": "Ensoleillé"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 28,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 18.2,
+          "condition": "Vent"
+        }
+      ],
+      "ad": {
+        "brand": "SovereignBox",
+        "slogan": "Le monde s'arrête à votre porte, vos données restent chez vous."
+      },
+      "reality": "alternate"
+    },
+    {
+      "horizon": 60,
+      "articles": [
+        {
+          "title": "2086 : La survie dans un monde déconnecté",
+          "summary": "Soixante ans après le basculement, l'humanité a appris à vivre dans des îlots de résilience, où la rareté des ressources dicte les priorités de chaque cité-état.",
+          "paragraphs": [
+            "La fin de la mondialisation n'est plus un sujet de débat, mais une donnée biologique. Les migrations forcées par les chocs climatiques ont redessiné la carte du monde, créant des zones de haute tension autour des ressources en eau et en énergie.",
+            "L'absence totale de coordination internationale a rendu chaque région responsable de sa propre survie. La technologie, autrefois vecteur d'unité, est aujourd'hui un outil de survie locale, rigoureusement gardé et difficilement partageable.",
+            "Malgré ce déclin démographique, des sociétés stables ont émergé. Elles privilégient l'autosuffisance à la croissance, dans un monde où le voyage est devenu un luxe rare et le numérique un service strictement encadré par les autorités civiles."
+          ],
+          "sourceIds": [
+            "s-168b07007d8d5ae1"
+          ],
+          "nodeIds": [
+            "alt-60"
+          ],
+          "id": -1,
+          "image": "assets/moon.webp"
+        },
+        {
+          "title": "La diplomatie de la rareté : négocier pour le climat",
+          "summary": "Dans un contexte de températures extrêmes, les relations entre régions se limitent à des échanges stricts de matières premières, sans aucune coopération technologique.",
+          "paragraphs": [
+            "Les sommets internationaux n'existent plus. Les alliances sont désormais éphémères, basées sur le troc de ressources énergétiques contre des produits agricoles, dans un climat de méfiance généralisée.",
+            "Le refus de partager les dernières innovations en matière de dessalement de l'eau illustre parfaitement cette ère de repli, où chaque avancée technique est gardée secrète pour maintenir un avantage compétitif immédiat."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "alt-25"
+          ],
+          "id": 0,
+          "image": "assets/geo.webp"
+        },
+        {
+          "title": "La démographie en berne : le défi des cités vieillissantes",
+          "summary": "Le déclin de la population mondiale, couplé à l'isolement technologique, force les gouvernements à repenser radicalement l'organisation sociale.",
+          "paragraphs": [
+            "Avec moins de jeunes actifs, les infrastructures vieillissantes deviennent un poids. L'entretien des systèmes critiques est devenu la priorité absolue, au détriment de toute expansion urbaine.",
+            "Le travail s'est réorienté vers des métiers de proximité : maintenance, agriculture de précision et gestion de l'énergie. La spécialisation technologique est réservée à une élite réduite, chargée de veiller sur les systèmes de survie."
+          ],
+          "sourceIds": [
+            "s-4d072d73ae752ba4"
+          ],
+          "nodeIds": [
+            "alt-60"
+          ],
+          "id": 1,
+          "image": "assets/markets.webp"
+        },
+        {
+          "title": "Le silicium sous clé : l'industrie du hardware en sursis",
+          "summary": "Le manque d'accès aux composants globaux a forcé les industries locales à recycler et réparer, faisant de l'obsolescence un concept du passé.",
+          "paragraphs": [
+            "L'ère de l'innovation rapide a laissé place à une culture de la longévité forcée. Les circuits intégrés sont devenus des trésors, récupérés et réutilisés dans des machines qui doivent durer des décennies.",
+            "Cette sobriété technologique, bien que subie, a permis de stabiliser la consommation énergétique, offrant une forme de tranquillité aux sociétés qui ont renoncé à la course effrénée aux nouveautés."
+          ],
+          "sourceIds": [
+            "s-d46ccd141a93c5b7"
+          ],
+          "nodeIds": [
+            "alt-5"
+          ],
+          "id": 2,
+          "image": "assets/science.webp"
+        },
+        {
+          "title": "La vie urbaine en 2086 : sobriété et résilience",
+          "summary": "Les villes de la fin du siècle ont radicalement changé de visage, privilégiant l'autonomie énergétique pour pallier l'absence d'un réseau mondial fiable.",
+          "paragraphs": [
+            "L'architecture urbaine est désormais centrée sur la gestion des ressources locales. Chaque quartier est conçu pour être une unité autonome, capable de fonctionner même en cas de rupture totale avec le reste du territoire.",
+            "Le quotidien est rythmé par une gestion stricte de la consommation d'énergie, où l'automatisation est limitée aux besoins vitaux, assurant la pérennité des services essentiels malgré les tensions climatiques."
+          ],
+          "sourceIds": [
+            "s-301d8b22eca44872"
+          ],
+          "nodeIds": [
+            "alt-60"
+          ],
+          "id": 3,
+          "image": "assets/climate.webp"
+        },
+        {
+          "title": "Culture et mémoire : l'art à l'ère des archives locales",
+          "summary": "La culture est devenue un patrimoine local, transmis par des supports physiques et des réseaux fermés, à l'abri des cyberattaques.",
+          "paragraphs": [
+            "Le divertissement en 2086 est une affaire de communauté. Les bibliothèques et les théâtres locaux jouent un rôle central dans la transmission des savoirs, loin du streaming mondialisé.",
+            "La mémoire collective s'est fragmentée, chaque région cultivant ses propres récits, créant une diversité culturelle aussi riche que déconcertante pour ceux qui se souviennent, ou imaginent, le monde d'avant."
+          ],
+          "sourceIds": [
+            "s-dbb67e0c2b1ee3e9"
+          ],
+          "nodeIds": [
+            "alt-1"
+          ],
+          "id": 4,
+          "image": "assets/sport.webp"
+        }
+      ],
+      "market": [
+        {
+          "name": "Index Résilience Locale",
+          "value": 890.2,
+          "change": 0.4
+        },
+        {
+          "name": "Composants Recyclés",
+          "value": 560.1,
+          "change": 3.2
+        },
+        {
+          "name": "Eau et Ressources",
+          "value": 1200.5,
+          "change": 1.5
+        },
+        {
+          "name": "Énergie Solaire Intégrée",
+          "value": 410.3,
+          "change": -0.2
+        },
+        {
+          "name": "Main d'œuvre Qualifiée",
+          "value": 720,
+          "change": 0.8
+        }
+      ],
+      "weather": [
+        {
+          "city": "Paris",
+          "temp": 16.5,
+          "condition": "Sec"
+        },
+        {
+          "city": "New York",
+          "temp": 21,
+          "condition": "Nuageux"
+        },
+        {
+          "city": "Nairobi",
+          "temp": 32.5,
+          "condition": "Canicule"
+        },
+        {
+          "city": "Tokyo",
+          "temp": 22.8,
+          "condition": "Pluvieux"
+        }
+      ],
+      "ad": {
+        "brand": "HeritageTech",
+        "slogan": "Nos machines ont une âme, elles survivent à tout."
+      },
+      "reality": "alternate"
+    }
+  ]
+}

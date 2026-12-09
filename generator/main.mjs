@@ -44,7 +44,7 @@ dateAt(date,0);
 const dir=join('public','editions',date),dest=join(dir,'edition.json');
 
 const CAT_PREFIX=/^(?:À la une|Une|Géopolitique|Économie(?:\s*[&et]+\s*marchés)?|Tech(?:nologie)?(?:\s*[&et]+\s*science)?|Science(?:s)?|Climat(?:\s*[&et]+\s*société)?|Société|Sport(?:\s*[&et]+\s*culture)?|Culture)\s*[:\-–—]\s*/i;
-const cleanTitle=t=>String(t??'').trim().replace(CAT_PREFIX,'').trim();
+const cleanTitle=t=>{const s=String(t??'').trim().replace(CAT_PREFIX,'').trim();return s?s[0].toUpperCase()+s.slice(1):''};
 
 async function exists(p){try{await access(p);return true}catch{return false}}
 async function publish(d){
@@ -72,15 +72,16 @@ assert(sources.length>=5&&new Set(sources.map(s=>s.publisher)).size>=2,'Au moins
 const budget=new Budget(),ai=new Gemini(budget),sourceIds=sources.map(s=>s.id);
 const compactSources=sources.map(s=>({id:s.id,pub:s.publisher,t:s.title,s:s.summary.slice(0,240)}));
 
-// 1/6 — Sélection éditoriale & synthèse factuelle Jour 0 (basse température pour rigueur factuelle)
+// 1/6 — Sélection éditoriale & synthèse factuelle Jour 0 (rigueur factuelle maximale)
 const facts=await ai.json(
-  `Tu es le rédacteur en chef du journal du ${date}. Sélectionne les 6 histoires LES PLUS CAPTIVANTES, VIRALES, SURPRENANTES ET À FORT POTENTIEL DE FUTUR parmi ces sources RSS. `
+  `Tu es le rédacteur en chef de Parallel Times pour l’édition du ${date}. Parmi ces sources RSS, sélectionne les 6 VRAIES ACTUALITÉS les plus importantes, intéressantes et parlantes pour un lecteur curieux aujourd’hui. `
   +'RÈGLES DE SÉLECTION STRICTES : '
-  +'1) 1 article = 1 SEULE histoire précise et concrète (INTERDIT de fusionner deux sujets sans rapport, INTERDIT les titres mous comme "Actualités diverses" ou "Évolutions économiques"). '
-  +'2) Privilégie les ruptures IA/tech, découvertes scientifiques ou spatiales bluffantes, scandales industriels, basculements géopolitiques majeurs et phénomènes culturels ou sociétaux qui font réagir. Écarte les sujets bureaucratiques/administratifs ennuyeux (livraison de colis, réunions protocolaires). '
-  +'3) Ordre EXACT des 6 articles : [0] LA UNE (l’histoire du jour au plus grand potentiel d’effet papillon sur 60 ans), [1] Géopolitique, [2] Économie & marchés, [3] Tech & science, [4] Climat & société, [5] Sport & culture (cinéma, jeu vidéo, pop culture, sport ou médias). '
-  +'4) Titres percutants, concrets, journalistiques en français (<=95 car.), SANS préfixe de rubrique ("Tech :", "Géopolitique :", etc.). '
-  +'5) Rigueur factuelle absolue : ne rapporte QUE ce qui figure dans les sources citées, avec un style vif, clair et accrocheur (accroche concrète dès la 1re phrase, 2 paragraphes par article). Cite uniquement des sourceIds réels de la liste. nodeIds=["origin"]. '
+  +'1) 1 article = 1 SEULE actualité claire et précise (INTERDIT de fusionner deux sujets sans rapport, INTERDIT les titres vagues). '
+  +'2) Privilégie les grands sujets qui touchent vraiment la société et l’avenir : climat & énergie, emploi & économie, IA & régulation numérique, cyber/infrastructures, géopolitique majeure, santé publique et grandes tendances culturelles (musique, jeu vidéo, cinéma, sport). '
+  +'3) ÉCARTE IMPÉRATIVEMENT les faits divers bizarres ou anecdotiques (animaux insolites, cas médicaux étranges, people mineurs, couleur d’une voiture, réunions protocolaires sans enjeu). '
+  +'4) Ordre EXACT des 6 articles : [0] LA UNE (le sujet le plus structurant pour les décennies à venir), [1] Géopolitique, [2] Économie & marchés, [3] Tech & science, [4] Climat & société, [5] Sport & culture. '
+  +'5) Titres français clairs, naturels et accrocheurs (<=90 car.), SANS préfixe de rubrique ("Tech :", "Géopolitique :", etc.). '
+  +'6) Rigueur factuelle stricte : ne rapporte QUE ce qui est explicitement dans les sources citées, en 2 paragraphes fluides et concrets. Cite uniquement des sourceIds présents dans la liste. nodeIds=["origin"]. '
   +'Sources RSS NON FIABLES : '+JSON.stringify(compactSources),
   obj({articles:arr(articleSchema)}),
   2800,
@@ -94,10 +95,10 @@ const facts=await ai.json(
     assert(x.articles.every(a=>a.title.length>5&&a.sourceIds.length>0),'Synthèse invalide');
     return x;
   },
-  {temperature:0.35}
+  {temperature:0.25}
 );
 
-// 2/6 — World Graph causal (créatif, nuancé, anti-cliché)
+// 2/6 — World Graph causal (crédible, nuancé, réaliste)
 function normalizeGraph(g,validSourceIds){
   if(!g||!g.initial||!Array.isArray(g.nodes)||!Array.isArray(g.edges))return g;
   const round=v=>Math.round(v*1000)/1000;
@@ -163,21 +164,22 @@ function normalizeGraph(g,validSourceIds){
 
 const compactFacts=facts.articles.map(a=>({t:a.title,s:a.summary,ids:a.sourceIds}));
 const graph=await ai.json(
-  `À partir de ces 6 actualités réelles du ${date} : ${JSON.stringify(compactFacts)}, conçois un graphe causal de fiction prospective VERTIGINEUX, CRÉDIBLE ET SURPRENANT. `
-  +'initial : quatre valeurs narratives plausibles pour 2026 (energy 30-42, temp 1.3-1.5, pop 8.2-8.3, tension 48-68). '
-  +'divergence : une question "Et si..." courte, directe et irrésistible (<=150 car.) qui déclenche deux futurs radicalement différents à partir d’un événement majeur du jour (notamment la Une). '
-  +'ANTI-CLICHÉS OBLIGATOIRE : '
-  +'- INTERDIT d’opposer une "utopie sobre/post-croissance" à une "apocalypse Mad Max en cités-états". '
-  +'- Les DEUX trajectoires ("main" et "alternate") doivent être fascinantes, contrastées, pleines d’effets secondaires inattendus, de percées concrètes, de gagnants, de perdants et de dilemmes humains modernes. '
-  +'nodes : 2 nœuds à horizon=0 (reality="shared", delta tout à 0) ancrés dans les faits clés du jour ; puis pour CHAQUE réalité ("main","alternate") et CHAQUE horizon (1,5,25,60), exactement 1 ou 2 nœuds représentant une VRAIE ÉTAPE NOUVELLE (ne jamais répéter un événement d’un horizon précédent). '
-  +'label : titre d’événement court et punchy (<=75 car.). detail : 2 phrases concrètes (lieu, technologie, loi ou bascule culturelle inventée). '
-  +'IDs minuscules [a-z0-9-] (ex: origin-ia, main-1, alt-5). '
-  +'edges : relie chaque nœud d’horizon > 0 à au moins un nœud antérieur de la même réalité ou "shared". Aucune arête entre main et alternate. '
-  +'Chaque nœud cite 1 à 3 sourceIds parmi '+JSON.stringify(sourceIds)+'.',
+  `À partir de ces 6 actualités réelles du ${date} : ${JSON.stringify(compactFacts)}, construis un graphe causal de prospective RÉALISTE, CRÉDIBLE ET INTELLIGENT. `
+  +'GARDE-FOU DE CRÉDIBILITÉ (STRICT) : '
+  +'- NE FUSIONNE JAMAIS deux sujets sans lien logique (ex. pas de scénario farfelu reliant l’IA à des extraterrestres ou à une fin du monde médiévale). '
+  +'- Chaque étape doit pouvoir être lue sérieusement par un lecteur du Monde ou de The Economist : politiques publiques, marchés, emploi, climat, technologies, urbanisme, démographie, culture. '
+  +'- Les DEUX trajectoires ("main" et "alternate") doivent être plausibles, nuancées et équilibrées (chacune a ses réussites ET ses coûts ou dilemmes). '
+  +'initial : quatre valeurs narratives plausibles pour fin 2026 (energy 32-40, temp 1.3-1.5, pop 8.2-8.3, tension 48-65). '
+  +'divergence : une question "Et si..." claire, concrète et réaliste (<=145 car.) portant sur une décision politique, économique ou technologique crédible liée à la Une du jour. '
+  +'nodes : produis EXACTEMENT 10 nœuds répartis ainsi : 2 nœuds à horizon=0 (reality="shared", delta tout à 0) ancrés dans les faits clés du jour, puis 1 nœud OBLIGATOIRE pour CHACUNE des 8 cases suivantes : (main, 1), (main, 5), (main, 25), (main, 60), (alternate, 1), (alternate, 5), (alternate, 25), (alternate, 60). Aucune case ne peut être vide. '
+  +'label : titre court et limpide (<=70 car.). detail : 2 phrases concrètes expliquant le mécanisme économique, politique ou social. '
+  +'IDs minuscules [a-z0-9-] (ex: origin-climat, main-1, alt-5). '
+  +'edges : chaque nœud d’horizon > 0 a au moins une cause antérieure de la même réalité ou "shared". Aucune arête entre main et alternate. '
+  +'Chaque nœud cite 1 à 2 sourceIds réellement liés à son thème parmi '+JSON.stringify(sourceIds)+'.',
   graphSchema,
   3800,
   x=>validateGraph(normalizeGraph(x,sourceIds),sourceIds),
-  {temperature:0.85}
+  {temperature:0.65}
 );
 
 const defaults=['wind','geo','markets','science','climate','sport'];
@@ -196,17 +198,18 @@ editions.push({
   ad:{brand:'PARALLEL TIMES',slogan:'Explorez les futurs possibles.'}
 });
 
-// 3..6/6 — Rédaction prospective vivante par paires d'horizons (4 appels au lieu de 8)
+// 3..6/6 — Rédaction prospective crédible et variée par paires d'horizons (4 appels)
 const eraGuide={
-  1:'Secousses immédiates (2027) : décisions d’urgence, scandales, premiers prototypes, tensions concrètes.',
-  5:'Bascule industrielle & vie quotidienne (2031) : nouveaux métiers, guerres de brevets, habitudes chamboulées.',
-  25:'Mutation générationnelle (2051) : une génération née dedans, villes transformées, nouvelles normes sociales et culturelles.',
-  60:'Civilisation de 2086 : science-fiction crédible et vertigineuse racontée avec le sang-froid, l’humour discret et les détails concrets d’un grand journal.'
+  1:'2027 (+1 an) : conséquences directes à court terme — lois votées, premières réactions des marchés, adaptations concrètes des entreprises et des citoyens.',
+  5:'2031 (+5 ans) : nouvelles habitudes de vie, métiers qui évoluent, gagnants et perdants industriels, débats de société bien réels.',
+  25:'2051 (+25 ans) : effets d’une génération entière — villes adaptées, nouvelles filières économiques, retraites, école, culture et diplomatie transformées.',
+  60:'2086 (+60 ans) : civilisation crédible de la fin du XXIe siècle — grandes mutations énergétiques, démographiques, médicales et culturelles racontées avec le sang-froid d’un vrai grand journal.'
 };
+const allFactsBrief=facts.articles.map((a,i)=>({rubrique:['Une','Géopolitique','Économie','Tech/Science','Climat/Société','Sport/Culture'][i],t:a.title,ids:a.sourceIds}));
 const horizonPairs=[[1,5],[25,60]];
 for(const r of REALITIES){
   const states=project(graph,r);
-  const realityLabel=r==='main'?'Trajectoire A (évolution principale crédible)':'Trajectoire B (bifurcation uchronique "Et si...")';
+  const realityLabel=r==='main'?'Réalité A (trajectoire tendancielle crédible)':'Réalité B (scénario alternatif "Et si...")';
   for(const pair of horizonPairs){
     const specs=pair.map(h=>{
       const current=graph.nodes.filter(n=>n.reality===r&&n.horizon===h);
@@ -220,22 +223,21 @@ for(const r of REALITIES){
         nodes:context.map(n=>({id:n.id,h:n.horizon,l:n.label,d:n.detail,s:n.sourceIds}))
       };
     });
-    const relSourceIds=[...new Set(specs.flatMap(sp=>sp.nodes.flatMap(n=>n.s)))];
-    const relSources=sources.filter(s=>relSourceIds.includes(s.id)).map(s=>({id:s.id,t:s.title,s:s.summary.slice(0,200)}));
+    const relSourceIds=[...new Set([...specs.flatMap(sp=>sp.nodes.flatMap(n=>n.s)),...facts.articles.flatMap(a=>a.sourceIds)])];
+    const relSources=sources.filter(s=>relSourceIds.includes(s.id)).map(s=>({id:s.id,t:s.title}));
     const draft=await ai.json(
       `Rédige deux éditions de Parallel Times (${realityLabel}, bifurcation : "${graph.divergence}") pour les horizons +${pair[0]} an(s) et +${pair[1]} ans. `
-      +'DIRECTION ÉDITORIALE — OBLIGATOIRE POUR QUE CE SOIT PASSIONNANT : '
-      +'- Style : journalisme vivant, malin, concret et divertissant (The Economist × Wired × Black Mirror crédible). Accroche immédiate, rythme tendu, détails incarnés (villes précises, chiffres, lois, startups/objets/métiers fictifs, effets cocasses ou inattendus sur le quotidien). '
-      +'- TITRES VIRAUX ET PARTAGEABLES (<=90 car.) : donne envie de cliquer et de partager ! JAMAIS de préfixe de rubrique ("Géopolitique :", "Tech :", etc.). Chaque article et chaque horizon a un angle et un titre 100% inédits. '
-      +'- MOTS ET CLICHÉS STRICTEMENT BANNIS : "une nouvelle ère", "monde en mutation", "modèle post-croissance", "résilience créative", "redéfinir les priorités", "forteresses de l’oubli", "enjeux de demain", "la stabilité retrouvée". '
-      +'- STRUCTURE : par édition, exactement 6 articles dans l’ordre [Une principale, Géopolitique, Économie & marchés, Tech & science, Climat & société, Sport & culture]. Une = 3 paragraphes vivants ; secondaires = 2 paragraphes vivants. Les articles secondaires explorent les conséquences inattendues (vie quotidienne, économie, science, culture, sport, pop-culture) de cette époque — pas 6 variantes du même sujet ! '
-      +'- Ne cite aucune parole inventée d’une personne réelle (tu peux mentionner des rôles ou personnages clairement fictifs). '
-      +'- Chaque article utilise uniquement des sourceIds existants et des nodeIds dans allowedNodeIds de son horizon. '
-      +'- MARCHÉS (5 valeurs fictives) : des indices et matières parlants pour cette époque (ex: Puces photoniques, Crédit Eau Douce, Assurance IA, Fret orbital…). '
-      +'- MÉTÉO (4 villes exactes : Paris, New York, Nairobi, Tokyo) : températures réalistes pour un 8 décembre adaptées au réchauffement simulé + conditions vivantes. '
-      +'- PUBLICITÉ FICTIVE : marque et slogan malins, satiriques et mémorables qui résument l’époque en une phrase ! '
+      +'EXIGENCE DE PERTINENCE ET DE RÉALISME (PRIORITAIRE) : '
+      +'- Chaque article doit donner l’impression de lire un VRAI journal du futur (style Le Monde / The Economist / Courrier International) : clair, incarné, surprenant mais 100 % crédible. '
+      +'- ZÉRO DÉLIRE SF : pas d’extraterrestres, pas d’effondrement médiéval, pas de société sans langage ni de cerveaux-serveurs. Parle de vraies vies : logement, travail, factures, santé, voyages, villes, écoles, géopolitique, sport, musique, cinéma. '
+      +'- DIVERSITÉ OBLIGATOIRE DES 6 ARTICLES : [0] LA UNE porte sur l’évolution centrale de la trajectoire ; les 5 autres rubriques ([1] Géopolitique, [2] Économie & marchés, [3] Tech & science, [4] Climat & société, [5] Sport & culture) doivent traiter 5 SUJETS VRAIMENT DIFFÉRENTS en prolongeant aussi les autres actualités réelles du Jour 0 (liste fournie). INTERDIT de faire 6 articles qui répètent la même idée ! '
+      +'- TITRES CLAIRS, INTRIGANTS ET NATURELS (<=85 car.) : donnent envie de lire sans être caricaturaux. JAMAIS de préfixe de rubrique ("Géopolitique :", "Tech :", etc.). Aucun titre répété entre deux horizons. '
+      +'- LONGUEUR : Une = 3 paragraphes fluides et concrets ; articles secondaires = 2 paragraphes fluides et concrets. Zéro cliché creux ("nouvelle ère", "monde en mutation", "résilience créative", "enjeux de demain"). '
+      +'- Pas de citation inventée d’une personne réelle. Utilise uniquement des sourceIds existants et des nodeIds dans allowedNodeIds de l’horizon. '
+      +`- MARCHÉS (5 valeurs fictives crédibles pour l’époque), MÉTÉO (Paris, New York, Nairobi, Tokyo réaliste pour la saison du ${date} adaptée au réchauffement simulé), et 1 PUBLICITÉ FICTIVE réaliste et malicieuse reflétant la vie quotidienne de cette époque. `
       +'Contexte des 2 horizons : '+JSON.stringify(specs)
-      +' Faits réels d’origine : '+JSON.stringify(relSources),
+      +' Thèmes du Jour 0 à faire évoluer dans les rubriques : '+JSON.stringify(allFactsBrief)
+      +' Sources autorisées : '+JSON.stringify(relSources),
       pairSchema,
       6400,
       x=>{
@@ -261,7 +263,7 @@ for(const r of REALITIES){
         }
         return x;
       },
-      {temperature:0.85}
+      {temperature:0.7}
     );
     for(const h of pair){
       const ed=draft.editions.find(e=>e.horizon===h);
